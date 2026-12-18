@@ -1,0 +1,22 @@
+{
+  "gate": "GATE0_ISO5725_2_CROSS_SILICON_METROLOGY",
+  "status": "PASS",
+  "model": "google/embeddinggemma-biomed",
+  "golden_single_cell_byte_exact": true,
+  "mrl_untrained_128_rejected": true,
+  "fp16_activations_banned": true,
+  "audio_tower_stripped": true,
+  "total_nan_inf": 0,
+  "stress_8192_seq_len": 8192,
+  "stress_8192_mi50_ms": 730.7554630,
+  "stress_8192_norm768": 1.0000000,
+  "epyc_fp32_vs_mi50_fp32_text_min_cos": {"768": 1.0000000, "512": 1.0000000, "256": 1.0000000},
+  "epyc_fp32_vs_mi50_fp32_vision_cos": {"768": 1.0000000, "512": 1.0000000, "256": 1.0000000, "soft_tokens": 273},
+  "epyc_fp32_vs_p150a_bf16_l1_min_cos": {"768": 0.9999040, "512": 0.9999085, "256": 0.9999171},
+  "epyc_fp32_vs_p150a_hlut4_l1_min_cos": {"768": 0.9974332, "512": 0.9975723, "256": 0.9978781},
+  "p150a_bf16_l1_bytes_per_card": [91815936, 91815936, 95551488],
+  "p150a_gddr6_weight_bytes": 0,
+  "p150a_hlut4_packed_bytes": {"text_24l": 131465216, "vision_16l": 85163072, "total": 216628288},
+  "aer_total": 0,
+  "edac_ue": 0
+}

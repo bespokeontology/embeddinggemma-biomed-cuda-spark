@@ -1,0 +1,81 @@
+{
+  "schema": "bespoke-ontology.tensor-merkle-sha512-fips205.v1",
+  "normative_controls": ["ISO/IEC 27001:2022 A.8.24", "ISO/IEC TR 24028", "NIST FIPS 180-4", "NIST FIPS 205"],
+  "hash_algorithm": "SHA-512",
+  "nist_sha512_kat_pass": true,
+  "leaf_size_bytes": 4194304,
+  "domain_separation": {"leaf": "0x00||u64_be(idx)||u64_be(len)||q0..q3 (subleaf 0x04||u64_be(idx)||u8(j)||bytes)", "internal": "0x01||u32_be(lvl)||u64_be(idx)||L||R", "file_meta": "0x02||u64_be(bytes)||u64_be(leaves)||rel_path||root", "dataset_meta": "0x03||id||u64_be(bytes)||u64_be(leaves)||root"},
+  "zero_pii_relative_basenames_only": true,
+  "worker_threads": 16,
+  "totals": {
+    "datasets_count": 3,
+    "files_count": 3,
+    "total_bytes": 565528693,
+    "total_gib": 0.5267,
+    "total_4mib_leaves": 137,
+    "wall_seconds": 0.376,
+    "aggregate_gib_per_s": 1.4022,
+    "global_super_merkle_root_sha512": "101e0d46fc428d86bb8d796e4bb699da5eb0db7643cb96ffa23bbeb16b9b9c036eac8c01fc1a7b1129ac08040e01238e7a7250c3fc1fb87c5973f9892e42f6c4"
+  },
+  "datasets": [
+    {
+      "dataset_id": "embeddinggemma_biomed_wht128_hlut4_q8",
+      "files_count": 1,
+      "total_bytes": 565121600,
+      "total_gib": 0.5263,
+      "total_4mib_leaves": 135,
+      "wall_seconds": 0.181,
+      "throughput_gib_per_s": 2.9005,
+      "dataset_merkle_root_sha512": "07c1ca7d28f015730c3bd44acb280e33e2371ede5c1cdffbb951c99c4317080cb68010ddaec5ee763db9770506bde81cc43c9384578363caa9408df664dd7cc0",
+      "files": [
+        {"rel_path": "embeddinggemma-biomed-wht128-hlut4-q8.safetensors", "bytes": 565121600, "leaves": 135, "tree_height": 8, "merkle_root_sha512": "50cfeecb856ff628ab6ed3ee453333bb5d3ad51ab9f0c7d1fcca7fb117439389359d319fe4639be37045b8be191216606aa210e891c208c14826a8393c97dda7"}
+      ]
+    },
+    {
+      "dataset_id": "canonical_genes",
+      "files_count": 1,
+      "total_bytes": 405351,
+      "total_gib": 0.0004,
+      "total_4mib_leaves": 1,
+      "wall_seconds": 0.004,
+      "throughput_gib_per_s": 0.0888,
+      "dataset_merkle_root_sha512": "b8b89e2a318a6f47eb7c034af1c5da761cdebf62e530c3bff8c5284b4947276e6e658e9707a2ce29f2768890a3f0ecab67f8d8a0e02a35cbc6e8e2d97bb47a10",
+      "files": [
+        {"rel_path": "canonical_genes.tsv", "bytes": 405351, "leaves": 1, "tree_height": 0, "merkle_root_sha512": "025dfa5d84ad4f0432a2f7fd27705baea7668deaa79dac1e81fee00754bda313a22b1a2686b89f8f4e7c016e98ec554c2adfdf2753e3eed275840c11a8a2a198"}
+      ]
+    },
+    {
+      "dataset_id": "wht128_hlut4_pack_manifest",
+      "files_count": 1,
+      "total_bytes": 1742,
+      "total_gib": 0.0000,
+      "total_4mib_leaves": 1,
+      "wall_seconds": 0.000,
+      "throughput_gib_per_s": 0.0127,
+      "dataset_merkle_root_sha512": "229541da342d46336ad3e65b66676e0edf6245d0e2e3ea0025fd1a1258b16bfcfca4a215e21423dd0916b6afb4a92c3d183f07db067a4c10d6f84c3fc9fa0d49",
+      "files": [
+        {"rel_path": "wht128_hlut4_pack_manifest.json", "bytes": 1742, "leaves": 1, "tree_height": 0, "merkle_root_sha512": "7accb660efb7bd5186fd5d911c4f53fcf0fb1c537549bd39eb950985b3f9653156854658955a93a82d5d8c98ef300232413e9115cf99830d78ccfe89bed9f859"}
+      ]
+    }
+  ],
+  "fault_injection_1bit_flip_tests": [
+    {
+      "label": "wht128_hlut4_1bit",
+      "basename": "embeddinggemma-biomed-wht128-hlut4-q8.safetensors",
+      "file_bytes": 565121600,
+      "file_leaves": 135,
+      "slice_bytes": 4194304,
+      "flipped_byte_offset": 2097152,
+      "xor_mask_hex": "0x01",
+      "non_destructive_ram_copy": true,
+      "positive_verify_pass": true,
+      "flipped_rejected_fail_closed": true,
+      "verify_clean_ms": 4.9024,
+      "detect_flip_ms": 4.9378,
+      "sub_10ms_gate_pass": true,
+      "expected_root_sha512": "50cfeecb856ff628ab6ed3ee453333bb5d3ad51ab9f0c7d1fcca7fb117439389359d319fe4639be37045b8be191216606aa210e891c208c14826a8393c97dda7",
+      "tampered_root_sha512": "653d2b82cd696c787867259a69cf26e2b408f0d95de856eb89330293cb2cf7869f1e94fe7e06ec375bd9892302a04f3ac3413e33d8c6e404460020501897054c"
+    }
+  ],
+  "overall_status": "PASS"
+}

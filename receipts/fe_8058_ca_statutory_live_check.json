@@ -1,0 +1,35 @@
+{
+  "service": "embeddinggemma_biomed_fe",
+  "bind": "127.0.0.1:8058",
+  "backend": "mi50",
+  "device": 4,
+  "ca_statutory_headers_enabled": true,
+  "verified_http_headers": {
+    "X-CA-AB3030-Human-Review-Required": "true",
+    "X-CA-AB489-Licensed-Practitioner": "false",
+    "X-CA-SB1120-Autonomous-Denial-Prohibited": "true",
+    "X-CA-NonHuman-Automated-System": "true",
+    "X-CA-EO-N16-26-Audit-Mode": "offline-local-127.0.0.1",
+    "X-Federal-EO-14363-Genesis-Provenance": "verified"
+  },
+  "healthz_status": 200,
+  "healthz_body": {
+    "status": "ok",
+    "model": "google/embeddinggemma-biomed",
+    "trained_mrl_shells": [768, 512, 256],
+    "untrained_mrl_rejected": [128],
+    "fp16_activations_banned": true,
+    "cpu_neural_fallback_banned": true,
+    "audio_tower_stripped": true,
+    "vision_enabled": true,
+    "canonical_genes": 18080,
+    "ca_statutory_headers": true,
+    "loopback_only": true
+  },
+  "mrl_128_rejection_http_status": 400,
+  "mrl_128_rejection_body": {"error": "untrained_matryoshka_dim", "allowed": [768, 512, 256]},
+  "kolmogorov_audit_http_status": 200,
+  "kolmogorov_audit_sample": {"n_a": 4, "n_b": 4, "d_ks": 0.25, "ks_p_asymp": 0.9968756885, "w1_distance": 0.01},
+  "clean_shutdown_status": 200,
+  "overall_status": "PASS"
+}
