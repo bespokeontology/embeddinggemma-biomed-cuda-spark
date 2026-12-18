@@ -1,0 +1,75 @@
+{
+  "manifest_version": "1.0",
+  "edition": "Edition A",
+  "model": "google/embeddinggemma-biomed",
+  "path_base": "project_root",
+  "receipt_count": 8,
+  "auxiliary_count": 1,
+  "receipts": [
+    {
+      "filename": "receipts/gate0_iso5725_metrology.json",
+      "byte_size": 1029,
+      "sha512": "de8e39e913baca4ff14ab81e0b0ff7fd1375ef2252748043fb90505cd905bfc4644520d4e36acf8ffd58e17ad31a42d2f2d2f655c198a345666bbb140852bd09",
+      "study_id": "GATE0_ISO5725_2_CROSS_SILICON_METROLOGY",
+      "zero_pii_verified": true
+    },
+    {
+      "filename": "edition_a_public/study1_single_cell_225113_audit.json",
+      "byte_size": 17602,
+      "sha512": "5cd3a9f4f84d17de806fe89742b3937bcee8c2fd03b24938b0c6b7484de291d951472328b7b1c28212f5d7d34939f9c0d87952b6ba61bf7db13adda1e47ebc23",
+      "study_id": "STUDY1_225113_CELL_FOXP3_STRATIFIED_MATRYOSHKA_MANIFOLD",
+      "zero_pii_verified": true
+    },
+    {
+      "filename": "edition_a_public/study2_regulatory_trial_h2_vs_h1_audit.json",
+      "byte_size": 7922,
+      "sha512": "8778f65220a2b1a22bc308a7744aba9cc71888e09d2dac328206e3b6c8b1d4649aa04e1447a3e55c8b4afe46081ef02bed2982a242724b9fa6e03453af34366f",
+      "study_id": "STUDY2_UNCHUNKED_8192_REGULATORY_AND_TRIAL_H2_VS_H1_ADJUDICATION",
+      "zero_pii_verified": true
+    },
+    {
+      "filename": "edition_a_public/p150a_standalone_l1_sram_study2_receipt.json",
+      "byte_size": 1217,
+      "sha512": "4cc9a6c08afe73e56596a9c58c61f6a2330d95ff7159fd55670e79a464177e77e4f772c5f3ce51c93d3520925394f72f1ecf0b2483f4770c0e1e5528620fb5a7",
+      "study_id": "STANDALONE_3X_BLACKHOLE_P150A_L1_SRAM_STUDY2_H2_VS_H1",
+      "zero_pii_verified": true
+    },
+    {
+      "filename": "edition_a_public/study3_crossmodal_triangulation.json",
+      "byte_size": 14758,
+      "sha512": "73161fafff8af873b724b2676725c4243d29b26964d87943700dc6539d75e4dca3c017f26f45a3c30582b2de234dce84842879b815d2416ea602c3f8c862ad21",
+      "study_id": "STUDY3_CROSS_MODAL_IMAGE_TEXT_CELL_TRIANGULATION",
+      "zero_pii_verified": true
+    },
+    {
+      "filename": "edition_a_public/study4_cellgemma_counterfactual_audit.json",
+      "byte_size": 4103,
+      "sha512": "839c3327bb5fc9f789d31a3c961796e71cea6d38154ddc0df81f9dab4405f6e8be7d55810fd70ef1b6c0c40064374d8d6ab170e44c2f240893a2cc7c1ae5e32a",
+      "study_id": "STUDY4_CELLGEMMA_E4B_STAGE2_TO_EMBEDDINGGEMMA_COUNTERFACTUAL_AUDIT",
+      "zero_pii_verified": true
+    },
+    {
+      "filename": "edition_a_public/pk_clearance_sensitivity_week16.json",
+      "byte_size": 2535,
+      "sha512": "6f5f883ddcebcc968c9f2c919a58c7b7ceb17372423b960bc43063c406d8f6bd39d16bc258c426baa08d8c66113c1aba18dd642bf97ec98cb2e9117a8184b040",
+      "study_id": "IV_GOLIMUMAB_WEEK16_PK_CLEARANCE_SENSITIVITY_50PCT_MTX_STEPDOWN",
+      "zero_pii_verified": true
+    },
+    {
+      "filename": "receipts/fe_8058_ca_statutory_live_check.json",
+      "byte_size": 1270,
+      "sha512": "fb96159d1e8b1d962ff8cd9405f65ae7dc4412f832d18efa96803ad3470ce1fb7f43b2dbbf9e4b0b333eec00e822904f37d8e92c4ed8c50110ce780b38c74f56",
+      "study_id": "FE_8058_CA_STATUTORY_LIVE_CHECK",
+      "zero_pii_verified": true
+    }
+  ],
+  "auxiliary_artifacts": [
+    {
+      "filename": "edition_a_public/study1_centroids.json",
+      "byte_size": 216649,
+      "sha512": "2874f0b017a7467624e1adaa9d1ae7327e167d7e9c6d8f4fa9a42d7cbaebf95111b327b1e00898dc1d3c0844a9516c7806e00bb23094900fd565c3476963bb87",
+      "study_id": "STUDY1_225113_CELL_FOXP3_STRATIFIED_MATRYOSHKA_MANIFOLD_CENTROIDS",
+      "zero_pii_verified": true
+    }
+  ]
+}

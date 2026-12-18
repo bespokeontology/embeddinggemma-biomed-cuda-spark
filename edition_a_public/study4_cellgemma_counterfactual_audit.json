@@ -1,0 +1,27 @@
+{
+  "study": "STUDY4_CELLGEMMA_E4B_STAGE2_TO_EMBEDDINGGEMMA_COUNTERFACTUAL_AUDIT",
+  "model": "google/embeddinggemma-biomed",
+  "counterfactual_generator": "CellGemma-E4B_Stage2_ExpressionDecoder_18238_genes",
+  "n_b27pos_ocular_cells": 400,
+  "n_ctrl_aqh_cells": 580,
+  "matryoshka_trajectories": {
+    "256d": {
+      "Baseline_Untreated_B27pos": {"mean_cos_dist_to_Ctrl_AqH": 0.218675, "W1_to_Ctrl_AqH": 0.143134, "D_KS_to_Ctrl_AqH": 0.971638, "mean_cos_dist_to_Stress_Manifold": 0.340947, "mean_cos_sim_to_Stress_Manifold": 0.659053, "W1_stress_shift_vs_Baseline": 0.000000, "D_KS_stress_shift_vs_Baseline": 0.000000},
+      "Arm_A_TNF_Blockade_Solo": {"mean_cos_dist_to_Ctrl_AqH": 0.270316, "W1_to_Ctrl_AqH": 0.194775, "D_KS_to_Ctrl_AqH": 0.989655, "mean_cos_dist_to_Stress_Manifold": 0.350395, "mean_cos_sim_to_Stress_Manifold": 0.649605, "W1_stress_shift_vs_Baseline": 0.009553, "D_KS_stress_shift_vs_Baseline": 0.257500},
+      "Arm_B_TNF_Plus_50pct_MTX_StepDown": {"mean_cos_dist_to_Ctrl_AqH": 0.269209, "W1_to_Ctrl_AqH": 0.193668, "D_KS_to_Ctrl_AqH": 0.989655, "mean_cos_dist_to_Stress_Manifold": 0.353683, "mean_cos_sim_to_Stress_Manifold": 0.646317, "W1_stress_shift_vs_Baseline": 0.012744, "D_KS_stress_shift_vs_Baseline": 0.342500},
+      "Arm_C_TNF_Plus_Full_MTX_Pulse": {"mean_cos_dist_to_Ctrl_AqH": 0.271706, "W1_to_Ctrl_AqH": 0.196165, "D_KS_to_Ctrl_AqH": 0.989052, "mean_cos_dist_to_Stress_Manifold": 0.357140, "mean_cos_sim_to_Stress_Manifold": 0.642860, "W1_stress_shift_vs_Baseline": 0.016193, "D_KS_stress_shift_vs_Baseline": 0.405000}
+    },
+    "512d": {
+      "Baseline_Untreated_B27pos": {"mean_cos_dist_to_Ctrl_AqH": 0.236035, "W1_to_Ctrl_AqH": 0.150528, "D_KS_to_Ctrl_AqH": 0.973362, "mean_cos_dist_to_Stress_Manifold": 0.356347, "mean_cos_sim_to_Stress_Manifold": 0.643653, "W1_stress_shift_vs_Baseline": 0.000000, "D_KS_stress_shift_vs_Baseline": 0.000000},
+      "Arm_A_TNF_Blockade_Solo": {"mean_cos_dist_to_Ctrl_AqH": 0.293554, "W1_to_Ctrl_AqH": 0.208046, "D_KS_to_Ctrl_AqH": 0.992328, "mean_cos_dist_to_Stress_Manifold": 0.370438, "mean_cos_sim_to_Stress_Manifold": 0.629562, "W1_stress_shift_vs_Baseline": 0.014090, "D_KS_stress_shift_vs_Baseline": 0.372500},
+      "Arm_B_TNF_Plus_50pct_MTX_StepDown": {"mean_cos_dist_to_Ctrl_AqH": 0.292387, "W1_to_Ctrl_AqH": 0.206879, "D_KS_to_Ctrl_AqH": 0.989828, "mean_cos_dist_to_Stress_Manifold": 0.373592, "mean_cos_sim_to_Stress_Manifold": 0.626408, "W1_stress_shift_vs_Baseline": 0.017245, "D_KS_stress_shift_vs_Baseline": 0.442500},
+      "Arm_C_TNF_Plus_Full_MTX_Pulse": {"mean_cos_dist_to_Ctrl_AqH": 0.295858, "W1_to_Ctrl_AqH": 0.210351, "D_KS_to_Ctrl_AqH": 0.990776, "mean_cos_dist_to_Stress_Manifold": 0.377594, "mean_cos_sim_to_Stress_Manifold": 0.622406, "W1_stress_shift_vs_Baseline": 0.021246, "D_KS_stress_shift_vs_Baseline": 0.505000}
+    },
+    "768d": {
+      "Baseline_Untreated_B27pos": {"mean_cos_dist_to_Ctrl_AqH": 0.240689, "W1_to_Ctrl_AqH": 0.152160, "D_KS_to_Ctrl_AqH": 0.973362, "mean_cos_dist_to_Stress_Manifold": 0.362915, "mean_cos_sim_to_Stress_Manifold": 0.637085, "W1_stress_shift_vs_Baseline": 0.000000, "D_KS_stress_shift_vs_Baseline": 0.000000},
+      "Arm_A_TNF_Blockade_Solo": {"mean_cos_dist_to_Ctrl_AqH": 0.302160, "W1_to_Ctrl_AqH": 0.213631, "D_KS_to_Ctrl_AqH": 0.991552, "mean_cos_dist_to_Stress_Manifold": 0.378095, "mean_cos_sim_to_Stress_Manifold": 0.621905, "W1_stress_shift_vs_Baseline": 0.015180, "D_KS_stress_shift_vs_Baseline": 0.407500},
+      "Arm_B_TNF_Plus_50pct_MTX_StepDown": {"mean_cos_dist_to_Ctrl_AqH": 0.301139, "W1_to_Ctrl_AqH": 0.212611, "D_KS_to_Ctrl_AqH": 0.990776, "mean_cos_dist_to_Stress_Manifold": 0.381263, "mean_cos_sim_to_Stress_Manifold": 0.618737, "W1_stress_shift_vs_Baseline": 0.018348, "D_KS_stress_shift_vs_Baseline": 0.465000},
+      "Arm_C_TNF_Plus_Full_MTX_Pulse": {"mean_cos_dist_to_Ctrl_AqH": 0.304419, "W1_to_Ctrl_AqH": 0.215890, "D_KS_to_Ctrl_AqH": 0.990776, "mean_cos_dist_to_Stress_Manifold": 0.384924, "mean_cos_sim_to_Stress_Manifold": 0.615076, "W1_stress_shift_vs_Baseline": 0.022009, "D_KS_stress_shift_vs_Baseline": 0.525000}
+    }
+  }
+}

@@ -1,0 +1,73 @@
+bespoke ontology (`the kitchen`) — embeddinggemma-biomed-cuda-spark
+Copyright 2026 bespoke ontology (`the kitchen`)
+
+Co-authorship Attribution:
+This software, Blackwell SM120 / DGX Spark SM121a CUDA 13.0 kernel substrate,
+offline verification suite, and Edition A Zero-PII Study Monograph are
+co-authored by bespoke ontology (`the kitchen`), DeepSeek-V4.1-Flash-1214, and
+Google DeepMind / Gemini (`Gemini Carbon` & `Gemini Neon`) & Antigravity.
+
+This product includes pure-C++17 host software and CUDA 13.0 kernel sources
+developed by bespoke ontology (`the kitchen`) in co-engineering partnership with
+DeepSeek-V4.1-Flash-1214 and Google DeepMind / Gemini (`Gemini Carbon` &
+`Gemini Neon`) & Antigravity.
+
+Engine License: Apache License, Version 2.0 (see LICENSE). Zero model weight
+files are redistributed in this repository.
+
+Upstream Model and Reference Attribution (Apache-2.0 Section 4(b) Notice):
+- Upstream multimodal biomedical foundation checkpoint:
+  google/embeddinggemma-biomed (Health AI Developer Foundations, HAI-DEF Terms
+  of Use: https://developers.google.com/health-ai-developer-foundations/terms).
+  NO upstream Google model weights are redistributed in this repository; users
+  must acquire weights directly from google/embeddinggemma-biomed or the
+  companion quantized checkpoint under HAI-DEF Terms.
+- Companion quantized checkpoint (HAI-DEF, weights governed by the HAI-DEF
+  Terms of Use, not redistributed here):
+  kapitoshkina-ai/EmbeddingGemma-Biomed-WHT128-HLUT4
+  (embeddinggemma-biomed-wht128-hlut4-q8.safetensors, 550,965,824 B, 1,067
+  tensors, 24 text layers + 16 vision layers, audio tower stripped, 768d
+  output, trained MRL shells {768, 512, 256}, 128d rejected, 18,080 canonical
+  genes, 8,192 B DMA-aligned header end).
+- Upstream reference notebooks and canonical_genes.tsv (18,080 HGNC symbols):
+  Google-Health/embeddinggemma-biomed (Apache License, Version 2.0).
+- NIST FIPS 205 SLH-DSA-SHA2-256s reference implementation and ACVP KAT
+  vectors: src/fips205_slh_dsa_sha2_256s.hpp, adapted from the bare-metal
+  embeddinggemma-biomed engine (Apache License, Version 2.0).
+
+Local Engine Files (Apache License, Version 2.0):
+- src/eg_platform_crc32.hpp (dual-ISA CRC32C: x86_64 SSE4.2 and aarch64 CRC32)
+- src/eg_http_guards.hpp (bounded bodies, strict framing, MRL and -0.0 guards)
+- src/eg_cuda_spark_fe.cpp (127.0.0.1:8058 loopback frontend, host stub mode)
+- src/eg_cuda_backend.hpp, cuda/eg_wht128_kernels.cuh,
+  cuda/eg_wht128_kernels.cu, cuda/eg_wht128_kernels_stub.cpp,
+  cuda/eg_cuda_runtime.cuh, cuda/eg_cuda_backend.cu
+  (Blackwell SM120 and DGX Spark GB10 SM121a WHT128/HLUT4 kernels, runtime
+  helpers, and the host-build stub that refuses to serve without CUDA)
+- src/eg_spark_runtime.hpp, src/eg_spark_runtime.cpp (safetensors metadata and
+  geometry checks, POSIX_FADV_DONTNEED streaming, 180-minute Spot watchdog,
+  RTX PRO 6000 and DGX Spark GB10 memory accounting)
+- src/eg_sc_canonical_serializer.hpp, src/eg_sc_canonical_serializer.cpp,
+  src/eg_sc_parity_test.cpp (18,080-gene canonical serializer and parity test)
+- src/eg_hlut4.hpp, src/eg_image.hpp, src/eg_stats.hpp,
+  src/fips205_slh_dsa_sha2_256s.hpp (reference headers carried from the
+  bare-metal engine, Apache License, Version 2.0)
+- tools/eg_cuda_offline_verify.cpp (CPU-only verification suite)
+- tools/eg_hf_pull.cpp (network helper, built into bin_net/)
+- scripts/start_spark_tp2.sh, scripts/teardown_spark.sh
+- fixtures/canonical_genes.tsv (upstream reference data, Apache License, 2.0)
+
+Modification Notice (Apache License, Version 2.0, Section 4(b)) and HAI-DEF
+Section 3.1(c) Prominent Modification Statement:
+  The companion quantized checkpoint is a deterministic post-training
+  mathematical derivative of google/embeddinggemma-biomed: the unused 300M
+  parameter audio tower is removed; the active 440M parameter multimodal graph
+  (24 text/single-cell layers + 16 vision layers) is retained; orthonormal
+  signed WHT128 Rademacher rotations and HLUT4/HLUT6/Q8 quantization are
+  applied to produce a 216,628,288 B packed compute graph in a single
+  550,965,824 B safetensors shard. No gradient retraining or patient-data
+  fine-tuning was performed. Downstream recipients must comply with all HAI-DEF
+  Terms of Use and the HAI-DEF Prohibited Use Policy. See HAI_DEF_TERMS.md.
+
+No upstream or derivative weight files are staged in this repository. The
+source tree contains no .py files and no compiled binaries.
