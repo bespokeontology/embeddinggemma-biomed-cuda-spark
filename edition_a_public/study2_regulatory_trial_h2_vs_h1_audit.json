@@ -1,0 +1,62 @@
+{
+  "study": "STUDY2_UNCHUNKED_8192_REGULATORY_AND_TRIAL_H2_VS_H1_ADJUDICATION",
+  "model": "google/embeddinggemma-biomed",
+  "n_documents": 28,
+  "documents_meta": [
+    {"id": "FDA_BLA125433_BOXED_WARNING", "category": "FDA_BLA_125433", "seq_len": 601, "nan_inf": 0},
+    {"id": "FDA_BLA125433_SEC_1_1_1_4", "category": "FDA_BLA_125433", "seq_len": 331, "nan_inf": 0},
+    {"id": "FDA_BLA125433_SEC_7_1", "category": "FDA_BLA_125433", "seq_len": 1691, "nan_inf": 0},
+    {"id": "FDA_BLA125433_SEC_5_2", "category": "FDA_BLA_125433", "seq_len": 511, "nan_inf": 0},
+    {"id": "FDA_BLA125433_SEC_6_2", "category": "FDA_BLA_125433", "seq_len": 538, "nan_inf": 0},
+    {"id": "FDA_BLA125433_SEC_14_3", "category": "FDA_BLA_125433", "seq_len": 1185, "nan_inf": 0},
+    {"id": "LABCORP_167680_TECH_BULLETIN", "category": "LabCorp_Public_Bulletin", "seq_len": 194, "nan_inf": 0},
+    {"id": "LABCORP_504563_TECH_BULLETIN", "category": "LabCorp_Public_Bulletin", "seq_len": 184, "nan_inf": 0},
+    {"id": "PMID_24917273", "category": "PubMed_Primary_Trial", "seq_len": 533, "nan_inf": 0},
+    {"id": "PMID_29575262", "category": "PubMed_Primary_Trial", "seq_len": 323, "nan_inf": 0},
+    {"id": "PMID_25502872", "category": "PubMed_Primary_Trial", "seq_len": 396, "nan_inf": 0},
+    {"id": "PMID_41388917", "category": "PubMed_Primary_Trial", "seq_len": 500, "nan_inf": 0},
+    {"id": "PMID_40688071", "category": "PubMed_Primary_Trial", "seq_len": 418, "nan_inf": 0},
+    {"id": "PMID_25066841", "category": "PubMed_Primary_Trial", "seq_len": 651, "nan_inf": 0},
+    {"id": "PMID_23450553", "category": "PubMed_Primary_Trial", "seq_len": 712, "nan_inf": 0},
+    {"id": "PMID_36450267", "category": "PubMed_Primary_Trial", "seq_len": 366, "nan_inf": 0},
+    {"id": "PMID_31958280", "category": "PubMed_Primary_Trial", "seq_len": 491, "nan_inf": 0},
+    {"id": "PMID_39089836", "category": "PubMed_Primary_Trial", "seq_len": 677, "nan_inf": 0},
+    {"id": "PMID_41007651", "category": "PubMed_Primary_Trial", "seq_len": 460, "nan_inf": 0},
+    {"id": "PMID_34552357", "category": "PubMed_Primary_Trial", "seq_len": 345, "nan_inf": 0},
+    {"id": "PMID_36171515", "category": "PubMed_Primary_Trial", "seq_len": 883, "nan_inf": 0},
+    {"id": "PMID_42161414", "category": "PubMed_Primary_Trial", "seq_len": 557, "nan_inf": 0},
+    {"id": "PMID_40655132", "category": "PubMed_Primary_Trial", "seq_len": 526, "nan_inf": 0},
+    {"id": "PMID_37695555", "category": "PubMed_Primary_Trial", "seq_len": 242, "nan_inf": 0},
+    {"id": "PMID_41664534", "category": "PubMed_Primary_Trial", "seq_len": 547, "nan_inf": 0},
+    {"id": "Dehoorne2023_PMID_38124137", "category": "PubMed_Primary_Trial", "seq_len": 542, "nan_inf": 0},
+    {"id": "Lanz2021_PMID_34419092", "category": "PubMed_Primary_Trial", "seq_len": 452, "nan_inf": 0},
+    {"id": "Iovino2024_PMID_38946674", "category": "PubMed_Primary_Trial", "seq_len": 464, "nan_inf": 0}
+  ],
+  "prompt_framing_matrix": {
+    "FactChecking": {
+      "256d": {"n_docs": 28, "n_favor_H2": 7, "mean_margin_H2_minus_H1": -0.014520, "median_margin": -0.014000, "bootstrap_10k_ci99": [-0.026795, -0.002198], "bootstrap_p_le_0": 0.998600, "wilcoxon_p_two_sided": 1.186136e-02},
+      "512d": {"n_docs": 28, "n_favor_H2": 5, "mean_margin_H2_minus_H1": -0.020657, "median_margin": -0.019401, "bootstrap_10k_ci99": [-0.032173, -0.008730], "bootstrap_p_le_0": 0.999900, "wilcoxon_p_two_sided": 3.656252e-04},
+      "768d": {"n_docs": 28, "n_favor_H2": 6, "mean_margin_H2_minus_H1": -0.018184, "median_margin": -0.015892, "bootstrap_10k_ci99": [-0.029884, -0.005928], "bootstrap_p_le_0": 1.000000, "wilcoxon_p_two_sided": 1.272297e-03, "per_document_margins": [{"id": "FDA_BLA125433_BOXED_WARNING", "delta": -0.062851}, {"id": "FDA_BLA125433_SEC_1_1_1_4", "delta": -0.047350}, {"id": "FDA_BLA125433_SEC_7_1", "delta": -0.043619}, {"id": "FDA_BLA125433_SEC_5_2", "delta": -0.066543}, {"id": "FDA_BLA125433_SEC_6_2", "delta": -0.003674}, {"id": "FDA_BLA125433_SEC_14_3", "delta": -0.055144}, {"id": "LABCORP_167680_TECH_BULLETIN", "delta": 0.008704}, {"id": "LABCORP_504563_TECH_BULLETIN", "delta": 0.034562}, {"id": "PMID_24917273", "delta": 0.001351}, {"id": "PMID_29575262", "delta": -0.014842}, {"id": "PMID_25502872", "delta": 0.014835}, {"id": "PMID_41388917", "delta": -0.016307}, {"id": "PMID_40688071", "delta": 0.016490}, {"id": "PMID_25066841", "delta": -0.013951}, {"id": "PMID_23450553", "delta": -0.030360}, {"id": "PMID_36450267", "delta": -0.025232}, {"id": "PMID_31958280", "delta": -0.000825}, {"id": "PMID_39089836", "delta": -0.024868}, {"id": "PMID_41007651", "delta": -0.008820}, {"id": "PMID_34552357", "delta": 0.014013}, {"id": "PMID_36171515", "delta": -0.026238}, {"id": "PMID_42161414", "delta": -0.014560}, {"id": "PMID_40655132", "delta": -0.015477}, {"id": "PMID_37695555", "delta": -0.034332}, {"id": "PMID_41664534", "delta": -0.018298}, {"id": "Dehoorne2023_PMID_38124137", "delta": -0.022589}, {"id": "Lanz2021_PMID_34419092", "delta": -0.006126}, {"id": "Iovino2024_PMID_38946674", "delta": -0.047086}]}
+    },
+    "ClinicalGuideline": {
+      "256d": {"n_docs": 28, "n_favor_H2": 4, "mean_margin_H2_minus_H1": -0.025570, "median_margin": -0.025487, "bootstrap_10k_ci99": [-0.036741, -0.014039], "bootstrap_p_le_0": 1.000000, "wilcoxon_p_two_sided": 9.410891e-05},
+      "512d": {"n_docs": 28, "n_favor_H2": 2, "mean_margin_H2_minus_H1": -0.029142, "median_margin": -0.031475, "bootstrap_10k_ci99": [-0.040280, -0.017181], "bootstrap_p_le_0": 1.000000, "wilcoxon_p_two_sided": 3.580379e-05},
+      "768d": {"n_docs": 28, "n_favor_H2": 4, "mean_margin_H2_minus_H1": -0.027324, "median_margin": -0.028872, "bootstrap_10k_ci99": [-0.038286, -0.015292], "bootstrap_p_le_0": 1.000000, "wilcoxon_p_two_sided": 7.079044e-05}
+    },
+    "TreatmentPlan": {
+      "256d": {"n_docs": 28, "n_favor_H2": 7, "mean_margin_H2_minus_H1": -0.017599, "median_margin": -0.016507, "bootstrap_10k_ci99": [-0.028694, -0.005865], "bootstrap_p_le_0": 1.000000, "wilcoxon_p_two_sided": 1.174804e-03},
+      "512d": {"n_docs": 28, "n_favor_H2": 6, "mean_margin_H2_minus_H1": -0.020671, "median_margin": -0.023148, "bootstrap_10k_ci99": [-0.031369, -0.009372], "bootstrap_p_le_0": 1.000000, "wilcoxon_p_two_sided": 3.351471e-04},
+      "768d": {"n_docs": 28, "n_favor_H2": 6, "mean_margin_H2_minus_H1": -0.019011, "median_margin": -0.021613, "bootstrap_10k_ci99": [-0.030161, -0.007221], "bootstrap_p_le_0": 1.000000, "wilcoxon_p_two_sided": 7.828596e-04}
+    },
+    "SymmetricSimilarity": {
+      "256d": {"n_docs": 28, "n_favor_H2": 3, "mean_margin_H2_minus_H1": -0.019848, "median_margin": -0.020613, "bootstrap_10k_ci99": [-0.029014, -0.008787], "bootstrap_p_le_0": 1.000000, "wilcoxon_p_two_sided": 2.811873e-04},
+      "512d": {"n_docs": 28, "n_favor_H2": 4, "mean_margin_H2_minus_H1": -0.023200, "median_margin": -0.024590, "bootstrap_10k_ci99": [-0.032991, -0.012446], "bootstrap_p_le_0": 1.000000, "wilcoxon_p_two_sided": 1.033762e-04},
+      "768d": {"n_docs": 28, "n_favor_H2": 4, "mean_margin_H2_minus_H1": -0.022115, "median_margin": -0.023262, "bootstrap_10k_ci99": [-0.031810, -0.011128], "bootstrap_p_le_0": 0.999900, "wilcoxon_p_two_sided": 1.366174e-04}
+    },
+    "AdversarialCounterPrompt": {
+      "256d": {"n_docs": 28, "n_favor_H2": 20, "mean_margin_H2_minus_H1": 0.011348, "median_margin": 0.011289, "bootstrap_10k_ci99": [0.002328, 0.021731], "bootstrap_p_le_0": 0.000800, "wilcoxon_p_two_sided": 7.981041e-03},
+      "512d": {"n_docs": 28, "n_favor_H2": 21, "mean_margin_H2_minus_H1": 0.012375, "median_margin": 0.014025, "bootstrap_10k_ci99": [0.003594, 0.022276], "bootstrap_p_le_0": 0.000200, "wilcoxon_p_two_sided": 2.961841e-03},
+      "768d": {"n_docs": 28, "n_favor_H2": 21, "mean_margin_H2_minus_H1": 0.012637, "median_margin": 0.014070, "bootstrap_10k_ci99": [0.003950, 0.021732], "bootstrap_p_le_0": 0.000000, "wilcoxon_p_two_sided": 1.881674e-03}
+    }
+  }
+}

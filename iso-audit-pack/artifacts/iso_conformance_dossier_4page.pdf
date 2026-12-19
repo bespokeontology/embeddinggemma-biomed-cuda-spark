@@ -1,0 +1,520 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 4 0 R 5 0 R 6 0 R] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 7 0 R /F2 8 0 R /F3 9 0 R >> >> /Contents 10 0 R >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 7 0 R /F2 8 0 R /F3 9 0 R >> >> /Contents 11 0 R >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 7 0 R /F2 8 0 R /F3 9 0 R >> >> /Contents 12 0 R >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 7 0 R /F2 8 0 R /F3 9 0 R >> >> /Contents 13 0 R >>
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+9 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+10 0 obj
+<< /Length 8400 >>
+stream
+0.98 0.98 0.97 rg 0.00 0.00 595.28 841.89 re f
+0.09 0.24 0.19 rg 36.00 756.00 523.28 54.00 re f
+0.58 0.44 0.16 rg 36.00 753.00 523.28 3.00 re f
+BT /F2 11.20 Tf 1.00 1.00 1.00 rg 48.00 788.00 Td (ISO 27001 / 42001, IEC 62304 4-SOUP & Kolmogorov-Dumitrescu Dossier) Tj ET
+BT /F1 9.00 Tf 0.86 0.93 0.90 rg 48.00 770.00 Td (Link-Time Zero Egress, Stateless Hash-Only FIPS 205 SLH-DSA & Multi-Silicon Metrology) Tj ET
+BT /F3 8.80 Tf 0.94 0.88 0.72 rg 488.00 788.00 Td (Page 1 of 4) Tj ET
+0.11 0.33 0.25 rg 36.00 723.00 4.50 15.00 re f
+BT /F2 11.20 Tf 0.08 0.18 0.15 rg 47.00 726.00 Td (1. Shared-Responsibility Boundary & Deterministic Audit Scope) Tj ET
+0.60 w 0.76 0.74 0.68 RG 36.00 719.00 m 559.28 719.00 l S
+BT /F1 10.00 Tf 0.13 0.16 0.16 rg 46.00 704.00 Td (Accredited bodies certify the deploying facility's management system, physical premises, and) Tj ET
+BT /F1 10.00 Tf 0.13 0.16 0.16 rg 46.00 689.00 Td (clinical oversight. Every dependency-free C++17 engine from the kitchen under bespoke ontology) Tj ET
+BT /F1 10.00 Tf 0.13 0.16 0.16 rg 46.00 674.00 Td (supplies pre-mapped software controls, ELF64 zero-egress proofs, hash-only NIST FIPS 205) Tj ET
+BT /F1 10.00 Tf 0.13 0.16 0.16 rg 46.00 659.00 Td (signatures, Dumitrescu matrix/SVD bounds, and Cramer-Kolmogorov MC32 receipts offline.) Tj ET
+0.94 0.95 0.92 rg 36.00 588.00 124.00 56.00 re f
+0.80 w 0.12 0.33 0.25 RG 36.00 588.00 124.00 56.00 re S
+BT /F2 8.80 Tf 0.18 0.24 0.22 rg 43.00 629.00 Td (IEC 62304 SOUP) Tj ET
+BT /F2 10.40 Tf 0.09 0.31 0.22 rg 43.00 611.00 Td (4 OS/Driver Libs) Tj ET
+BT /F1 7.80 Tf 0.28 0.32 0.31 rg 43.00 596.00 Td (0 Python, 0 libhdf5 prod) Tj ET
+0.94 0.95 0.92 rg 169.00 588.00 124.00 56.00 re f
+0.80 w 0.12 0.33 0.25 RG 169.00 588.00 124.00 56.00 re S
+BT /F2 8.80 Tf 0.18 0.24 0.22 rg 176.00 629.00 Td (3x P150A L1 SRAM) Tj ET
+BT /F2 10.40 Tf 0.09 0.31 0.22 rg 176.00 611.00 Td (0 B GDDR6 Weights) Tj ET
+BT /F1 7.80 Tf 0.28 0.32 0.31 rg 176.00 596.00 Td (266.25 MiB L1 \(0 CPU ops\)) Tj ET
+0.94 0.95 0.92 rg 302.00 588.00 124.00 56.00 re f
+0.80 w 0.12 0.33 0.25 RG 302.00 588.00 124.00 56.00 re S
+BT /F2 8.80 Tf 0.18 0.24 0.22 rg 309.00 629.00 Td (Cross-Silicon Parity) Tj ET
+BT /F2 10.40 Tf 0.09 0.31 0.22 rg 309.00 611.00 Td (0.9999040 / 1.0000) Tj ET
+BT /F1 7.80 Tf 0.28 0.32 0.31 rg 309.00 596.00 Td (P150A HiFi4 & 5x MI50 FP32) Tj ET
+0.94 0.95 0.92 rg 435.00 588.00 124.00 56.00 re f
+0.80 w 0.12 0.33 0.25 RG 435.00 588.00 124.00 56.00 re S
+BT /F2 8.80 Tf 0.18 0.24 0.22 rg 442.00 629.00 Td (NIST FIPS 205 PQC) Tj ET
+BT /F2 10.40 Tf 0.09 0.31 0.22 rg 442.00 611.00 Td (29,792 B SLH-DSA) Tj ET
+BT /F1 7.80 Tf 0.28 0.32 0.31 rg 442.00 596.00 Td (ACVP KAT SHA2-256s) Tj ET
+0.11 0.33 0.25 rg 36.00 559.00 4.50 15.00 re f
+BT /F2 11.20 Tf 0.08 0.18 0.15 rg 47.00 562.00 Td (2. IEC 62304 \(Clause 5.1.7\) & ISO 13485 4-Item Minimal-SOUP Ledger) Tj ET
+0.60 w 0.76 0.74 0.68 RG 36.00 555.00 m 559.28 555.00 l S
+0.10 0.25 0.20 rg 36.00 530.00 523.28 20.00 re f
+BT /F2 8.80 Tf 1.00 1.00 1.00 rg 42.00 536.00 Td (SOUP ID) Tj ET
+BT /F2 8.80 Tf 1.00 1.00 1.00 rg 106.00 536.00 Td (Host System Component) Tj ET
+BT /F2 8.80 Tf 1.00 1.00 1.00 rg 268.00 536.00 Td (Scoped Runtime Function & Containment Proof) Tj ET
+0.97 0.97 0.95 rg 36.00 508.00 523.28 22.00 re f
+0.40 w 0.78 0.77 0.72 RG 36.00 508.00 523.28 22.00 re S
+BT /F3 8.40 Tf 0.09 0.15 0.14 rg 42.00 515.00 Td (SOUP-01) Tj ET
+BT /F2 8.60 Tf 0.13 0.16 0.16 rg 106.00 515.00 Td (glibc + zlib \(libc, libm, libz\)) Tj ET
+BT /F1 8.50 Tf 0.15 0.18 0.18 rg 268.00 515.00 Td (O_RDONLY mmap, offline CLIs 0 sockets, :8058 127.0.0.1 only) Tj ET
+0.94 0.95 0.93 rg 36.00 486.00 523.28 22.00 re f
+0.40 w 0.78 0.77 0.72 RG 36.00 486.00 523.28 22.00 re S
+BT /F3 8.40 Tf 0.09 0.15 0.14 rg 42.00 493.00 Td (SOUP-02) Tj ET
+BT /F2 8.60 Tf 0.13 0.16 0.16 rg 106.00 493.00 Td (libstdc++.so.6 \(C++17 ABI\)) Tj ET
+BT /F1 8.50 Tf 0.15 0.18 0.18 rg 268.00 493.00 Td (-Wall -Wextra -Werror, FP64 Kahan L2 norm, MRL {256,512,768}) Tj ET
+0.97 0.97 0.95 rg 36.00 464.00 523.28 22.00 re f
+0.40 w 0.78 0.77 0.72 RG 36.00 464.00 523.28 22.00 re S
+BT /F3 8.40 Tf 0.09 0.15 0.14 rg 42.00 471.00 Td (SOUP-03) Tj ET
+BT /F2 8.60 Tf 0.13 0.16 0.16 rg 106.00 471.00 Td (Linux KFD / DRM / TT-KMD) Tj ET
+BT /F1 8.50 Tf 0.15 0.18 0.18 rg 268.00 471.00 Td (0 gfx906 PCIe atomics, AER_TOTAL == 0 & EDAC_UE == 0 checks) Tj ET
+0.94 0.95 0.93 rg 36.00 442.00 523.28 22.00 re f
+0.40 w 0.78 0.77 0.72 RG 36.00 442.00 523.28 22.00 re S
+BT /F3 8.40 Tf 0.09 0.15 0.14 rg 42.00 449.00 Td (SOUP-04) Tj ET
+BT /F2 8.60 Tf 0.13 0.16 0.16 rg 106.00 449.00 Td (HIP / TT-Metalium Runtime) Tj ET
+BT /F1 8.50 Tf 0.15 0.18 0.18 rg 268.00 449.00 Td (14/14 ScratchSize==0 ISA, 266.25 MiB Blackhole L1 \(0 B GDDR6\)) Tj ET
+0.96 0.91 0.90 rg 36.00 420.00 523.28 22.00 re f
+0.40 w 0.78 0.77 0.72 RG 36.00 420.00 523.28 22.00 re S
+BT /F3 8.40 Tf 0.48 0.15 0.14 rg 42.00 427.00 Td (EXCLUDED) Tj ET
+BT /F2 8.60 Tf 0.13 0.16 0.16 rg 106.00 427.00 Td (0 Python, 0 libhdf5 prod, 0 curl) Tj ET
+BT /F1 8.50 Tf 0.15 0.18 0.18 rg 268.00 427.00 Td (Physically absent at link time \(forbidden_libs == 0 verified\)) Tj ET
+0.11 0.33 0.25 rg 36.00 389.00 4.50 15.00 re f
+BT /F2 11.20 Tf 0.08 0.18 0.15 rg 47.00 392.00 Td (3. Vector Plate 1: Air-Gapped Zero-Egress & FIPS 205 Trust Boundary) Tj ET
+0.60 w 0.76 0.74 0.68 RG 36.00 385.00 m 559.28 385.00 l S
+0.96 0.96 0.94 rg 36.00 66.00 523.28 312.00 re f
+0.90 w 0.12 0.33 0.25 RG 36.00 66.00 523.28 312.00 re S
+0.91 0.95 0.92 rg 52.00 148.00 326.00 214.00 re f
+1.30 w 0.11 0.35 0.25 RG 52.00 148.00 326.00 214.00 re S
+BT /F2 9.40 Tf 0.08 0.28 0.20 rg 62.00 346.00 Td (systemd Cgroup Air-Gap: IPAddressDeny=any | ProtectHome=yes) Tj ET
+0.10 0.27 0.21 rg 68.00 246.00 294.00 88.00 re f
+BT /F2 9.80 Tf 1.00 1.00 1.00 rg 80.00 314.00 Td (Pure-C++17 Engine \(embeddinggemma_biomed_fe :8058\)) Tj ET
+BT /F3 8.30 Tf 0.86 0.95 0.90 rg 80.00 296.00 Td (Offline CLIs: 0 socket/DNS | :8058: 127.0.0.1 loopback only) Tj ET
+BT /F1 8.40 Tf 0.92 0.96 0.94 rg 80.00 278.00 Td (0 libcurl/libssl/libhdf5/popen | 0 Python | 0 FP16 activations) Tj ET
+BT /F3 8.10 Tf 0.95 0.88 0.70 rg 80.00 260.00 Td (14/14 ScratchSize==0 | 266.25 MiB P150A L1 | MRL {256,512,768}) Tj ET
+0.98 0.98 0.96 rg 68.00 162.00 294.00 66.00 re f
+0.90 w 0.14 0.34 0.26 RG 68.00 162.00 294.00 66.00 re S
+BT /F2 9.00 Tf 0.10 0.25 0.20 rg 78.00 211.00 Td (Immutable O_RDONLY .safetensors + NIST FIPS 205 Seal) Tj ET
+BT /F1 8.30 Tf 0.18 0.21 0.21 rg 78.00 194.00 Td (ReadOnlyPaths=/mnt/weights_ro | SHA-512 + SHA512SUMS.txt.slhdsa) Tj ET
+BT /F3 7.40 Tf 0.22 0.28 0.26 rg 78.00 177.00 Td (NIST-FIPS-205-SLH-DSA-SHA2-256S \(29,792 B ACVP KAT Verified\)) Tj ET
+1.40 w 0.11 0.35 0.25 RG 215.00 228.00 m 215.00 246.00 l S
+0.97 0.90 0.89 rg 394.00 252.00 150.00 110.00 re f
+1.10 w 0.50 0.15 0.14 RG 394.00 252.00 150.00 110.00 re S
+BT /F2 9.00 Tf 0.46 0.12 0.12 rg 404.00 344.00 Td (SEVERED AT LINK TIME) Tj ET
+BT /F1 8.30 Tf 0.30 0.14 0.14 rg 404.00 326.00 Td (x 0 Outbound HTTP/TLS) Tj ET
+BT /F1 8.30 Tf 0.30 0.14 0.14 rg 404.00 310.00 Td (x 0 DNS getaddrinfo) Tj ET
+BT /F1 8.30 Tf 0.30 0.14 0.14 rg 404.00 294.00 Td (x 0 Webhooks / Fetchers) Tj ET
+BT /F1 8.30 Tf 0.30 0.14 0.14 rg 404.00 278.00 Td (x 0 sshpass / nsenter) Tj ET
+BT /F3 7.90 Tf 0.46 0.12 0.12 rg 404.00 261.00 Td (<elf.h> DT_NEEDED == 4) Tj ET
+0.92 0.94 0.97 rg 394.00 148.00 150.00 90.00 re f
+0.90 w 0.14 0.26 0.42 RG 394.00 148.00 150.00 90.00 re S
+BT /F2 8.80 Tf 0.10 0.22 0.38 rg 404.00 221.00 Td (OpenSSH 10+ PQC Lock) Tj ET
+BT /F3 7.80 Tf 0.14 0.22 0.32 rg 404.00 204.00 Td (sntrup761x25519-sha512) Tj ET
+BT /F3 7.80 Tf 0.14 0.22 0.32 rg 404.00 189.00 Td (+ mlkem768x25519-sha256) Tj ET
+BT /F1 8.00 Tf 0.18 0.22 0.28 rg 404.00 172.00 Td (chacha20 / aes256-gcm) Tj ET
+BT /F1 8.00 Tf 0.18 0.22 0.28 rg 404.00 157.00 Td (hmac-sha2-512-etm) Tj ET
+0.12 0.17 0.22 rg 52.00 80.00 492.00 52.00 re f
+BT /F2 9.20 Tf 1.00 1.00 1.00 rg 64.00 113.00 Td (Verified 3-Tier Local Bare Metal \(8/8 Gen4 16.0 GT/s; 7/8 x16, 41:00.0 x4\)) Tj ET
+BT /F3 8.00 Tf 0.82 0.91 0.95 rg 64.00 93.00 Td (5x AMD MI50 gfx906 HBM2 \(128G\) + 3x Blackhole P150A GDDR6/L1 \(96G\) + 26c EPYC 7542 DDR4) Tj ET
+0.70 w 0.72 0.70 0.65 RG 36.00 44.00 m 559.28 44.00 l S
+BT /F1 8.40 Tf 0.25 0.28 0.27 rg 36.00 30.00 Td (imprint of bespoke ontology | Apache-2.0 | Zero-PII Offline Conformance Dossier) Tj ET
+BT /F3 8.00 Tf 0.25 0.28 0.27 rg 360.00 30.00 Td (QMS-ISO-EG-BIOMED-27001-42001-62304-102 | 2026-12-19) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Length 7455 >>
+stream
+0.98 0.98 0.97 rg 0.00 0.00 595.28 841.89 re f
+0.09 0.24 0.19 rg 36.00 756.00 523.28 54.00 re f
+0.58 0.44 0.16 rg 36.00 753.00 523.28 3.00 re f
+BT /F2 11.20 Tf 1.00 1.00 1.00 rg 48.00 788.00 Td (Dumitrescu Finite-Precision Matrix & SVD Perturbation Proofs \(1998\)) Tj ET
+BT /F1 9.00 Tf 0.86 0.93 0.90 rg 48.00 770.00 Td (ISO/IEC 24029-2:2023 Operator Bounds: Orthogonal WHT128, FP64 Cholesky LDLQ & Numerical Rank) Tj ET
+BT /F3 8.80 Tf 0.94 0.88 0.72 rg 488.00 788.00 Td (Page 2 of 4) Tj ET
+0.11 0.33 0.25 rg 36.00 723.00 4.50 15.00 re f
+BT /F2 11.20 Tf 0.08 0.18 0.15 rg 47.00 726.00 Td (1. Operator Stability Laws \(Dumitrescu, Popeea & Jora, Bucharest 1998\)) Tj ET
+0.60 w 0.76 0.74 0.68 RG 36.00 719.00 m 559.28 719.00 l S
+BT /F1 9.80 Tf 0.13 0.16 0.16 rg 46.00 704.00 Td (Every linear, rotary, and low-rank matrix operator inside the kitchen satisfies four deterministic) Tj ET
+BT /F1 9.80 Tf 0.13 0.16 0.16 rg 46.00 689.00 Td (bounds from B. Dumitrescu, C. Popeea, B. Jora, Metode de calcul numeric matriceal \(1998\):) Tj ET
+0.95 0.96 0.93 rg 44.00 644.00 507.00 34.00 re f
+0.50 w 0.76 0.78 0.72 RG 44.00 644.00 507.00 34.00 re S
+BT /F2 9.00 Tf 0.09 0.28 0.21 rg 52.00 664.00 Td (A. Conditioning vs. Backward-Stability Split \(Cap. 0, Def. 0.4, Eq. 0.12 & 0.14\):) Tj ET
+BT /F1 8.80 Tf 0.16 0.19 0.19 rg 52.00 650.00 Td (Forward error obeys ||f\(x\) - f_hat\(x\)|| / ||f\(x\)|| <= kappa * mu * beta^-t; T=0 argmax tie flips eliminated.) Tj ET
+0.95 0.96 0.93 rg 44.00 602.00 507.00 34.00 re f
+0.50 w 0.76 0.78 0.72 RG 44.00 602.00 507.00 34.00 re S
+BT /F2 9.00 Tf 0.09 0.28 0.21 rg 52.00 622.00 Td (B. Orthogonal WHT128 Isometry & Givens RoPE Recurrence \(Cap. 1 & Cap. 3, Eq. 3.147\):) Tj ET
+BT /F1 8.80 Tf 0.16 0.19 0.19 rg 52.00 608.00 Td (Q = \(1/sqrt\(128\)\) H_128 diag\(s\) has kappa_2\(Q\) = 1 and ||Q x||_2 = ||x||_2; 1M RoPE cos == 1.0000000.) Tj ET
+0.95 0.96 0.93 rg 44.00 560.00 507.00 34.00 re f
+0.50 w 0.76 0.78 0.72 RG 44.00 560.00 507.00 34.00 re S
+BT /F2 9.00 Tf 0.09 0.28 0.21 rg 52.00 580.00 Td (C. FP64 Blocked Cholesky LDLQ Neutralizing Gramian Squaring \(Cap. 2 Alg. 2.17 & Cap. 3 Prop. 3.5\):) Tj ET
+BT /F1 8.80 Tf 0.16 0.19 0.19 rg 52.00 566.00 Td (Raw G = A^H A squares kappa_2^2\(A\); damped FP64 \(t=53\) G_lambda = L L^T enforces unit growth gamma = 1.) Tj ET
+0.95 0.96 0.93 rg 44.00 518.00 507.00 34.00 re f
+0.50 w 0.76 0.78 0.72 RG 44.00 518.00 507.00 34.00 re S
+BT /F2 9.00 Tf 0.09 0.28 0.21 rg 52.00 538.00 Td (D. Mirsky, Wielandt-Hoffmann & Eckart-Young Numerical Rank \(Cap. 5, Def. 5.6 & Thms. 5.12-5.15\):) Tj ET
+BT /F1 8.80 Tf 0.16 0.19 0.19 rg 52.00 524.00 Td (|Delta sigma_k| <= ||E||_2 \(kappa = 1\) and rang\(A, eps\) certify MLA \(kv_lora=512\) & 19,720-gene heads.) Tj ET
+0.11 0.33 0.25 rg 36.00 481.00 4.50 15.00 re f
+BT /F2 11.20 Tf 0.08 0.18 0.15 rg 47.00 484.00 Td (2. Vector Plate 2: All-Token KLD & Eckart-Young Singular Spectrum Audit) Tj ET
+0.60 w 0.76 0.74 0.68 RG 36.00 477.00 m 559.28 477.00 l S
+0.97 0.97 0.95 rg 36.00 214.00 523.28 256.00 re f
+0.80 w 0.12 0.33 0.25 RG 36.00 214.00 523.28 256.00 re S
+BT /F2 9.20 Tf 0.10 0.24 0.19 rg 48.00 452.00 Td (ISO 5725-2 Cross-Silicon Cosine Deviation \(1 - cos\)) Tj ET
+BT /F2 8.30 Tf 0.16 0.20 0.20 rg 48.00 433.00 Td (5x MI50 FP32 Text & Vision) Tj ET
+0.89 0.90 0.88 rg 48.00 418.00 168.00 11.00 re f
+0.12 0.38 0.27 rg 48.00 418.00 4.00 11.00 re f
+BT /F3 7.60 Tf 0.14 0.18 0.18 rg 220.00 420.00 Td (cos = 1.0000000 \(0 NaN, 731ms\)) Tj ET
+BT /F2 8.30 Tf 0.16 0.20 0.20 rg 48.00 387.00 Td (3x P150A BF16 L1 SRAM \(HiFi4\)) Tj ET
+0.89 0.90 0.88 rg 48.00 372.00 168.00 11.00 re f
+0.12 0.38 0.27 rg 48.00 372.00 4.00 11.00 re f
+BT /F3 7.60 Tf 0.14 0.18 0.18 rg 220.00 374.00 Td (cos = 0.9999040 \(0 B GDDR6 W\)) Tj ET
+BT /F2 8.30 Tf 0.16 0.20 0.20 rg 48.00 341.00 Td (3x P150A WHT128-HLUT4+Q8 L1) Tj ET
+0.89 0.90 0.88 rg 48.00 326.00 168.00 11.00 re f
+0.12 0.38 0.27 rg 48.00 326.00 4.33 11.00 re f
+BT /F3 7.60 Tf 0.14 0.18 0.18 rg 220.00 328.00 Td (cos = 0.9996128 \(220.09 MiB Q8\)) Tj ET
+BT /F2 8.30 Tf 0.16 0.20 0.20 rg 48.00 295.00 Td (FP16 Activation Canary \(Banned\)) Tj ET
+0.89 0.90 0.88 rg 48.00 280.00 168.00 11.00 re f
+0.48 0.16 0.15 rg 48.00 280.00 168.00 11.00 re f
+BT /F3 7.60 Tf 0.14 0.18 0.18 rg 220.00 282.00 Td (REJECTED \(S3 > 65,504 trap\)) Tj ET
+0.60 w 0.76 0.76 0.72 RG 316.00 228.00 m 316.00 458.00 l S
+BT /F2 9.20 Tf 0.10 0.24 0.19 rg 328.00 452.00 Td (SVD Spectrum sigma_k & rang\(A, eps\)) Tj ET
+0.90 w 0.20 0.24 0.24 RG 344.00 256.00 m 542.00 256.00 l S
+0.90 w 0.20 0.24 0.24 RG 344.00 256.00 m 344.00 434.00 l S
+0.80 w 0.55 0.18 0.16 RG 344.00 294.00 m 542.00 294.00 l S
+BT /F3 7.60 Tf 0.50 0.14 0.14 rg 444.00 299.00 Td (eps = rank cutoff) Tj ET
+0.11 0.36 0.26 rg 346.00 424.00 4.00 4.00 re f
+0.11 0.36 0.26 rg 358.40 392.18 4.00 4.00 re f
+0.11 0.36 0.26 rg 370.80 366.38 4.00 4.00 re f
+0.11 0.36 0.26 rg 383.20 345.48 4.00 4.00 re f
+0.11 0.36 0.26 rg 395.60 328.53 4.00 4.00 re f
+0.11 0.36 0.26 rg 408.00 314.79 4.00 4.00 re f
+0.11 0.36 0.26 rg 420.40 303.65 4.00 4.00 re f
+0.11 0.36 0.26 rg 432.80 294.63 4.00 4.00 re f
+0.11 0.36 0.26 rg 445.20 287.31 4.00 4.00 re f
+0.11 0.36 0.26 rg 457.60 281.38 4.00 4.00 re f
+0.11 0.36 0.26 rg 470.00 276.57 4.00 4.00 re f
+0.11 0.36 0.26 rg 482.40 272.68 4.00 4.00 re f
+0.11 0.36 0.26 rg 494.80 259.42 4.00 4.00 re f
+0.11 0.36 0.26 rg 507.20 257.39 4.00 4.00 re f
+0.11 0.36 0.26 rg 519.60 256.56 4.00 4.00 re f
+0.11 0.36 0.26 rg 532.00 256.23 4.00 4.00 re f
+1.50 w 0.11 0.36 0.26 RG 348.00 426.00 m
+360.40 394.18 l
+372.80 368.38 l
+385.20 347.48 l
+397.60 330.53 l
+410.00 316.79 l
+422.40 305.65 l
+434.80 296.63 l
+447.20 289.31 l
+459.60 283.38 l
+472.00 278.57 l
+484.40 274.68 l
+496.80 261.42 l
+509.20 259.39 l
+521.60 258.56 l
+534.00 258.23 l
+S
+0.70 w 0.14 0.32 0.46 RG 484.00 256.00 m 484.00 428.00 l S
+BT /F3 7.60 Tf 0.20 0.24 0.24 rg 350.00 240.00 Td (k=1..r_tilde \(Signal\) | Tail <= eps) Tj ET
+BT /F1 7.80 Tf 0.24 0.28 0.28 rg 330.00 224.00 Td (Thm. 5.14: min ||A - A_k||_2 = sigma_{k+1}) Tj ET
+0.11 0.33 0.25 rg 36.00 187.00 4.50 15.00 re f
+BT /F2 11.20 Tf 0.08 0.18 0.15 rg 47.00 190.00 Td (3. Hierarchical Fast-Memory Blocking \(Dumitrescu Section 0.6 MP <-> MR\)) Tj ET
+0.60 w 0.76 0.74 0.68 RG 36.00 183.00 m 559.28 183.00 l S
+0.95 0.96 0.94 rg 36.00 66.00 523.28 110.00 re f
+0.60 w 0.74 0.76 0.70 RG 36.00 66.00 523.28 110.00 re S
+BT /F2 9.20 Tf 0.09 0.27 0.20 rg 48.00 156.00 Td (Level-3 Fraction P_3\(n\) Mapped Across 3-Tier Full-Gen4 SB-M5-P3-224G Memory Hierarchy:) Tj ET
+BT /F3 8.50 Tf 0.14 0.18 0.18 rg 48.00 136.00 Td (* Blackhole P150A Tensix L1: 24L 100% pinned in L1 SRAM \(266.25 MiB, 0 B GDDR6 W\)) Tj ET
+BT /F3 8.50 Tf 0.14 0.18 0.18 rg 48.00 118.00 Td (* AMD MI50 gfx906 HBM2/LDS:  14/14 kernels ScratchSize == 0, 0 PCIe RMW atomics) Tj ET
+BT /F3 8.50 Tf 0.14 0.18 0.18 rg 48.00 100.00 Td (* Dual-Silicon Work-Steal:   3x P150A \(HiFi4\) + 5x MI50 \(FP32\) on 225,113 cells) Tj ET
+BT /F3 8.50 Tf 0.14 0.18 0.18 rg 48.00 82.00 Td (* EPYC 7542 Host Control:    0 neural ops; BPE staging + FP64 Kahan KS/W1/SVD only) Tj ET
+BT /F3 8.50 Tf 0.14 0.18 0.18 rg 48.00 72.00 Td (* HZ-SUB-ISA-SDC: S1..S9 + 9/9 negative controls + FP16 overflow & m=128 guards.) Tj ET
+0.70 w 0.72 0.70 0.65 RG 36.00 44.00 m 559.28 44.00 l S
+BT /F1 8.40 Tf 0.25 0.28 0.27 rg 36.00 30.00 Td (imprint of bespoke ontology | Apache-2.0 | Zero-PII Offline Conformance Dossier) Tj ET
+BT /F3 8.00 Tf 0.25 0.28 0.27 rg 360.00 30.00 Td (QMS-ISO-EG-BIOMED-27001-42001-62304-102 | 2026-12-19) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Length 7669 >>
+stream
+0.98 0.98 0.97 rg 0.00 0.00 595.28 841.89 re f
+0.09 0.24 0.19 rg 36.00 756.00 523.28 54.00 re f
+0.58 0.44 0.16 rg 36.00 753.00 523.28 3.00 re f
+BT /F2 11.20 Tf 1.00 1.00 1.00 rg 48.00 788.00 Td (Kolmogorov \(1974\) & Cramer-Kolmogorov \(1948/1975\) MC32 Metrology) Tj ET
+BT /F1 9.00 Tf 0.86 0.93 0.90 rg 48.00 770.00 Td (Cylinder Consistency, Radon-Nikodym Field Invariance, Maximal Inequality & ISO 5725-2:2025) Tj ET
+BT /F3 8.80 Tf 0.94 0.88 0.72 rg 488.00 788.00 Td (Page 3 of 4) Tj ET
+0.11 0.33 0.25 rg 36.00 723.00 4.50 15.00 re f
+BT /F2 11.20 Tf 0.08 0.18 0.15 rg 47.00 726.00 Td (1. Authority Order: Kolmogorov \(1974\) -> Cramer \(pp. 8, 627\) -> ISO 5725-2) Tj ET
+0.60 w 0.76 0.74 0.68 RG 36.00 719.00 m 559.28 719.00 l S
+BT /F1 9.50 Tf 0.13 0.16 0.16 rg 46.00 704.00 Td (Per Kolmogorov's Russian Preface \(p. 8\) and Coda \(p. 627\) to Cramer \(1948 / 1975\), A. N. Kolmogorov) Tj ET
+BT /F1 9.50 Tf 0.13 0.16 0.16 rg 46.00 689.00 Td (\(Nauka, 1974\) governs cylinder consistency \(Ch. III.4\), Stieltjes expectation \(Ch. IV.2\), Radon-Nikodym) Tj ET
+BT /F1 9.50 Tf 0.13 0.16 0.16 rg 46.00 674.00 Td (conditioning invariance \(Ch. V, compactions == 0\), and Maximal Inequality MC32 bounds \(Ch. VI.5\).) Tj ET
+0.11 0.33 0.25 rg 36.00 645.00 4.50 15.00 re f
+BT /F2 11.20 Tf 0.08 0.18 0.15 rg 47.00 648.00 Td (2. Vector Plate 3: Multi-Silicon Empirical Step-CDF Concordance F_M*\(x\)) Tj ET
+0.60 w 0.76 0.74 0.68 RG 36.00 641.00 m 559.28 641.00 l S
+0.97 0.97 0.95 rg 36.00 366.00 523.28 268.00 re f
+0.80 w 0.12 0.33 0.25 RG 36.00 366.00 523.28 268.00 re S
+1.00 1.00 0.99 rg 86.00 408.00 442.00 188.00 re f
+0.80 w 0.22 0.26 0.26 RG 86.00 408.00 442.00 188.00 re S
+0.40 w 0.86 0.88 0.86 RG 86.00 455.00 m 528.00 455.00 l S
+0.40 w 0.86 0.88 0.86 RG 86.00 502.00 m 528.00 502.00 l S
+0.40 w 0.86 0.88 0.86 RG 86.00 549.00 m 528.00 549.00 l S
+0.80 w 0.58 0.20 0.18 RG 86.00 588.48 m 528.00 588.48 l S
+BT /F3 7.80 Tf 0.54 0.16 0.15 rg 94.00 577.48 Td (0.96 Quantile -> Upper-Tail CVaR_0.96 Band) Tj ET
+BT /F3 8.00 Tf 0.20 0.24 0.24 rg 48.00 592.00 Td (1.00) Tj ET
+BT /F3 8.00 Tf 0.20 0.24 0.24 rg 48.00 499.00 Td (0.50) Tj ET
+BT /F3 8.00 Tf 0.20 0.24 0.24 rg 48.00 406.00 Td (0.00) Tj ET
+BT /F2 8.60 Tf 0.14 0.18 0.18 rg 201.00 380.00 Td (Logit / Single-Cell Expression Coordinate x \(Native Units\)) Tj ET
+1.80 w 0.10 0.38 0.25 RG 86.00 408.00 m
+86.00 408.00 l
+86.00 415.83 l
+116.85 415.83 l
+116.85 423.67 l
+148.00 423.67 l
+148.00 431.50 l
+173.23 431.50 l
+173.23 439.33 l
+194.81 439.33 l
+194.81 447.17 l
+213.98 447.17 l
+213.98 455.00 l
+231.47 455.00 l
+231.47 462.83 l
+247.77 462.83 l
+247.77 470.67 l
+263.23 470.67 l
+263.23 478.50 l
+278.12 478.50 l
+278.12 486.33 l
+292.65 486.33 l
+292.65 494.17 l
+307.00 494.17 l
+307.00 502.00 l
+321.35 502.00 l
+321.35 509.83 l
+335.88 509.83 l
+335.88 517.67 l
+350.77 517.67 l
+350.77 525.50 l
+366.23 525.50 l
+366.23 533.33 l
+382.53 533.33 l
+382.53 541.17 l
+400.02 541.17 l
+400.02 549.00 l
+419.19 549.00 l
+419.19 556.83 l
+440.77 556.83 l
+440.77 564.67 l
+466.00 564.67 l
+466.00 572.50 l
+497.15 572.50 l
+497.15 580.33 l
+528.00 580.33 l
+528.00 588.17 l
+528.00 588.17 l
+528.00 596.00 l
+S
+1.30 w 0.12 0.42 0.64 RG 86.00 408.00 m
+86.00 408.00 l
+86.00 415.83 l
+118.28 415.83 l
+118.28 423.67 l
+150.07 423.67 l
+150.07 431.50 l
+175.84 431.50 l
+175.84 439.33 l
+197.86 439.33 l
+197.86 447.17 l
+217.34 447.17 l
+217.34 455.00 l
+234.98 455.00 l
+234.98 462.83 l
+251.29 462.83 l
+251.29 470.67 l
+266.61 470.67 l
+266.61 478.50 l
+281.20 478.50 l
+281.20 486.33 l
+295.30 486.33 l
+295.30 494.17 l
+309.12 494.17 l
+309.12 502.00 l
+322.84 502.00 l
+322.84 509.83 l
+336.67 509.83 l
+336.67 517.67 l
+350.82 517.67 l
+350.82 525.50 l
+365.55 525.50 l
+365.55 533.33 l
+381.15 533.33 l
+381.15 541.17 l
+398.00 541.17 l
+398.00 549.00 l
+416.61 549.00 l
+416.61 556.83 l
+437.75 556.83 l
+437.75 564.67 l
+462.66 564.67 l
+462.66 572.50 l
+493.64 572.50 l
+493.64 580.33 l
+528.00 580.33 l
+528.00 588.17 l
+528.00 588.17 l
+528.00 596.00 l
+S
+0.96 0.97 0.95 rg 311.00 426.00 204.00 48.00 re f
+0.50 w 0.72 0.74 0.70 RG 311.00 426.00 204.00 48.00 re S
+2.00 w 0.10 0.38 0.25 RG 319.00 459.00 m 339.00 459.00 l S
+BT /F2 7.90 Tf 0.10 0.26 0.20 rg 345.00 456.00 Td (F_m*\(x\): MI50 gfx906 / AVX2) Tj ET
+1.50 w 0.12 0.42 0.64 RG 319.00 439.00 m 339.00 439.00 l S
+BT /F2 7.90 Tf 0.10 0.26 0.38 rg 345.00 436.00 Td (G_n*\(x\): P150A HiFi2+FP32acc) Tj ET
+0.11 0.33 0.25 rg 36.00 337.00 4.50 15.00 re f
+BT /F2 11.20 Tf 0.08 0.18 0.15 rg 47.00 340.00 Td (3. Non-Parametric Multi-Silicon Metrology Ledger \(Zero Gaussian Assumption\)) Tj ET
+0.60 w 0.76 0.74 0.68 RG 36.00 333.00 m 559.28 333.00 l S
+0.10 0.25 0.20 rg 36.00 308.00 523.28 20.00 re f
+BT /F2 8.80 Tf 1.00 1.00 1.00 rg 42.00 314.00 Td (ISO Standard) Tj ET
+BT /F2 8.80 Tf 1.00 1.00 1.00 rg 156.00 314.00 Td (Cramer-Kolmogorov Functional) Tj ET
+BT /F2 8.80 Tf 1.00 1.00 1.00 rg 376.00 314.00 Td (Verified Multi-Silicon Gate) Tj ET
+0.97 0.97 0.95 rg 36.00 282.00 523.28 26.00 re f
+0.40 w 0.78 0.77 0.72 RG 36.00 282.00 523.28 26.00 re S
+BT /F2 8.50 Tf 0.10 0.25 0.20 rg 42.00 291.00 Td (ISO Guide 98-3 S1) Tj ET
+BT /F1 8.40 Tf 0.14 0.18 0.18 rg 156.00 291.00 Td (MC32 Lebesgue-Stieltjes int g\(x\) dF_M*) Tj ET
+BT /F1 8.40 Tf 0.14 0.18 0.18 rg 376.00 291.00 Td (FP64 Kahan SE + CVaR_0.96 <= 1.0 sigma) Tj ET
+0.94 0.95 0.93 rg 36.00 256.00 523.28 26.00 re f
+0.40 w 0.78 0.77 0.72 RG 36.00 256.00 523.28 26.00 re S
+BT /F2 8.50 Tf 0.10 0.25 0.20 rg 42.00 265.00 Td (ISO 5725-2:2025) Tj ET
+BT /F1 8.40 Tf 0.14 0.18 0.18 rg 156.00 265.00 Td (Kolmogorov-Smirnov D_KS = sup |F_m* - G_n*|) Tj ET
+BT /F1 8.40 Tf 0.14 0.18 0.18 rg 376.00 265.00 Td (3-silicon BF16 triad mean_r >= 0.98) Tj ET
+0.97 0.97 0.95 rg 36.00 230.00 523.28 26.00 re f
+0.40 w 0.78 0.77 0.72 RG 36.00 230.00 523.28 26.00 re S
+BT /F2 8.50 Tf 0.10 0.25 0.20 rg 42.00 239.00 Td (ISO 5725-2:2025) Tj ET
+BT /F1 8.40 Tf 0.14 0.18 0.18 rg 156.00 239.00 Td (Cramer-von Mises omega^2 & Wasserstein W_1) Tj ET
+BT /F1 8.40 Tf 0.14 0.18 0.18 rg 376.00 239.00 Td (Full-support L2 & L1 density agreement) Tj ET
+0.94 0.95 0.93 rg 36.00 204.00 523.28 26.00 re f
+0.40 w 0.78 0.77 0.72 RG 36.00 204.00 523.28 26.00 re S
+BT /F2 8.50 Tf 0.10 0.25 0.20 rg 42.00 213.00 Td (ISO/IEC 24029-1/-2) Tj ET
+BT /F1 8.40 Tf 0.14 0.18 0.18 rg 156.00 213.00 Td (MC32 KLD + 43-stage SQNR + ISA gates) Tj ET
+BT /F1 8.40 Tf 0.14 0.18 0.18 rg 376.00 213.00 Td (0.001741 nats MC32; HiFi2 0.9999735) Tj ET
+0.94 0.96 0.93 rg 36.00 68.00 523.28 120.00 re f
+0.70 w 0.12 0.33 0.25 RG 36.00 68.00 523.28 120.00 re S
+BT /F2 9.40 Tf 0.09 0.28 0.20 rg 48.00 170.00 Td (Verified EmbeddingGemma-Biomed Multimodal & Single-Cell Audit Scope:) Tj ET
+BT /F1 8.60 Tf 0.15 0.18 0.18 rg 48.00 151.00 Td (1. Study 1 \(225,113 Single Cells, 53 Donors\): GSE160097 + GSE194315 + GSE178833 \(18,080 HGNC genes\).) Tj ET
+BT /F1 8.60 Tf 0.15 0.18 0.18 rg 48.00 134.00 Td (2. Study 2 \(8,192-Token Unchunked Regulatory\): FDA BLA 125433 & H2-vs-H1 5-framing bootstrap.) Tj ET
+BT /F1 8.60 Tf 0.15 0.18 0.18 rg 48.00 117.00 Td (3. Study 3 & 4 \(Multimodal Vision + CellGemma\): 560 soft vision tokens + 50,000-draw PK sensitivity.) Tj ET
+BT /F1 8.60 Tf 0.15 0.18 0.18 rg 48.00 100.00 Td (4. Dual-Edition PHI Isolation: Edition A 100% Zero-PII public; Edition B air-gapped chmod 700 vault.) Tj ET
+BT /F1 8.60 Tf 0.15 0.18 0.18 rg 62.00 83.00 Td (across verified 8-card Full-Gen4 SB-M5-P3-224G \(v1.0.1-edition-a1-kolmogorov-dumitrescu\).) Tj ET
+0.70 w 0.72 0.70 0.65 RG 36.00 44.00 m 559.28 44.00 l S
+BT /F1 8.40 Tf 0.25 0.28 0.27 rg 36.00 30.00 Td (imprint of bespoke ontology | Apache-2.0 | Zero-PII Offline Conformance Dossier) Tj ET
+BT /F3 8.00 Tf 0.25 0.28 0.27 rg 360.00 30.00 Td (QMS-ISO-EG-BIOMED-27001-42001-62304-102 | 2026-12-19) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Length 6840 >>
+stream
+0.98 0.98 0.97 rg 0.00 0.00 595.28 841.89 re f
+0.09 0.24 0.19 rg 36.00 756.00 523.28 54.00 re f
+0.58 0.44 0.16 rg 36.00 753.00 523.28 3.00 re f
+BT /F2 11.20 Tf 1.00 1.00 1.00 rg 48.00 788.00 Td (ISO 27001 A.8.24 Post-Quantum Lock, Bibliography & Auditor Sign-Off) Tj ET
+BT /F1 9.00 Tf 0.86 0.93 0.90 rg 48.00 770.00 Td (Standardized NIST FIPS 205 SLH-DSA-SHA2-256s \(29,792 B\), Hybrid OpenSSH 10+ & Audit Binder) Tj ET
+BT /F3 8.80 Tf 0.94 0.88 0.72 rg 488.00 788.00 Td (Page 4 of 4) Tj ET
+0.11 0.33 0.25 rg 36.00 723.00 4.50 15.00 re f
+BT /F2 11.20 Tf 0.08 0.18 0.15 rg 47.00 726.00 Td (1. ISO/IEC 27001:2022 Annex A.8 & ISO/IEC 42001:2023 Control Summary) Tj ET
+0.60 w 0.76 0.74 0.68 RG 36.00 719.00 m 559.28 719.00 l S
+BT /F2 8.90 Tf 0.09 0.27 0.20 rg 46.00 700.00 Td (A.8.12 Zero Egress:) Tj ET
+BT /F1 8.60 Tf 0.15 0.18 0.18 rg 174.00 700.00 Td (23/27 CLI ELFs: 0 socket/DNS; 4/27: 127.0.0.1 loopback only + IPAddressDeny=any.) Tj ET
+0.30 w 0.82 0.82 0.78 RG 46.00 691.00 m 552.00 691.00 l S
+BT /F2 8.90 Tf 0.09 0.27 0.20 rg 46.00 671.00 Td (A.8.24 NIST FIPS 205:) Tj ET
+BT /F1 8.60 Tf 0.15 0.18 0.18 rg 174.00 671.00 Td (SHA-512 \(2^256 post-Grover\) + standardized 29,792 B SLH-DSA-SHA2-256s \(ACVP KAT\).) Tj ET
+0.30 w 0.82 0.82 0.78 RG 46.00 662.00 m 552.00 662.00 l S
+BT /F2 8.90 Tf 0.09 0.27 0.20 rg 46.00 642.00 Td (A.8.28 & 42001 A.6.2.4:) Tj ET
+BT /F1 8.60 Tf 0.15 0.18 0.18 rg 174.00 642.00 Td (-Wall -Wextra -Werror, 64-bit strides, 188/188 ScratchSize==0, inner-ZIP CA-17 DHF.) Tj ET
+0.30 w 0.82 0.82 0.78 RG 46.00 633.00 m 552.00 633.00 l S
+BT /F2 8.90 Tf 0.09 0.27 0.20 rg 46.00 613.00 Td (42001 A.7.5 Provenance:) Tj ET
+BT /F1 8.60 Tf 0.15 0.18 0.18 rg 174.00 613.00 Td (SHA-512 lineage, Dumitrescu Cap. 5 Applied Ontology overlay & O_RDONLY mounts.) Tj ET
+0.30 w 0.82 0.82 0.78 RG 46.00 604.00 m 552.00 604.00 l S
+BT /F2 8.90 Tf 0.09 0.27 0.20 rg 46.00 584.00 Td (A.8.10 Zero-PII Hygiene:) Tj ET
+BT /F1 8.60 Tf 0.15 0.18 0.18 rg 174.00 584.00 Td (POSIX_FADV_DONTNEED, DEV_SHM_HF_TOK_COUNT == 0, 16/16 sanitize_verifier & uid=0.) Tj ET
+0.30 w 0.82 0.82 0.78 RG 46.00 575.00 m 552.00 575.00 l S
+BT /F2 8.90 Tf 0.09 0.27 0.20 rg 46.00 555.00 Td (HZ-SUB-ISA-SDC:) Tj ET
+BT /F1 8.60 Tf 0.15 0.18 0.18 rg 174.00 555.00 Td (S1..S9 + 9/9 negative controls + 0-MUL dual-ISA proof; see engineering report.) Tj ET
+0.30 w 0.82 0.82 0.78 RG 46.00 546.00 m 552.00 546.00 l S
+0.11 0.33 0.25 rg 36.00 531.00 4.50 15.00 re f
+BT /F2 11.20 Tf 0.08 0.18 0.15 rg 47.00 534.00 Td (2. Locked OpenSSH 10.0+ Hybrid Transport Profile \(99-pq-only.conf\)) Tj ET
+0.60 w 0.76 0.74 0.68 RG 36.00 527.00 m 559.28 527.00 l S
+0.93 0.95 0.93 rg 36.00 434.00 523.28 86.00 re f
+0.70 w 0.12 0.33 0.25 RG 36.00 434.00 523.28 86.00 re S
+BT /F3 8.60 Tf 0.09 0.20 0.16 rg 48.00 502.00 Td (KexAlgorithms sntrup761x25519-sha512@openssh.com,mlkem768x25519-sha256) Tj ET
+BT /F3 8.60 Tf 0.09 0.20 0.16 rg 48.00 487.00 Td (Ciphers chacha20-poly1305@openssh.com,aes256-gcm@openssh.com) Tj ET
+BT /F3 8.60 Tf 0.09 0.20 0.16 rg 48.00 472.00 Td (MACs hmac-sha2-512-etm@openssh.com,umac-128-etm@openssh.com) Tj ET
+BT /F3 8.60 Tf 0.09 0.20 0.16 rg 48.00 457.00 Td (HostKeyAlgorithms ssh-ed25519   |   WarnWeakCrypto yes) Tj ET
+BT /F1 8.10 Tf 0.24 0.28 0.27 rg 48.00 441.00 Td (Hedges ML-KEM-768 module lattices with Streamlined NTRU Prime 761 + X25519 + 512-bit EtM MAC.) Tj ET
+0.11 0.33 0.25 rg 36.00 411.00 4.50 15.00 re f
+BT /F2 11.20 Tf 0.08 0.18 0.15 rg 47.00 414.00 Td (3. Primary Mathematical & Normative Bibliography \(With English Translations\)) Tj ET
+0.60 w 0.76 0.74 0.68 RG 36.00 407.00 m 559.28 407.00 l S
+BT /F2 8.20 Tf 0.10 0.25 0.20 rg 46.00 394.00 Td ([1] A. N. Kolmogorov, Osnovnye ponyatiya teorii veroyatnostey, 2nd ed., Moscow: Nauka, 1974, 120 pp.) Tj ET
+BT /F1 8.00 Tf 0.18 0.21 0.21 rg 62.00 381.00 Td (\(English translation: Foundations of the Theory of Probability, 2nd Russian ed., ed. with A. N. Shiryaev,) Tj ET
+BT /F1 8.00 Tf 0.18 0.21 0.21 rg 62.00 369.00 Td (Moscow: Nauka, 1974; Ch. III.4 cylinder measure, Ch. IV.2 Stieltjes integral, Ch. V Radon-Nikodym, Ch. VI.5.\)) Tj ET
+BT /F2 8.20 Tf 0.10 0.25 0.20 rg 46.00 353.00 Td ([2] B. Dumitrescu, C. Popeea, B. Jora, Metode de calcul numeric matriceal. Algoritmi fundamentali) Tj ET
+BT /F1 8.00 Tf 0.18 0.21 0.21 rg 62.00 340.00 Td (Partea I, Editura ALL Educational, Bucuresti, 1998. \(English translation: Numerical Matrix Methods.) Tj ET
+BT /F1 8.00 Tf 0.18 0.21 0.21 rg 62.00 328.00 Td (Fundamental Algorithms - Part I, ALL Educational Publishing, Politehnica Univ. of Bucharest, 1998.\)) Tj ET
+BT /F2 8.20 Tf 0.10 0.25 0.20 rg 46.00 312.00 Td ([3] H. Cramer, Matematicheskie metody statistiki, trans. A. S. Monin & A. A. Petrov, ed. Academician) Tj ET
+BT /F1 8.00 Tf 0.18 0.21 0.21 rg 62.00 299.00 Td (A. N. Kolmogorov, Moscow: IL, 1948 / Mir, 1975, pp. 8, 9, 627. \(English translation: Mathematical Methods) Tj ET
+BT /F1 8.00 Tf 0.18 0.21 0.21 rg 62.00 287.00 Td (of Statistics, edited by Academician A. N. Kolmogorov, Foreign Literature / Mir Publishers, Moscow.\)) Tj ET
+BT /F2 8.20 Tf 0.10 0.25 0.20 rg 46.00 271.00 Td ([4] Normative Standards: ISO/IEC 27001:2022, ISO/IEC 42001:2023, IEC 62304:2006+AMD1:2015,) Tj ET
+BT /F1 8.00 Tf 0.18 0.21 0.21 rg 62.00 259.00 Td (ISO/IEC Guide 98-3/Suppl 1:2008, ISO 5725-2:2025, ISO/IEC 24029-1/-2, and NIST FIPS 205 \(SLH-DSA\).) Tj ET
+0.11 0.33 0.25 rg 36.00 233.00 4.50 15.00 re f
+BT /F2 11.20 Tf 0.08 0.18 0.15 rg 47.00 236.00 Td (4. Deploying Facility Stage-1 / Stage-2 Audit Binder Sign-Off) Tj ET
+0.60 w 0.76 0.74 0.68 RG 36.00 229.00 m 559.28 229.00 l S
+1.00 1.00 0.99 rg 36.00 62.00 523.28 160.00 re f
+0.70 w 0.68 0.70 0.66 RG 36.00 62.00 523.28 160.00 re S
+BT /F1 8.80 Tf 0.14 0.17 0.17 rg 48.00 202.00 Td (Deploying Organization Legal Name: ____________________________________________________) Tj ET
+BT /F1 8.80 Tf 0.14 0.17 0.17 rg 48.00 180.00 Td (Facility ISMS / AIMS Network Boundary: ________________________________________________) Tj ET
+BT /F1 8.80 Tf 0.14 0.17 0.17 rg 48.00 158.00 Td (Deployed Release Tag & FIPS 205 SLH-DSA Digest: _______________________________________) Tj ET
+BT /F1 8.80 Tf 0.14 0.17 0.17 rg 48.00 136.00 Td (Host Linux Kernel & Silicon Driver Version \(SOUP-03 / SOUP-04\): ________________________) Tj ET
+BT /F1 8.80 Tf 0.14 0.17 0.17 rg 48.00 106.00 Td (Information Security / QMS Lead Signature: _________________________  Date: ____________) Tj ET
+BT /F1 8.80 Tf 0.14 0.17 0.17 rg 48.00 80.00 Td (Clinical / Statistical Metrology Lead Signature: ___________________  Date: ____________) Tj ET
+0.70 w 0.72 0.70 0.65 RG 36.00 44.00 m 559.28 44.00 l S
+BT /F1 8.40 Tf 0.25 0.28 0.27 rg 36.00 30.00 Td (imprint of bespoke ontology | Apache-2.0 | Zero-PII Offline Conformance Dossier) Tj ET
+BT /F3 8.00 Tf 0.25 0.28 0.27 rg 360.00 30.00 Td (QMS-ISO-EG-BIOMED-27001-42001-62304-102 | 2026-12-19) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Title (ISO 27001 42001 IEC 62304 Minimal-SOUP and Kolmogorov-Dumitrescu Conformance Dossier) >>
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000133 00000 n 
+0000000286 00000 n 
+0000000439 00000 n 
+0000000592 00000 n 
+0000000745 00000 n 
+0000000815 00000 n 
+0000000890 00000 n 
+0000000958 00000 n 
+0000009410 00000 n 
+0000016917 00000 n 
+0000024638 00000 n 
+0000031530 00000 n 
+trailer
+<< /Size 15 /Root 1 0 R /Info 14 0 R >>
+startxref
+31646
+%%EOF

@@ -1,0 +1,73 @@
+cff-version: 1.2.0
+title: "embeddinggemma-biomed-cuda-spark: Pure-C++17 / CUDA 13.0 WHT128-HLUT4 Engine for NVIDIA Blackwell (RTX PRO 6000 SM120) and DGX Spark (GB10 aarch64 SM121a)"
+message: "If you use this software, CUDA kernels, or verification methodology, please cite this release, the companion quantized checkpoint, and the upstream google/embeddinggemma-biomed model."
+type: software
+license: Apache-2.0
+version: "v1.0.2-edition-a1-tp3-ring-224g-kolmogorov-dumitrescu"
+date-released: "2026-12-19"
+repository-code: "https://github.com/bespokeontology/embeddinggemma-biomed-cuda-spark"
+url: "https://github.com/bespokeontology/embeddinggemma-biomed-cuda-spark/releases/tag/v1.0.2-edition-a1-tp3-ring-224g-kolmogorov-dumitrescu"
+keywords:
+  - embeddinggemma-biomed
+  - matryoshka-representation-learning
+  - single-cell-genomics
+  - multimodal-biomedical-embeddings
+  - nvidia-blackwell
+  - rtx-pro-6000
+  - sm-120
+  - dgx-spark
+  - gb10
+  - sm-121a
+  - cuda-13
+  - walsh-hadamard-transform
+  - wht128
+  - hlut4
+  - quantization
+  - pure-cpp17
+  - applied-ontology
+  - nist-fips-205
+authors:
+  - name: "bespoke ontology (the kitchen)"
+  - name: "DeepSeek-V4.1-Flash-1214"
+    affiliation: "Co-Engineering and Verification"
+  - name: "Google DeepMind Gemini (Gemini Carbon & Gemini Neon) & Antigravity"
+references:
+  - type: software
+    title: "embeddinggemma-biomed (Health AI Developer Foundations Terms of Use)"
+    authors:
+      - name: "Google"
+    url: "https://huggingface.co/google/embeddinggemma-biomed"
+  - type: software
+    title: "EmbeddingGemma-Biomed-WHT128-HLUT4 quantized checkpoint (HAI-DEF)"
+    authors:
+      - name: "bespoke ontology"
+    url: "https://huggingface.co/kapitoshkina-ai/EmbeddingGemma-Biomed-WHT128-HLUT4"
+  - type: software
+    title: "embeddinggemma-biomed-mi50-p150a bare-metal reference engine (Apache-2.0)"
+    authors:
+      - name: "bespoke ontology"
+    url: "https://github.com/bespokeontology/embeddinggemma-biomed-mi50-p150a"
+  - type: software
+    title: "NIST FIPS 205 SLH-DSA-SHA2-256s (ACVP KAT verified)"
+    authors:
+      - name: "National Institute of Standards and Technology"
+    url: "https://csrc.nist.gov/pubs/fips/205/final"
+abstract: >-
+  Pure-C++17 host and CUDA 13.0 kernel-substrate repository for
+  google/embeddinggemma-biomed on NVIDIA Blackwell RTX PRO 6000 (sm_120) and
+  DGX Spark GB10 (sm_121a aarch64). It provides a 32-lane warp-shuffle WHT128
+  (128-point signed Rademacher Walsh-Hadamard, FP32 accumulation, BF16
+  activations, FP16 activations hard-banned) with HLUT4 dequantization, a
+  guarded 127.0.0.1:8058 loopback frontend whose host build refuses to serve
+  without CUDA, a safetensors geometry and POSIX_FADV_DONTNEED streaming
+  runtime with a 180-minute Spot teardown watchdog, the byte-exact 18,080-gene
+  canonical serializer, a dual-ISA CRC32C implementation, and a CPU-only
+  offline verification suite. The checkpoint geometry is 565,121,600 B with
+  1,067 tensors, 24 text layers and 16 vision layers, audio tower stripped,
+  768d output, trained MRL shells {768, 512, 256}, 128d rejected, and a
+  230,784,064 B packed WHT128-HLUT4+Q8_FFN graph. Zero model weights are
+  redistributed; companion weights are governed by HAI-DEF Terms of Use. This
+  release contains the kernel substrate, loader, frontend, and verification
+  suite; the full 24-layer text + 16-layer vision transformer forward pass is
+  not part of this release and requests that reach it return a structured
+  HTTP 501 rather than fabricated embeddings.

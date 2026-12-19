@@ -1,0 +1,53 @@
+{
+  "schema": "bespoke-ontology.iso-technical-evidence.v1",
+  "controls_verified": [
+    "ISO/IEC 27001:2022 A.8.12",
+    "ISO/IEC 27001:2022 A.8.24",
+    "ISO/IEC 27001:2022 A.8.28",
+    "ISO/IEC 42001:2023 A.4.4",
+    "ISO/IEC 42001:2023 A.7.5",
+    "IEC 62304 Clause 5.1.7 Minimal-SOUP",
+    "NIST FIPS 205 SLH-DSA-SHA2-256s (29,792 B ACVP KAT Verified)"
+  ],
+  "nist_fips_180_4_kat_pass": true,
+  "stateless_hash_tree_slhdsa_kat_pass": true,
+  "nist_fips_205_slh_dsa_sha2_256s_acvp_kat_pass": true,
+  "slhdsa_algorithm": "SLH-DSA-SHA2-256s",
+  "slhdsa_standard": "NIST FIPS 205 (2024-08-13)",
+  "slhdsa_sig_bytes": 29792,
+  "slhdsa_acvp_kat_tcids": [81, 195],
+  "slhdsa_merkle_root": "7910930707fa52a86b0e56f8441f513d355eddbdf07b68dd243ba699bb2ba0de",
+  "negative_contraband_elf_test_pass": true,
+  "openssh_pqc_99_pq_only": {
+    "file_found": true,
+    "kex_sntrup761_mlkem768_exact": true,
+    "ciphers_chacha20_aes256gcm_exact": true,
+    "macs_hmac_sha512_etm_exact": true,
+    "hostkeys_ed25519_exact": true,
+    "warn_weak_crypto_yes": true,
+    "overall_pass": true
+  },
+  "audited_elf64_binaries": [
+    {
+      "name": "iso_evidence_verifier",
+      "arch": "x86_64",
+      "bytes": 171664,
+      "sha256": "dbe2ebc7f834de502dd36330f886adf4b1ce051a4c9e34572c492ca01f5ff1b5",
+      "sha512": "ca2ddd1ede309ac740abfcd8409088980d514f4604670d01ab38f99893b321af9821c4be898fec6a6474096a7319e3e35d268bb62259b04ba8f291a522218398",
+      "dt_needed_count": 3,
+      "dt_needed": ["libstdc++.so.6", "libgcc_s.so.1", "libc.so.6"],
+      "undefined_dynsym_count": 63,
+      "forbidden_libs_count": 0,
+      "unmapped_soup_libs_count": 0,
+      "forbidden_symbols_count": 0,
+      "pie_et_dyn": true,
+      "pt_load_count": 4,
+      "rwx_pt_load_count": 0,
+      "nx_stack": true,
+      "relro_mode": "full",
+      "zero_rwx_and_nx_pass": true,
+      "zero_egress_pass": true
+    }
+  ],
+  "overall_status": "PASS"
+}

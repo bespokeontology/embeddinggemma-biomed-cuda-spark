@@ -1,0 +1,15 @@
+{
+  "audit": "IV_GOLIMUMAB_WEEK16_PK_CLEARANCE_SENSITIVITY_50PCT_MTX_STEPDOWN",
+  "baseline_week8_trough_ug_ml": 1.50,
+  "dosing_interval_days": 56,
+  "fda_bla125433_half_life_days": 14.0,
+  "calibrated_dose_over_vd_ug_ml": 22.500000,
+  "scenarios": [
+    {"cl_increase_pct": 0.000000, "new_half_life_days": 14.000000, "week16_trough_det_ug_ml": 1.500000, "new_steady_state_ug_ml": 1.500000, "mc50k_cv18pct": {"p05": 0.586201, "median": 1.495748, "p95": 3.037621, "P_lt_0_70": 0.087540, "P_lt_1_00": 0.223200}, "mc50k_cv25pct": {"p05": 0.374505, "median": 1.481792, "p95": 3.755111, "P_lt_0_70": 0.164420, "P_lt_1_00": 0.291760}},
+    {"cl_increase_pct": 9.000000, "new_half_life_days": 12.844037, "week16_trough_det_ug_ml": 1.168747, "new_steady_state_ug_ml": 1.151790, "mc50k_cv18pct": {"p05": 0.413709, "median": 1.170682, "p95": 2.513988, "P_lt_0_70": 0.194380, "P_lt_1_00": 0.389680}, "mc50k_cv25pct": {"p05": 0.254590, "median": 1.166613, "p95": 3.205280, "P_lt_0_70": 0.265200, "P_lt_1_00": 0.419740}},
+    {"cl_increase_pct": 15.000000, "new_half_life_days": 12.173913, "week16_trough_det_ug_ml": 0.989631, "new_steady_state_ug_ml": 0.967681, "mc50k_cv18pct": {"p05": 0.331760, "median": 0.985320, "p95": 2.208051, "P_lt_0_70": 0.288460, "P_lt_1_00": 0.511020}, "mc50k_cv25pct": {"p05": 0.203818, "median": 0.987663, "p95": 2.870211, "P_lt_0_70": 0.336380, "P_lt_1_00": 0.506220}},
+    {"cl_increase_pct": 20.000000, "new_half_life_days": 11.666667, "week16_trough_det_ug_ml": 0.861524, "new_steady_state_ug_ml": 0.837751, "mc50k_cv18pct": {"p05": 0.277812, "median": 0.861941, "p95": 2.000111, "P_lt_0_70": 0.366600, "P_lt_1_00": 0.600480}, "mc50k_cv25pct": {"p05": 0.162376, "median": 0.864153, "p95": 2.594301, "P_lt_0_70": 0.402680, "P_lt_1_00": 0.573540}},
+    {"cl_increase_pct": 25.000000, "new_half_life_days": 11.200000, "week16_trough_det_ug_ml": 0.750000, "new_steady_state_ug_ml": 0.725806, "mc50k_cv18pct": {"p05": 0.228445, "median": 0.747677, "p95": 1.813109, "P_lt_0_70": 0.456380, "P_lt_1_00": 0.686660}, "mc50k_cv25pct": {"p05": 0.132340, "median": 0.747193, "p95": 2.372356, "P_lt_0_70": 0.469300, "P_lt_1_00": 0.639480}},
+    {"cl_increase_pct": 30.000000, "new_half_life_days": 10.769231, "week16_trough_det_ug_ml": 0.652913, "new_steady_state_ug_ml": 0.629224, "mc50k_cv18pct": {"p05": 0.191232, "median": 0.654976, "p95": 1.632401, "P_lt_0_70": 0.541040, "P_lt_1_00": 0.755800}, "mc50k_cv25pct": {"p05": 0.106627, "median": 0.651254, "p95": 2.163441, "P_lt_0_70": 0.532200, "P_lt_1_00": 0.697200}}
+  ]
+}

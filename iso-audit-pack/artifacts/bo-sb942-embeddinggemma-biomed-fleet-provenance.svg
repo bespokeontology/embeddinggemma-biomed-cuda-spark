@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="EmbeddingGemma-Biomed four endpoint provenance plate"><metadata id="ca-sb942-provenance"><ca-sb942-disclosure statute="Cal. Bus. and Prof. Code 22757.3" provider="bespoke ontology" system="EmbeddingGemma-Biomed-WHT128-HLUT4" version="v1.0.0-day0-iso-ca17" utc_timestamp="2026-12-17T00:00:00Z" unique_id="bo-sb942-8919650f08bc3bd586293b0e543f6855" body_sha512="8919650f08bc3bd586293b0e543f6855d565e5ebb4f26670f1b5bbf183e07813ad03d654e747586694ba28eda01b1d7e2b10fb42abc2ca35bbce7a2bd640ab81" ai_generated="true"/></metadata>
+
+<rect width="960" height="540" fill="#0e121c"/>
+<rect x="16" y="16" width="928" height="508" fill="none" stroke="#405c8a" stroke-width="2"/>
+<text x="36" y="54" fill="#48d0f5" font-family="monospace" font-size="22" font-weight="bold">EMBEDDINGGEMMA-BIOMED WHT128-HLUT4 FLEET PROVENANCE</text>
+<text x="36" y="78" fill="#eef3fc" font-family="monospace" font-size="12">SB 942 (Cal. Bus. and Prof. Code 22757.2 / 22757.3) LATENT PROVENANCE PLATE | BESPOKE ONTOLOGY</text>
+<rect x="36" y="100" width="440" height="150" fill="#181f30" stroke="#405c8a"/>
+<text x="52" y="126" fill="#4cd98a" font-family="monospace" font-size="14" font-weight="bold">ENDPOINT 1 | HUGGING FACE HUB</text>
+<text x="52" y="150" fill="#eef3fc" font-family="monospace" font-size="11">kapitoshkina-ai/EmbeddingGemma-Biomed-WHT128-HLUT4</text>
+<text x="52" y="172" fill="#eef3fc" font-family="monospace" font-size="11">HAI-DEF TERMS | SINGLE TREE base_model:quantized</text>
+<text x="52" y="194" fill="#eef3fc" font-family="monospace" font-size="11">550,965,824 B SAFETENSORS | 8,192 B DMA ALIGNED</text>
+<text x="52" y="216" fill="#f5b642" font-family="monospace" font-size="11">29,792 B NIST FIPS 205 SLH-DSA-SHA2-256S</text>
+<text x="52" y="238" fill="#a880fa" font-family="monospace" font-size="11">0 WEIGHTS IN ENGINE REPOS | 0 PYTHON IN BARE METAL</text>
+<rect x="488" y="100" width="436" height="150" fill="#181f30" stroke="#405c8a"/>
+<text x="504" y="126" fill="#48d0f5" font-family="monospace" font-size="14" font-weight="bold">ENDPOINT 2 | BARE METAL SB-M5-P3-224G</text>
+<text x="504" y="150" fill="#eef3fc" font-family="monospace" font-size="11">3x TENSTORRENT BLACKHOLE P150A L1 SRAM</text>
+<text x="504" y="172" fill="#eef3fc" font-family="monospace" font-size="11">5x AMD MI50 gfx906 FP32 | 16/16 ZERO SCRATCH</text>
+<text x="504" y="194" fill="#eef3fc" font-family="monospace" font-size="11">APACHE-2.0 | 0 .py | 0 WEIGHT FILES</text>
+<text x="504" y="216" fill="#f5b642" font-family="monospace" font-size="11">GATE-0 PARITY 1.0000000 / 0.9999171 / 0.9978781</text>
+<text x="504" y="238" fill="#a880fa" font-family="monospace" font-size="11">225,113 CELLS | 1,179,033,502 TOKENS</text>
+<rect x="36" y="266" width="440" height="150" fill="#181f30" stroke="#405c8a"/>
+<text x="52" y="292" fill="#4cd98a" font-family="monospace" font-size="14" font-weight="bold">ENDPOINT 3 | GOOGLE CLOUD TPU AND FREE COLAB</text>
+<text x="52" y="316" fill="#eef3fc" font-family="monospace" font-size="11">TRILLIUM v6e-1 / v6e-8 | COLAB v5e-1 / v6e-1</text>
+<text x="52" y="338" fill="#eef3fc" font-family="monospace" font-size="11">JAX PALLAS | 128 MiB VMEM | ALL HBM WEIGHTS</text>
+<text x="52" y="360" fill="#eef3fc" font-family="monospace" font-size="11">APACHE-2.0 | 0 WEIGHT FILES | 3-CLICK NOTEBOOK</text>
+<text x="52" y="382" fill="#f5b642" font-family="monospace" font-size="11">525.44 MiB BF16 / 206.59 MiB PACKED FITS 16 GB HBM</text>
+<text x="52" y="404" fill="#a880fa" font-family="monospace" font-size="11">0 B ICI CROSS CHIP WEIGHT TRAFFIC</text>
+<rect x="488" y="266" width="436" height="150" fill="#181f30" stroke="#405c8a"/>
+<text x="504" y="292" fill="#48d0f5" font-family="monospace" font-size="14" font-weight="bold">ENDPOINT 4 | NVIDIA BLACKWELL AND DGX SPARK</text>
+<text x="504" y="316" fill="#eef3fc" font-family="monospace" font-size="11">RTX PRO 6000 SM120 | DGX SPARK GB10 SM121a</text>
+<text x="504" y="338" fill="#eef3fc" font-family="monospace" font-size="11">PURE C++17 CUDA 13.0 | WARP SHUFFLE WHT128</text>
+<text x="504" y="360" fill="#eef3fc" font-family="monospace" font-size="11">0 B SHARED MEMORY | 0 __syncthreads | 0 B SPILL</text>
+<text x="504" y="382" fill="#f5b642" font-family="monospace" font-size="11">FP32 ACCUMULATION | FP16 ACTIVATIONS BANNED</text>
+<text x="504" y="404" fill="#a880fa" font-family="monospace" font-size="11">POSIX_FADV_DONTNEED UMA STREAMING</text>
+<text x="36" y="452" fill="#eef3fc" font-family="monospace" font-size="12">17/17 CALIFORNIA STATUTORY | 22 ISO IEC AAMI FDA NIST STANDARDS | EO 14363 GENESIS MISSION</text>
+<text x="36" y="476" fill="#eef3fc" font-family="monospace" font-size="12">APPLIED ONTOLOGY OP-1..OP-5 | KOLMOGOROV 1974 | CRAMER 1975 | DUMITRESCU 1998</text>
+<text x="36" y="500" fill="#4cd98a" font-family="monospace" font-size="12">AI GENERATED GRAPHIC | OFFLINE VERIFIER: california_statutory_verifier --verify-sb942</text>
+</svg>
