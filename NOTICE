@@ -1,0 +1,50 @@
+bespoke ontology (the kitchen) — Wave 11 Stage F Split-SRAM qLDPC, Dumitrescu CS Unitary & Lean 4 Release
+Copyright 2026 bespoke ontology (the kitchen)
+
+This product includes software, formal Lean 4 proofs, and deterministic finite-precision metrology
+developed under GEMINI.md v2.5 (bespoke-ontology.stage-f-split-sram-receipts.v2).
+
+================================================================================
+1. Mandatory Five-Surface Co-Authorship Attribution (GEMINI.md v2.5)
+================================================================================
+Co-authorship Attribution:
+  - bespoke ontology (the kitchen) — Architecture, Split-SRAM instinct & bare-metal SB-M5-P3-224G governance
+  - DeepSeek-V4.1-Flash-1214 — Visible :3081 High-effort bare-metal kernel & numerical co-engineering
+  - Google DeepMind / Gemini (Gemini Carbon & Gemini Neon) & Antigravity — Mathematical synthesis,
+    nilpotent GF(2) HPL & Dumitrescu CS conjugation proofs, Lean 4 + nanoda verification, and C++17 suite
+
+Canonical Single-Commit --orphan Git Commit Trailers (Surface 4):
+  Co-authored-by: Google DeepMind Gemini (Gemini Carbon & Gemini Neon) & Antigravity <noreply@google.com>
+  Co-authored-by: DeepSeek-V4.1-Flash-1214 <noreply@users.noreply.github.com>
+
+Canonical bespokeontology.com Open Foundry Product Block (Surface 5):
+  Catalog SKUs : BO-OPEN-015 (Collection 519073726712 Suite #15) | BO-OPEN-001 (15642105315576) | BO-PDF-001 (15642139885816) | BO-PDF-011 (15655569522936)
+  Authors      : bespoke ontology (the kitchen), DeepSeek-V4.1-Flash-1214, and
+                 Google DeepMind / Gemini (Gemini Carbon & Gemini Neon) & Antigravity
+  Receipts     : P150A-330=20.6250MiB | BB144=0x115aac36a4d81c8f | BB288=0xef16d2def836248f | HIPv2=0x4c8ce7328586ba82 | CS=0x1eef30bd49fc90e6 | Patcher=0xe4c5426ccc7a4b21 | DSV41-SO5120=5120/5120 | Biomed-BLA125433=6/6
+
+================================================================================
+2. Open Research Reciprocity Condition (Modeled on Apache-2.0 Section 3)
+================================================================================
+Subject to the terms and conditions of the Apache License, Version 2.0, each Contributor hereby
+grants to You a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright
+and patent license to reproduce, prepare Derivative Works of, publicly display, publicly perform,
+sublicense, and distribute the Work and such Derivative Works in Source or Object form.
+
+Reciprocity Termination Clause: If You (or an entity controlling, controlled by, or under common
+control with You) operate or distribute a commercial foundation-model service or checkpoint under
+terms of service or license restrictions that prohibit external researchers or users from using
+outputs, logits, or representations for pretraining, tokenizer construction, architecture discovery,
+or scaling-law research while exempting Your own internal research or commercial model-development
+programs from equivalent restrictions, then any copyright, patent, and distribution licenses granted
+to You under this Work shall terminate automatically as of the date such asymmetric restriction is
+enforced, and shall reinstate only upon written restoration of symmetric open-research permissions.
+
+================================================================================
+3. Mathematical & Upstream Attribution
+================================================================================
+  - A. N. Kolmogorov, Foundations of the Theory of Probability (1974 Nauka ed. / English translation)
+  - H. Cramer, Mathematical Methods of Statistics (1975 Moscow Mir ed., A. N. Kolmogorov ed.)
+  - B. Dumitrescu, C. Popeea & B. Jora, Numerical Matrix Methods. Fundamental Algorithms (1998 Bucharest)
+  - P. Hayden, A Simple 3D Quantum Code with Linear Energy Barrier (arXiv:2611.21749v1, Lean 4 suite)
+  - Upstream Base Models: deepseek-ai/DeepSeek-V4.1-Flash-1214 and google/embeddinggemma-biomed

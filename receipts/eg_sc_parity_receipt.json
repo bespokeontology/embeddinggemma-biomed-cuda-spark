@@ -1,0 +1,10 @@
+{
+  "schema": "eg_sc_canonical_serializer_parity_v1",
+  "golden_fixture_ok": true,
+  "canonical_genes_loaded": true,
+  "canonical_genes_count": 18080,
+  "fixture_16rows": "Expressed genes: 10. Expression histogram (log1p, bin=0.5): 3.5:1 4.5:2 5.5:3 6.0:2 7.5:2. Genes: 8.36: CD74; 8.18: ACTB; 6.10: CD8A; 6.06: CD3E; 5.97: NOC2L; 5.77: CD3D; 5.66: SAMD11; 4.97: IL7R; 4.68: MS4A1; 3.60: NKG7",
+  "fixture_topn3": "Expressed genes: 10. Expression histogram (log1p, bin=0.5): 3.5:1 4.5:2 5.5:3 6.0:2 7.5:2. Genes: 8.36: CD74; 8.18: ACTB; 6.10: CD8A",
+  "golden_fixture": "Expressed genes: 6. Expression histogram (log1p, bin=0.5): 4.0:2 5.5:1 6.0:2 7.5:1. Genes: 9.03: CD74; 6.44: CD3E, CD3D; 5.63: IL7R; 4.25: MS4A1, NKG7",
+  "failures": 0
+}

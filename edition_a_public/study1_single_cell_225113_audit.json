@@ -1,0 +1,88 @@
+{
+  "study": "STUDY1_225113_CELL_FOXP3_STRATIFIED_MATRYOSHKA_MANIFOLD",
+  "model": "google/embeddinggemma-biomed",
+  "backend": "8_ACCEL_3x_Blackhole_P150A_L1_SRAM_PRIMARY_plus_5x_AMD_MI50_FP32",
+  "cpu_neural_ops": 0,
+  "p150a_gddr6_weight_bytes": 0,
+  "p150a_cells_embedded": 59105,
+  "p150a_tokens_embedded": 378272000,
+  "mi50_cells_embedded": 166010,
+  "mi50_tokens_embedded": 800761502,
+  "total_cells": 225113,
+  "total_donors": 53,
+  "total_nan_inf": 0,
+  "embed_wall_sec": 13351.750392,
+  "cells_per_sec": 16.860186,
+  "subcohorts": {
+    "GSE178833_B27pos_AqH": {"n_total": 9268, "n_gate1a_raw": 61, "n_gate1a_foxp3_matched": 61, "n_gate1b_eff": 1139, "gate1a_mean_FOXP3": 2.546906, "gate1a_mean_ENTPD1": 0.114215, "gate1a_mean_NT5E": 0.000000, "gate1a_mean_ADORA2A": 0.000000, "gate1a_mean_ATIC": 0.147809, "gate1a_mean_GRK2": 0.284906, "gate1a_GRK2_to_ADORA2A_ratio": 284906.052175, "gate1a_mean_NPM1": 0.000000, "gate1a_mean_HSP90AB1": 1.246511},
+    "GSE178833_B27neg_AqH": {"n_total": 2456, "n_gate1a_raw": 34, "n_gate1a_foxp3_matched": 8, "n_gate1b_eff": 896, "gate1a_mean_FOXP3": 2.251183, "gate1a_mean_ENTPD1": 0.000000, "gate1a_mean_NT5E": 0.000000, "gate1a_mean_ADORA2A": 0.000000, "gate1a_mean_ATIC": 0.149237, "gate1a_mean_GRK2": 0.305940, "gate1a_GRK2_to_ADORA2A_ratio": 305940.210819, "gate1a_mean_NPM1": 0.000000, "gate1a_mean_HSP90AB1": 1.181937},
+    "GSE178833_Ctrl_AqH": {"n_total": 580, "n_gate1a_raw": 1, "n_gate1a_foxp3_matched": 1, "n_gate1b_eff": 15, "gate1a_mean_FOXP3": 2.129766, "gate1a_mean_ENTPD1": 0.000000, "gate1a_mean_NT5E": 0.000000, "gate1a_mean_ADORA2A": 0.000000, "gate1a_mean_ATIC": 0.000000, "gate1a_mean_GRK2": 0.000000, "gate1a_GRK2_to_ADORA2A_ratio": 0.000000, "gate1a_mean_NPM1": 0.000000, "gate1a_mean_HSP90AB1": 2.129766},
+    "GSE194315_AXI_PBMC": {"n_total": 20394, "n_gate1a_raw": 57, "n_gate1a_foxp3_matched": 7, "n_gate1b_eff": 4886, "gate1a_mean_FOXP3": 2.124191, "gate1a_mean_ENTPD1": 0.000000, "gate1a_mean_NT5E": 0.000000, "gate1a_mean_ADORA2A": 0.000000, "gate1a_mean_ATIC": 0.000000, "gate1a_mean_GRK2": 0.626880, "gate1a_GRK2_to_ADORA2A_ratio": 626880.100795, "gate1a_mean_NPM1": 0.000000, "gate1a_mean_HSP90AB1": 2.240125},
+    "GSE194315_Healthy_PBMC": {"n_total": 84001, "n_gate1a_raw": 225, "n_gate1a_foxp3_matched": 28, "n_gate1b_eff": 20187, "gate1a_mean_FOXP3": 2.392995, "gate1a_mean_ENTPD1": 0.192628, "gate1a_mean_NT5E": 0.056168, "gate1a_mean_ADORA2A": 0.000000, "gate1a_mean_ATIC": 0.172135, "gate1a_mean_GRK2": 0.377556, "gate1a_GRK2_to_ADORA2A_ratio": 377556.025982, "gate1a_mean_NPM1": 0.000000, "gate1a_mean_HSP90AB1": 1.700052},
+    "GSE160097_JIA_SF": {"n_total": 57512, "n_gate1a_raw": 12948, "n_gate1a_foxp3_matched": 610, "n_gate1b_eff": 44083, "gate1a_mean_FOXP3": 2.501129, "gate1a_mean_ENTPD1": 0.479854, "gate1a_mean_NT5E": 0.000000, "gate1a_mean_ADORA2A": 0.200948, "gate1a_mean_ATIC": 0.450964, "gate1a_mean_GRK2": 0.207226, "gate1a_GRK2_to_ADORA2A_ratio": 1.031245, "gate1a_mean_NPM1": 0.000000, "gate1a_mean_HSP90AB1": 1.912899},
+    "GSE160097_JIA_Blood": {"n_total": 50902, "n_gate1a_raw": 9090, "n_gate1a_foxp3_matched": 610, "n_gate1b_eff": 30312, "gate1a_mean_FOXP3": 2.495580, "gate1a_mean_ENTPD1": 0.342843, "gate1a_mean_NT5E": 0.009758, "gate1a_mean_ADORA2A": 0.172738, "gate1a_mean_ATIC": 0.478062, "gate1a_mean_GRK2": 0.222036, "gate1a_GRK2_to_ADORA2A_ratio": 1.285394, "gate1a_mean_NPM1": 0.000000, "gate1a_mean_HSP90AB1": 1.687575}
+  },
+  "foxp3_matching_audit": {
+    "raw_B27pos_vs_JIA_SF_foxp3_D_KS": 0.224084,
+    "matched_B27pos_vs_JIA_SF_foxp3_D_KS": 0.055738,
+    "matched_B27pos_vs_JIA_SF_foxp3_p": 0.994074,
+    "matched_B27pos_vs_AXI_PBMC_foxp3_D_KS": 0.377049,
+    "matched_B27pos_vs_AXI_PBMC_foxp3_p": 0.262955
+  },
+  "matryoshka_shells": {
+    "256d": {
+      "gate_1a_foxp3_matched_tregs": {
+      "B27pos_AqH_vs_AXI_PBMC": {"centroid_cos": 0.864066, "radial_W1": 0.103200, "radial_D_KS": 0.983607, "radial_ks_p": 2.047967e-06, "axis_W1": 0.477123, "axis_D_KS": 1.000000, "cvar96_a": 0.181904, "cvar96_b": 0.217900, "kurt_a": 1.384039, "kurt_b": -0.135586, "dumitrescu_theta_min_deg": 64.639707, "dumitrescu_theta_max_deg": 90.000000, "dumitrescu_mean_cos": 0.204623, "grassmann_chordal": 2.559650},
+      "B27pos_AqH_vs_JIA_SF": {"centroid_cos": 0.855308, "radial_W1": 0.102014, "radial_D_KS": 0.959016, "radial_ks_p": 2.415814e-46, "axis_W1": 0.495177, "axis_D_KS": 1.000000, "cvar96_a": 0.181904, "cvar96_b": 0.229682, "kurt_a": 1.384039, "kurt_b": -0.004220, "dumitrescu_theta_min_deg": 59.570261, "dumitrescu_theta_max_deg": 88.053250, "dumitrescu_mean_cos": 0.293843, "grassmann_chordal": 2.664880},
+      "B27pos_AqH_vs_JIA_Blood": {"centroid_cos": 0.852418, "radial_W1": 0.103828, "radial_D_KS": 0.954098, "radial_ks_p": 7.125403e-46, "axis_W1": 0.500383, "axis_D_KS": 1.000000, "cvar96_a": 0.181904, "cvar96_b": 0.231225, "kurt_a": 1.384039, "kurt_b": 0.071009, "dumitrescu_theta_min_deg": 56.152909, "dumitrescu_theta_max_deg": 87.443552, "dumitrescu_mean_cos": 0.267905, "grassmann_chordal": 2.684990},
+      "B27pos_AqH_vs_B27neg_AqH_intra_tissue": {"centroid_cos": 0.960079, "radial_W1": 0.030915, "radial_D_KS": 0.721311, "radial_ks_p": 5.072522e-04, "axis_W1": 0.257047, "axis_D_KS": 1.000000, "cvar96_a": 0.181904, "cvar96_b": 0.144571, "kurt_a": 1.384039, "kurt_b": -0.720629, "dumitrescu_theta_min_deg": 55.191720, "dumitrescu_theta_max_deg": 90.000000, "dumitrescu_mean_cos": 0.301814, "grassmann_chordal": 2.646080},
+      "AXI_PBMC_vs_Healthy_PBMC_intra_tissue": {"centroid_cos": 0.985238, "radial_W1": 0.028202, "radial_D_KS": 0.607143, "radial_ks_p": 1.765447e-02, "axis_W1": 0.157915, "axis_D_KS": 0.964286, "cvar96_a": 0.099428, "cvar96_b": 0.156135, "kurt_a": -0.336488, "kurt_b": -0.401122, "dumitrescu_theta_min_deg": 55.016355, "dumitrescu_theta_max_deg": 90.000000, "dumitrescu_mean_cos": 0.318780, "grassmann_chordal": 2.459466},
+      "JIA_SF_vs_JIA_Blood_tissue_shift": {"centroid_cos": 0.978211, "radial_W1": 0.019396, "radial_D_KS": 0.488525, "radial_ks_p": 1.440551e-64, "axis_W1": 0.195776, "axis_D_KS": 0.837705, "cvar96_a": 0.132857, "cvar96_b": 0.144718, "kurt_a": 6.142878, "kurt_b": 3.442191, "dumitrescu_theta_min_deg": 26.167678, "dumitrescu_theta_max_deg": 88.559322, "dumitrescu_mean_cos": 0.623607, "grassmann_chordal": 2.063600},
+      "donor_bootstrap_2000_B27_AXI_vs_JIA_SF": {"n_donors": [4,5,7], "delta_cos_obs": 0.008758, "delta_cos_ci99": [-0.034198, 0.018020], "delta_radial_dist_obs": -0.001186, "delta_radial_dist_ci99": [-0.012552, 0.014615], "prob_AXI_closer_than_JIA_SF": 0.590500},
+      "variance_decomposition_R2": {"tissue_R2_pooled": 0.132675, "subcohort_total_R2_pooled": 0.175352, "residual_within_tissue_R2": 0.042677, "intra_AqH_B27pos_vs_B27neg_R2": 0.036180, "intra_PBMC_AXI_vs_Healthy_R2": 0.024036, "intra_JIA_SF_vs_Blood_tissue_R2": 0.073673}
+      },
+      "gate_1b_effector_cd8_th17": {
+      "B27pos_AqH_vs_AXI_PBMC": {"centroid_cos": 0.885276, "radial_W1": 0.097312, "radial_D_KS": 0.931465, "radial_ks_p": 0.000000e+00, "axis_W1": 0.426080, "axis_D_KS": 0.995643, "cvar96_a": 0.195450, "cvar96_b": 0.251152, "kurt_a": 1.736665, "kurt_b": 0.117199, "dumitrescu_theta_min_deg": 38.915110, "dumitrescu_theta_max_deg": 83.758773, "dumitrescu_mean_cos": 0.355909, "grassmann_chordal": 2.567180},
+      "B27pos_AqH_vs_JIA_SF": {"centroid_cos": 0.873142, "radial_W1": 0.088603, "radial_D_KS": 0.931978, "radial_ks_p": 0.000000e+00, "axis_W1": 0.453680, "axis_D_KS": 0.999478, "cvar96_a": 0.195450, "cvar96_b": 0.239581, "kurt_a": 1.736665, "kurt_b": -0.017747, "dumitrescu_theta_min_deg": 48.359212, "dumitrescu_theta_max_deg": 88.935370, "dumitrescu_mean_cos": 0.333529, "grassmann_chordal": 2.603858},
+      "B27pos_AqH_vs_B27neg_AqH": {"centroid_cos": 0.962484, "radial_W1": 0.015655, "radial_D_KS": 0.392402, "radial_ks_p": 3.006756e-68, "axis_W1": 0.245730, "axis_D_KS": 0.782456, "cvar96_a": 0.195450, "cvar96_b": 0.180120, "kurt_a": 1.736665, "kurt_b": 1.438508, "dumitrescu_theta_min_deg": 26.398921, "dumitrescu_theta_max_deg": 86.260249, "dumitrescu_mean_cos": 0.588808, "grassmann_chordal": 2.120446}
+      },
+      "gate_1c_purinergic_minus_ribosomal_axis": {"B27pos_mean": 0.128145, "AXI_mean": 0.101074, "JIA_SF_mean": 0.095826, "B27pos_vs_JIA_SF_D_KS": 0.655738, "B27pos_vs_JIA_SF_W1": 0.032319, "B27pos_vs_AXI_D_KS": 0.627635, "B27pos_vs_AXI_W1": 0.027071}
+    },
+    "512d": {
+      "gate_1a_foxp3_matched_tregs": {
+      "B27pos_AqH_vs_AXI_PBMC": {"centroid_cos": 0.855397, "radial_W1": 0.106470, "radial_D_KS": 0.983607, "radial_ks_p": 2.047967e-06, "axis_W1": 0.486199, "axis_D_KS": 1.000000, "cvar96_a": 0.200038, "cvar96_b": 0.236587, "kurt_a": 1.192435, "kurt_b": 0.342428, "dumitrescu_theta_min_deg": 67.106278, "dumitrescu_theta_max_deg": 90.000000, "dumitrescu_mean_cos": 0.195755, "grassmann_chordal": 2.572543},
+      "B27pos_AqH_vs_JIA_SF": {"centroid_cos": 0.844842, "radial_W1": 0.107930, "radial_D_KS": 0.949180, "radial_ks_p": 2.089971e-45, "axis_W1": 0.506340, "axis_D_KS": 1.000000, "cvar96_a": 0.200038, "cvar96_b": 0.248442, "kurt_a": 1.192435, "kurt_b": -0.054115, "dumitrescu_theta_min_deg": 57.964572, "dumitrescu_theta_max_deg": 87.701313, "dumitrescu_mean_cos": 0.276909, "grassmann_chordal": 2.677617},
+      "B27pos_AqH_vs_JIA_Blood": {"centroid_cos": 0.840394, "radial_W1": 0.111203, "radial_D_KS": 0.944262, "radial_ks_p": 6.096153e-45, "axis_W1": 0.513834, "axis_D_KS": 1.000000, "cvar96_a": 0.200038, "cvar96_b": 0.251158, "kurt_a": 1.192435, "kurt_b": 0.074988, "dumitrescu_theta_min_deg": 55.535876, "dumitrescu_theta_max_deg": 89.932446, "dumitrescu_mean_cos": 0.240741, "grassmann_chordal": 2.702182},
+      "B27pos_AqH_vs_B27neg_AqH_intra_tissue": {"centroid_cos": 0.956624, "radial_W1": 0.032231, "radial_D_KS": 0.704918, "radial_ks_p": 7.358891e-04, "axis_W1": 0.264703, "axis_D_KS": 1.000000, "cvar96_a": 0.200038, "cvar96_b": 0.152790, "kurt_a": 1.192435, "kurt_b": -1.410304, "dumitrescu_theta_min_deg": 55.387194, "dumitrescu_theta_max_deg": 90.000000, "dumitrescu_mean_cos": 0.295819, "grassmann_chordal": 2.653268},
+      "AXI_PBMC_vs_Healthy_PBMC_intra_tissue": {"centroid_cos": 0.982595, "radial_W1": 0.033837, "radial_D_KS": 0.714286, "radial_ks_p": 2.869995e-03, "axis_W1": 0.169424, "axis_D_KS": 1.000000, "cvar96_a": 0.110153, "cvar96_b": 0.174323, "kurt_a": -0.298370, "kurt_b": -0.367229, "dumitrescu_theta_min_deg": 58.319687, "dumitrescu_theta_max_deg": 90.000000, "dumitrescu_mean_cos": 0.304195, "grassmann_chordal": 2.473814},
+      "JIA_SF_vs_JIA_Blood_tissue_shift": {"centroid_cos": 0.976559, "radial_W1": 0.020740, "radial_D_KS": 0.480328, "radial_ks_p": 1.962927e-62, "axis_W1": 0.200805, "axis_D_KS": 0.847541, "cvar96_a": 0.151442, "cvar96_b": 0.160590, "kurt_a": 5.825438, "kurt_b": 2.989234, "dumitrescu_theta_min_deg": 23.448183, "dumitrescu_theta_max_deg": 74.211594, "dumitrescu_mean_cos": 0.651922, "grassmann_chordal": 2.039041},
+      "donor_bootstrap_2000_B27_AXI_vs_JIA_SF": {"n_donors": [4,5,7], "delta_cos_obs": 0.010555, "delta_cos_ci99": [-0.033824, 0.019715], "delta_radial_dist_obs": 0.001459, "delta_radial_dist_ci99": [-0.011765, 0.017424], "prob_AXI_closer_than_JIA_SF": 0.582500},
+      "variance_decomposition_R2": {"tissue_R2_pooled": 0.121999, "subcohort_total_R2_pooled": 0.163685, "residual_within_tissue_R2": 0.041685, "intra_AqH_B27pos_vs_B27neg_R2": 0.034297, "intra_PBMC_AXI_vs_Healthy_R2": 0.024463, "intra_JIA_SF_vs_Blood_tissue_R2": 0.067202}
+      },
+      "gate_1b_effector_cd8_th17": {
+      "B27pos_AqH_vs_AXI_PBMC": {"centroid_cos": 0.875651, "radial_W1": 0.103910, "radial_D_KS": 0.930587, "radial_ks_p": 0.000000e+00, "axis_W1": 0.437027, "axis_D_KS": 0.996461, "cvar96_a": 0.214297, "cvar96_b": 0.271698, "kurt_a": 1.633009, "kurt_b": 0.097665, "dumitrescu_theta_min_deg": 41.812889, "dumitrescu_theta_max_deg": 88.038213, "dumitrescu_mean_cos": 0.340242, "grassmann_chordal": 2.580734},
+      "B27pos_AqH_vs_JIA_SF": {"centroid_cos": 0.863389, "radial_W1": 0.094478, "radial_D_KS": 0.932082, "radial_ks_p": 0.000000e+00, "axis_W1": 0.464186, "axis_D_KS": 0.999478, "cvar96_a": 0.214297, "cvar96_b": 0.260194, "kurt_a": 1.633009, "kurt_b": -0.047453, "dumitrescu_theta_min_deg": 50.717147, "dumitrescu_theta_max_deg": 86.512851, "dumitrescu_mean_cos": 0.326392, "grassmann_chordal": 2.622909},
+      "B27pos_AqH_vs_B27neg_AqH": {"centroid_cos": 0.958116, "radial_W1": 0.016742, "radial_D_KS": 0.388429, "radial_ks_p": 6.992957e-67, "axis_W1": 0.256130, "axis_D_KS": 0.784837, "cvar96_a": 0.214297, "cvar96_b": 0.199446, "kurt_a": 1.633009, "kurt_b": 1.359862, "dumitrescu_theta_min_deg": 28.087255, "dumitrescu_theta_max_deg": 86.000136, "dumitrescu_mean_cos": 0.632641, "grassmann_chordal": 2.062531}
+      },
+      "gate_1c_purinergic_minus_ribosomal_axis": {"B27pos_mean": 0.117627, "AXI_mean": 0.093856, "JIA_SF_mean": 0.088889, "B27pos_vs_JIA_SF_D_KS": 0.649180, "B27pos_vs_JIA_SF_W1": 0.028739, "B27pos_vs_AXI_D_KS": 0.571429, "B27pos_vs_AXI_W1": 0.023771}
+    },
+    "768d": {
+      "gate_1a_foxp3_matched_tregs": {
+      "B27pos_AqH_vs_AXI_PBMC": {"centroid_cos": 0.851637, "radial_W1": 0.108024, "radial_D_KS": 0.983607, "radial_ks_p": 2.047967e-06, "axis_W1": 0.490279, "axis_D_KS": 1.000000, "cvar96_a": 0.208746, "cvar96_b": 0.245374, "kurt_a": 1.236015, "kurt_b": -0.223955, "dumitrescu_theta_min_deg": 68.229233, "dumitrescu_theta_max_deg": 90.000000, "dumitrescu_mean_cos": 0.187956, "grassmann_chordal": 2.576827},
+      "B27pos_AqH_vs_JIA_SF": {"centroid_cos": 0.838462, "radial_W1": 0.112232, "radial_D_KS": 0.949180, "radial_ks_p": 2.089971e-45, "axis_W1": 0.514241, "axis_D_KS": 1.000000, "cvar96_a": 0.208746, "cvar96_b": 0.258131, "kurt_a": 1.236015, "kurt_b": -0.083888, "dumitrescu_theta_min_deg": 57.399132, "dumitrescu_theta_max_deg": 89.137603, "dumitrescu_mean_cos": 0.274442, "grassmann_chordal": 2.682676},
+      "B27pos_AqH_vs_JIA_Blood": {"centroid_cos": 0.834285, "radial_W1": 0.115357, "radial_D_KS": 0.947541, "radial_ks_p": 2.987999e-45, "axis_W1": 0.521098, "axis_D_KS": 1.000000, "cvar96_a": 0.208746, "cvar96_b": 0.261070, "kurt_a": 1.236015, "kurt_b": 0.098101, "dumitrescu_theta_min_deg": 55.947602, "dumitrescu_theta_max_deg": 89.921108, "dumitrescu_mean_cos": 0.222956, "grassmann_chordal": 2.711859},
+      "B27pos_AqH_vs_B27neg_AqH_intra_tissue": {"centroid_cos": 0.955379, "radial_W1": 0.032488, "radial_D_KS": 0.645492, "radial_ks_p": 2.638948e-03, "axis_W1": 0.267167, "axis_D_KS": 1.000000, "cvar96_a": 0.208746, "cvar96_b": 0.161330, "kurt_a": 1.236015, "kurt_b": -1.343763, "dumitrescu_theta_min_deg": 58.982897, "dumitrescu_theta_max_deg": 90.000000, "dumitrescu_mean_cos": 0.281037, "grassmann_chordal": 2.670992},
+      "AXI_PBMC_vs_Healthy_PBMC_intra_tissue": {"centroid_cos": 0.981711, "radial_W1": 0.036142, "radial_D_KS": 0.714286, "radial_ks_p": 2.869995e-03, "axis_W1": 0.172880, "axis_D_KS": 1.000000, "cvar96_a": 0.115668, "cvar96_b": 0.180494, "kurt_a": -0.205490, "kurt_b": -0.345195, "dumitrescu_theta_min_deg": 58.077426, "dumitrescu_theta_max_deg": 89.999999, "dumitrescu_mean_cos": 0.270172, "grassmann_chordal": 2.494487},
+      "JIA_SF_vs_JIA_Blood_tissue_shift": {"centroid_cos": 0.975865, "radial_W1": 0.021425, "radial_D_KS": 0.472131, "radial_ks_p": 2.461303e-60, "axis_W1": 0.202918, "axis_D_KS": 0.836066, "cvar96_a": 0.157057, "cvar96_b": 0.166242, "kurt_a": 5.561510, "kurt_b": 2.851565, "dumitrescu_theta_min_deg": 25.774252, "dumitrescu_theta_max_deg": 78.314519, "dumitrescu_mean_cos": 0.681821, "grassmann_chordal": 1.957324},
+      "donor_bootstrap_2000_B27_AXI_vs_JIA_SF": {"n_donors": [4,5,7], "delta_cos_obs": 0.013175, "delta_cos_ci99": [-0.030946, 0.022828], "delta_radial_dist_obs": 0.004208, "delta_radial_dist_ci99": [-0.010067, 0.022312], "prob_AXI_closer_than_JIA_SF": 0.684500},
+      "variance_decomposition_R2": {"tissue_R2_pooled": 0.119505, "subcohort_total_R2_pooled": 0.160990, "residual_within_tissue_R2": 0.041485, "intra_AqH_B27pos_vs_B27neg_R2": 0.033600, "intra_PBMC_AXI_vs_Healthy_R2": 0.024417, "intra_JIA_SF_vs_Blood_tissue_R2": 0.065464}
+      },
+      "gate_1b_effector_cd8_th17": {
+      "B27pos_AqH_vs_AXI_PBMC": {"centroid_cos": 0.873024, "radial_W1": 0.105863, "radial_D_KS": 0.930264, "radial_ks_p": 0.000000e+00, "axis_W1": 0.439302, "axis_D_KS": 0.996521, "cvar96_a": 0.222354, "cvar96_b": 0.277859, "kurt_a": 1.734848, "kurt_b": 0.110248, "dumitrescu_theta_min_deg": 44.257593, "dumitrescu_theta_max_deg": 89.717735, "dumitrescu_mean_cos": 0.310666, "grassmann_chordal": 2.608992},
+      "B27pos_AqH_vs_JIA_SF": {"centroid_cos": 0.858954, "radial_W1": 0.097831, "radial_D_KS": 0.931794, "radial_ks_p": 0.000000e+00, "axis_W1": 0.469287, "axis_D_KS": 0.999456, "cvar96_a": 0.222354, "cvar96_b": 0.269086, "kurt_a": 1.734848, "kurt_b": -0.061998, "dumitrescu_theta_min_deg": 51.012618, "dumitrescu_theta_max_deg": 88.388600, "dumitrescu_mean_cos": 0.317364, "grassmann_chordal": 2.633882},
+      "B27pos_AqH_vs_B27neg_AqH": {"centroid_cos": 0.957837, "radial_W1": 0.016413, "radial_D_KS": 0.376004, "radial_ks_p": 1.067003e-62, "axis_W1": 0.255795, "axis_D_KS": 0.782203, "cvar96_a": 0.222354, "cvar96_b": 0.204739, "kurt_a": 1.734848, "kurt_b": 1.446838, "dumitrescu_theta_min_deg": 28.194654, "dumitrescu_theta_max_deg": 85.331043, "dumitrescu_mean_cos": 0.629706, "grassmann_chordal": 2.069496}
+      },
+      "gate_1c_purinergic_minus_ribosomal_axis": {"B27pos_mean": 0.111956, "AXI_mean": 0.090842, "JIA_SF_mean": 0.084335, "B27pos_vs_JIA_SF_D_KS": 0.657377, "B27pos_vs_JIA_SF_W1": 0.027621, "B27pos_vs_AXI_D_KS": 0.538642, "B27pos_vs_AXI_W1": 0.021113}
+    }
+  }
+}

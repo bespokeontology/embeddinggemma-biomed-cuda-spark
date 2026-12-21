@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use Wave 11 Stage F Split-SRAM qLDPC, Dumitrescu CS conjugation, or the Lean 4 + nanoda proofs, please cite all three co-author entities below."
+title: "Wave 11 Stage F: Split-SRAM Bivariate-Bicycle qLDPC & Nilpotent qLTC Decoding, Dumitrescu CS Unitary Domain Conjugation, and Dual-Kernel Lean 4 Verification"
+version: "v1.4.0-wave11-stage-f-split-sram-qac-lean4"
+date-released: "2026-12-21"
+license: "Apache-2.0"
+repository-code: "https://github.com/bespokeontology/dsv41-flash-1214-wht128-hlut4"
+url: "https://huggingface.co/kapitoshkina-ai/DeepSeek-V4.1-Flash-1214-WHT128-HLUT4"
+authors:
+  - name: "bespoke ontology (the kitchen)"
+    website: "https://bespokeontology.com"
+  - name: "DeepSeek-V4.1-Flash-1214"
+    affiliation: "Visible :3081 High-Effort Bare-Metal Co-Engineering Harness"
+  - name: "Google DeepMind / Gemini (Gemini Carbon & Gemini Neon) & Antigravity"
+    affiliation: "Google DeepMind"
+keywords:
+  - "deepseek-v4.1-flash-1214"
+  - "wht128-hlut4"
+  - "split-sram-qldpc"
+  - "bivariate-bicycle-288-12-18"
+  - "dumitrescu-cs-decomposition"
+  - "lean4-nanoda"
+  - "nist-fips-205-slh-dsa"
+  - "california-ab-2013"
+abstract: >-
+  Pure-C++17 Split-SRAM quantum LDPC decoding across 3x Tenstorrent Blackhole P150A Tensix L1
+  (330 harvested cores: 16384/19392 B = 5.15625 MiB zero-eviction fit / 20.6250 MiB 4-tile) and 5x AMD Instinct MI50 gfx906
+  Wave64 ds_bpermute_b32 (70/84 VGPR zero-spill) + 16 KiB (1,200 WGs) / 8 KiB lean (2,400 WGs) LDS OSD-2 (0x115aac36a4d81c8f, 0x4c8ce7328586ba82),
+  rank-preserving Dumitrescu Cap. 5 Thm. 5.3 CS unitary domain conjugation (DSV41 5120/5120 rank,
+  KLD 0.000298 nats; Biomed 512/512 rank, 6/6 FDA BLA 125433 sections),
+  and dual-kernel Lean 4 v4.35.0 + Rust nanoda formal verification (4/4 theorems).

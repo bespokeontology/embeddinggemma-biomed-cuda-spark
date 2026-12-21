@@ -1,0 +1,18 @@
+{
+  "schema": "bespoke-ontology.wave11-dhf-replay.v1",
+  "release_tag": "v1.0.2-edition-a1-tp3-ring-224g-kolmogorov-dumitrescu",
+  "total_lines": 475,
+  "total_bytes": 4950898,
+  "turns_observed": 1,
+  "turns_completed": 1,
+  "steps": 36,
+  "reasoning_blocks": 35,
+  "reasoning_stream_events": 35,
+  "tool_calls": 100,
+  "peak_context_tokens": 244694,
+  "cumulative_tokens": 5555024,
+  "total_output_tokens": 53660,
+  "compactions": 0,
+  "session_jsonl_sha512": "4e2d3e120c7c0b64dca879301e59459246257ba1c9f1f9b42b9e89a820199df9086104fed9c34519c66155a56a768029ecb37b2d0bd3af7a863ae6de3d950aff",
+  "replay_md_sha512": "190360493f7859d99d242490dbc0edff8723c56a7d6fd9d8dcdab432ea874d1eca3233f4f39df218c467cd2943b9a20887c646c5a28b03280d86eb0a571d922f"
+}
