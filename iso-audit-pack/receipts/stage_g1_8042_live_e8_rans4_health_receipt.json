@@ -1,0 +1,50 @@
+{
+  "schema": "stage_g1_8042_live_e8_rans4_health_v1",
+  "captured_utc": "2026-12-22T16:17:53Z",
+  "endpoint_health": "http://127.0.0.1:8042/health",
+  "endpoint_models": "http://127.0.0.1:8042/v1/models",
+  "model_id": "DeepSeek-V4.1-Flash-1214-RAREBAL-E8-RANS4",
+  "model": "DeepSeek-V4.1-Flash-1214-RAREBAL-E8-RANS4",
+  "active_quant_tier": "E8-RANS4_overlay+Xet_base",
+  "e8_rans4_tensors_active": 10,
+  "xet_base_moe_shards": 15744,
+  "bf16_spine_tensors": 1037,
+  "e8_rans4_live_calls": 32774,
+  "ready": true,
+  "vision": true,
+  "applied_ontology_mode": false,
+  "health_snapshot": {
+    "status": "ok",
+    "ready": true,
+    "vision": true,
+    "model": "DeepSeek-V4.1-Flash-1214-RAREBAL-E8-RANS4",
+    "model_id": "DeepSeek-V4.1-Flash-1214-RAREBAL-E8-RANS4",
+    "active_quant_tier": "E8-RANS4_overlay+Xet_base",
+    "e8_rans4_tensors_active": 10,
+    "xet_base_moe_shards": 15744,
+    "bf16_spine_tensors": 1037,
+    "e8_rans4_live_calls": 32774,
+    "applied_ontology_mode": false
+  },
+  "models_snapshot": {
+    "object": "list",
+    "data": [
+      {
+        "id": "DeepSeek-V4.1-Flash-1214-RAREBAL-E8-RANS4",
+        "object": "model",
+        "created": 1797956273,
+        "owned_by": "bespoke-ontology-e8-rans4"
+      }
+    ]
+  },
+  "gate_3081_model_label_truth": true,
+  "gate_checks": {
+    "model_label": true,
+    "active_quant_tier": true,
+    "e8_rans4_tensors_active_gt_0": true,
+    "xet_base_moe_shards_15744": true,
+    "bf16_spine_tensors_gt_0": true,
+    "e8_rans4_live_calls_gt_0": true,
+    "models_primary_id": true
+  }
+}

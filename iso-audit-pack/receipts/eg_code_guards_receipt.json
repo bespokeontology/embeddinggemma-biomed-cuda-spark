@@ -1,0 +1,19 @@
+{
+  "suite": "GEMINI_V2_4_STAGE_DPLUS_CODE_GUARDS_CPU_UNIT_TEST",
+  "status": "PASS",
+  "tests_passed": 37,
+  "tests_total": 37,
+  "max_embed_body_bytes": 8388608,
+  "max_ingest_body_bytes": 536870912,
+  "socket_timeout_sec": 300,
+  "drain_timeout_sec": 15,
+  "max_seq_len": 8192,
+  "ca_statutory_headers_default": false,
+  "allow_special_default": false,
+  "neg_zero_canonicalized": true,
+  "chunked_cumulative_413": true,
+  "content_length_negative_overflow_400": true,
+  "pre_response_http_400": true,
+  "active_connection_registry_self_pipe": true,
+  "loopback_only": true
+}

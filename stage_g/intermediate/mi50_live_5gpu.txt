@@ -1,0 +1,12 @@
+=== STAGE G LIVE 5x AMD INSTINCT MI50 (gfx906, 300 CUs) rANS64 + E8 GEMV RECEIPT ===
+  Devices / Arch / CUs            : 5x gfx906:sramecc+:xnack- (300 active CUs, -ffp-contract=off)
+  Live Occupancy (WGs/CU)         : 4wg=8 (8KiB) | 8wg=8 (2400 WGs = 9600 Wave64) | coal=6 | 2x_1lds=4 (16KiB) | bf16=8
+  Phase-0 16x5120 Parity          : diffs(4wg/coal)=0/0 | digest=0x8addc57d025afb47
+  MoE 2048x5120 Parity            : bit-exact diffs(4wg/8wg/coal)=0/0/0 | 2x_1lds max_abs_err=9.5367e-07 | output_neg_zero_leaks=0
+  MoE Live F32-Scale Actual Rate  : coal_actual=3.4333 bpw (4.6602x per-GEMV traffic vs BF16) | 2x_actual=3.9068 bpw (4.0954x per-GEMV traffic)
+  MoE Projected 8b-Scale Rate     : stream=1.6541 bpw | packed=2.1041 bpw | coal=2.4396 bpw | 2x_1lds=2.5287 bpw
+  E8-RANS4 (shell=162.0, div=10.6500) : stream=3.3610 bpw | coal=4.1342 bpw | diffs=0/10240 | neg0=0
+  E8-RANS4 Live Timing (2048x5120): 102.2761 us | phys=328.5850 GB/s | eff_bf16=1025.2403 GB/s | 512620.1502 Mweights/s
+  Live MI50 Timing (2048x5120)    : bf16=90.2887 us (1161.3596 GB/s) | 8wg=118.1516 us (eff=887.4839 GB/s) | coal=109.0501 us (eff=961.5540 GB/s) | 2x_1lds=113.3673 us (phys=225.8485 GB/s, eff_bf16=924.9367 GB/s, eff_f32=1849.8735 GB/s)
+  Per-GEMV HBM2 Traffic Ratio     : coal=4.6602x | 2x_1lds=4.0954x (includes x/struct_proj) | 2x speedup vs BF16 = 0.7964x
+  STATUS: PASS

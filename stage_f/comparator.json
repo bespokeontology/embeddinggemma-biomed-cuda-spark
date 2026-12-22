@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BespokeOntology.StageF.challenge1_wht_orthogonality_and_energy_invariance",
+    "BespokeOntology.StageF.challenge2_dumitrescu_gap_vs_rank1_abliteration",
+    "BespokeOntology.StageF.challenge3_hayden_nilpotent_hpl_and_16_27_contraction",
+    "BespokeOntology.StageF.challenge4_kolmogorov_radon_nikodym_pooling_dilution"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

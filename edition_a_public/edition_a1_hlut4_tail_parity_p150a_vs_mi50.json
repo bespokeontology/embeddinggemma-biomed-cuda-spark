@@ -1,0 +1,77 @@
+{
+  "audit": "EDITION_A1_END_TO_END_3X_P150A_WHT128_HLUT4_L1_VS_5X_MI50_FP32_TAIL_PARITY",
+  "p150a_l1_card_mib": [87.5625000, 87.5625000, 91.1250000],
+  "p150a_l1_total_mib": 266.2500000,
+  "p150a_gddr6_weight_bytes": 0,
+  "cpu_neural_ops": 0,
+  "nan_inf_count": 0,
+  "vision_quant_bits": 4,
+  "pre_promotion_baseline_hlut6_ffn": {
+    "packed_text_mib": 125.38,
+    "packed_vision_mib": 81.22,
+    "packed_total_mib": 206.59,
+    "safetensors_bytes": 550965824,
+    "single_cell_681": {"min_cosine": 0.9943562, "max_angle_deg": 6.0901514, "max_l2_chord": 0.1062432, "cone_aligned_error_energy_ratio": 0.0221966, "top1_knn_flips": 125, "promote_triggered": true},
+    "study2_docs_28": {"min_cosine": 0.9993783, "max_angle_deg": 2.0204924, "max_l2_chord": 0.0352628, "cone_aligned_error_energy_ratio": 0.0096947, "top1_knn_flips": 2, "promote_triggered": true},
+    "study3_vision_7": {"min_cosine": 0.9924689, "max_angle_deg": 7.0362361, "max_l2_chord": 0.1227283, "cone_aligned_error_energy_ratio": 0.0378468, "top1_knn_flips": 0, "promote_triggered": false},
+    "combined_716": {"min_cosine": 0.9924689, "max_angle_deg": 7.0362361, "max_l2_chord": 0.1227283, "cone_aligned_error_energy_ratio": 0.0123577, "top1_knn_flips": 127, "promote_triggered": true}
+  },
+  "post_promotion_ffn_gate_up_wht128_q8": {
+    "promotion_applied": "promoted 24L text ffn_gate+ffn_up WHT128-HLUT6 -> WHT128-Q8 inside exact 266.250 MiB L1 SRAM budget (0 B GDDR6 weights, +13.50 MiB packed)",
+    "packed_text_mib": 138.88,
+    "packed_vision_mib": 81.22,
+    "packed_total_mib": 220.09,
+    "gate0_vs_p150a_bf16_min_cos": {"768d": 0.9996128, "512d": 0.9996405, "256d": 0.9996903},
+    "cohorts": {
+      "single_cell_61_b27pos_610_thinned_jiasf_10_centroids": {
+        "n_vectors": 681,
+        "min_cosine": 0.9976690,
+        "max_angle_deg": 3.9128825,
+        "max_l2_chord": 0.0682794,
+        "fp32_sv1_cone_energy_ratio": 0.8168835,
+        "fp32_top4_cone_energy_ratio": 0.8558849,
+        "cone_aligned_error_energy_ratio": 0.0173775,
+        "top1_knn_flips_total_intra_cluster": 77,
+        "cross_cohort_label_flips": 0,
+        "biological_centroid_flips": 0,
+        "b27pos_aqh_treg_intra_cluster_flips": 4,
+        "median_fp32_top1_top2_margin_on_flips": 0.0007670,
+        "max_fp32_cos_gap_on_flip": 0.0048290,
+        "note": "0/681 cross-cohort biological misclassifications and 0/10 centroid flips; all 77 neighbor swaps occur strictly between sister cells inside the same subcohort separated by median FP32 margin 0.000767"
+      },
+      "study2_28_unchunked_regulatory_trial_docs": {
+        "n_vectors": 28,
+        "min_cosine": 0.9998078,
+        "max_angle_deg": 1.1232369,
+        "max_l2_chord": 0.0196040,
+        "fp32_sv1_cone_energy_ratio": 0.8038003,
+        "fp32_top4_cone_energy_ratio": 0.8686719,
+        "cone_aligned_error_energy_ratio": 0.0115388,
+        "top1_knn_flips": 0,
+        "promote_triggered": false
+      },
+      "study3_7_multimodal_plates_quant_vision_plus_p150a_l1_backbone": {
+        "n_vectors": 7,
+        "min_cosine": 0.9935263,
+        "max_angle_deg": 6.5229915,
+        "max_l2_chord": 0.1137862,
+        "fp32_sv1_cone_energy_ratio": 0.8221793,
+        "fp32_top4_cone_energy_ratio": 0.9686845,
+        "cone_aligned_error_energy_ratio": 0.0355326,
+        "top1_knn_flips": 0,
+        "promote_triggered": false
+      },
+      "combined_716_multimodal_cohort": {
+        "n_vectors": 716,
+        "min_cosine": 0.9935263,
+        "max_angle_deg": 6.5229915,
+        "max_l2_chord": 0.1137862,
+        "fp32_sv1_cone_energy_ratio": 0.8007899,
+        "fp32_top4_cone_energy_ratio": 0.8454885,
+        "cone_aligned_error_energy_ratio": 0.0196619,
+        "top1_knn_flips_total_intra_cluster": 77,
+        "cross_cohort_label_flips": 0
+      }
+    }
+  }
+}

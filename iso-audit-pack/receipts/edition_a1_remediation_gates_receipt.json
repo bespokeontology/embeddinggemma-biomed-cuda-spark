@@ -1,0 +1,23 @@
+{
+  "audit": "EDITION_A1_KOLMOGOROV_DUMITRESCU_6_OF_6_REMEDIATION_GATES",
+  "status": "PASS",
+  "gates_passed": 6,
+  "gates_total": 6,
+  "fix6_l1_mib": [87.5625000, 87.5625000, 91.1250000],
+  "fix6_l1_total_mib": 266.2500000,
+  "fix6_cells_embedded": 225113,
+  "fix6_synthetic_anchors": 2,
+  "fix2_cp95_zero_of_61_ub": 0.0479240,
+  "fix2_umi_binomial_thinned_4000_0p429": 1701,
+  "fix3_mgs_perp_leak": 0.0000000e+00,
+  "fix3_exact_dp_wilcoxon_W": 61.0000000,
+  "fix3_exact_dp_wilcoxon_p": 7.1620941e-04,
+  "fix4_double_centered_fda_sec52": 0.0391786,
+  "fix4_exact_5040_perm_p": 0.0047619,
+  "fix1_selftest_min_cos": 0.9987500,
+  "fix1_selftest_cone_ratio": 0.0006246,
+  "fix1_selftest_knn_flips": 0,
+  "fix5_calibrated_dose_mg": 116.7016156,
+  "fix5_fda_9p89pct": {"wk8": 1.5000000, "wk16": 1.3180388, "wk24": 1.1764791, "wk32": 1.1453033, "q6w_rescue": 2.6435780},
+  "fix5_stress_15pct": {"wk8": 1.5000000, "wk16": 1.2333852, "wk24": 1.0387563, "wk32": 0.9983478, "q6w_rescue": 2.3751194}
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "bespoke-ontology.wave11-dhf-replay.v1",
+  "release_tag": "v1.0.0-day0-p150a-l1-sram-iso-ca17",
+  "total_lines": 586,
+  "total_bytes": 10232188,
+  "turns_observed": 2,
+  "turns_completed": 2,
+  "steps": 59,
+  "reasoning_blocks": 59,
+  "reasoning_stream_events": 59,
+  "tool_calls": 109,
+  "peak_context_tokens": 271295,
+  "cumulative_tokens": 9969898,
+  "total_output_tokens": 110589,
+  "compactions": 0,
+  "session_jsonl_sha512": "be1cd5c5533b6607c9a291732262b3e4b6cbded53ca817578d8550e7a2eb4ad77b2731fea2e201f2c708ff5fcb0e641c7f280d233a75343403cc752cdbf7becd",
+  "replay_md_sha512": "f733680136864d122638d94c82e9ba15779567e3fac5089f47dafd9136f00ae14224a4860c0ff6085a766795d1f2e354e1dc9ff97b603ec82972a40edff8b417"
+}

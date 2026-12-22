@@ -1,0 +1,6 @@
+=== STAGE G 3x BLACKHOLE P150A (330 CORES) L1 rANS64+E8 & F_2 QMC VERIFIER ===
+  Per-Core Bank-0 L1 Footprint  : 16384 B <= 19392 B DSV41 margin (5.156 / 6.103 MiB across 330 cores)
+  Test 1B 1,155-Wrap CB Canaries: 7 / 7 intact | Odd CB Ptrs: 0 (0 spills)
+  L1 rANS64 + E8 F_2 Bit Diffs  : 0 / 591360 across 1,155 wraps (591,360 E8 coordinates)
+  3-Die K_3 Q38.26 Host Sim     : 0-ULP order associativity = PASS (330-core 21,120-pt Sobol-style RN CVaR_0.96 = 7.911076)
+  STATUS: PASS | FNV1A64: 0xb8a1ef4a83d85d4a

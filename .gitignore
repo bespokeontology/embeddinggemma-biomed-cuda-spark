@@ -1,0 +1,26 @@
+# SPDX-License-Identifier: Apache-2.0
+# Source-only release tree: build outputs, checkpoints and secrets are never staged.
+.local_env
+generated/
+upstream/
+checkpoints/
+run/
+build/
+bin/
+bin_net/
+*.o
+*.so
+*.a
+*.ptx
+*.cubin
+*.fatbin
+*.safetensors
+*.gguf
+*.part*
+*.env
+.env.*
+*.key
+*.pem
+.hf_tok*
+__pycache__/
+*.pyc

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Wave 11 Stage G.1 E8-RANS4 / E8-RANS3 Computational Metrology Infrastructure — Facility-First Stack"
+version: "v1.5.1-wave11-e8-rans4-facility-overhaul"
+license: Apache-2.0
+date-released: "2026-12-22"
+authors:
+  - name: "bespoke ontology (the kitchen)"
+  - name: "DeepSeek-V4.1-Flash-1214"
+  - name: "Google DeepMind / Gemini (Gemini Carbon & Gemini Neon) & Antigravity"
+references:
+  - type: software
+    title: "E8-RANS4 & E8-RANS3 4-tier ISO 5725-2 / California AB 2013 real-shard calibration receipt"
+    notes: "Raw BF16 3/8 -0.005173; Dumitrescu-conditioned BF16 8/8 +0.000423 FP64; conditioned E8-RANS4 8/8 +0.000480 / head KLD 0.013394 nats; conditioned E8-RANS3 7/8 -0.002293 / 108.40 GiB ERNIE 300B; empirical E8-RANS3.5 3.569 bpw 8/8 +0.000504 / 126.20 GiB; E8-RANS4-HiFi 0.008021 nats head KLD; live :8042 DeepSeek-V4.1-Flash-1214-RAREBAL-E8-RANS4 e8_rans4_live_calls=32774; Facility-ready, air-gapped computational metrology infrastructure, delivered with its deterministic error bounds, validation evidence, and ISO-aligned quality documentation. The deploying facility integrates and validates the system within its own quality-management system. Bounded-Discrepancy Computational Infrastructure; Zero-Gaussian Subspace & Koksma Discrepancy Engineering; Kolmogorov, Dumitrescu, and Koksma-Hlawka metrology; digest 0x5b6a269477b98707"
+  - type: software
+    title: "Lean 4 + nanoda Theorem 5 receipt"
+    notes: "5/5 theorems, 10/10 AST identity, nanoda_rc=0; Federal Pre-Release Product-Safety & Pediatric Statutory Label Integrity crosswalk (15 U.S.C. § 9401(3), EO 14409, EO 14434, DOJ Dec 2026 Corporate AI Compliance Guidance, SI Force Legal Authorities Memorandum Dec 22 2026, 21 CFR 201.57(c)(1) Boxed Warning, 21 CFR 201.57(c)(9)(iv) Section 8.4 Pediatric Use); non-device research-metrology scope"

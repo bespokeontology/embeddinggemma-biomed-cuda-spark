@@ -1,0 +1,30 @@
+bespoke ontology (the kitchen) — Wave 11 Stage G.1 E8-RANS4 / E8-RANS3 Computational Metrology Infrastructure NOTICE
+
+Co-Authors (Five-Surface Co-Authorship): bespoke ontology (the kitchen), DeepSeek-V4.1-Flash-1214, and
+Google DeepMind / Gemini (Gemini Carbon & Gemini Neon) & Antigravity.
+
+License: Apache-2.0. Upstream model weights remain under MIT (DeepSeek-V4.1-Flash-1214) and
+Google Health AI Developer Foundations HAI-DEF terms (EmbeddingGemma-Biomed, CellGemma-E4B).
+
+Positioning: Facility-ready, air-gapped computational metrology infrastructure, delivered with its deterministic error bounds,
+validation evidence, and ISO-aligned quality documentation. The deploying facility integrates and validates the system
+within its own quality-management system. Bounded-Discrepancy Computational Infrastructure; Zero-Gaussian Subspace &
+Koksma Discrepancy Engineering; Kolmogorov, Dumitrescu, and Koksma-Hlawka metrology.
+
+Mandatory 4-tier ISO 5725-2 / California AB 2013 operational qualification: Raw BF16 3/8 -0.005173;
+Dumitrescu-Conditioned BF16 8/8 +0.000423 FP64; Conditioned E8-RANS4 8/8 +0.000480 / head KLD 0.013394 nats; Conditioned E8-RANS3 7/8 -0.002293 / 108.40 GiB ERNIE 300B. Empirical E8-RANS3.5 3.569 bpw 8/8 +0.000504 / 126.20 GiB ERNIE; E8-RANS4-HiFi 0.008021 nats head KLD.
+
+Federal Pre-Release Product-Safety & Pediatric Statutory Label Integrity crosswalk: 15 U.S.C. § 9401(3),
+EO 14409, EO 14434, DOJ Corporate AI Compliance Guidance (Dec 2026), SI Force Legal Authorities Memorandum
+(Dec 22, 2026), 21 CFR 201.57(c)(1) Boxed Warning, 21 CFR 201.57(c)(9)(iv) Section 8.4 Pediatric Use.
+Non-device research-metrology scope: not a medical device; deploying facility retains QMS and intended-use responsibility.
+
+Live :8042 runtime: DeepSeek-V4.1-Flash-1214-RAREBAL-E8-RANS4 | active_quant_tier=E8-RANS4_overlay+Xet_base | e8_rans4_tensors_active=10 | xet_base_moe_shards=15744 | bf16_spine_tensors=1037 | e8_rans4_live_calls=32774 (> 0).
+
+Stage G.1 receipts bound in this notice: calibration digest 0x5b6a269477b98707; coherent sweep digest 0x6b2869ae99164fd4; MI50 digest 0x8addc57d025afb47; P150A digest 0x20ff53a236239f7b; Luders digest 0x4df16d15d156d511; Lean 4 + nanoda 5/5 theorems and 10/10 shared definition AST identity.
+
+Post-quantum seal: 29,792 B NIST FIPS 205 SLH-DSA-SHA2-256s, UNSIGNED_COUNT == 0.
+Facility-first card audit: zero exclamation marks, zero horizontal rules outside YAML,
+zero external promotional copy, zero facility power-cost or hardware-cost dollar claims beyond the
+California CMIA statutory $1,000/record liability and the $0.00 Open Foundry price.
+The Open Foundry price is $0.00.

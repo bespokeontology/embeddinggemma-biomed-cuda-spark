@@ -1,0 +1,33 @@
+# SPDX-License-Identifier: Apache-2.0
+# Hardened Zero-Egress systemd Unit for embeddinggemma_biomed_fe (127.0.0.1:8058)
+# ISO/IEC 27001:2022 A.8.12 & CMIA Cal. Civ. Code 56.101 Local Air-Gap Profile
+
+[Unit]
+Description=bespoke ontology embeddinggemma-biomed-mi50-p150a Zero-Egress Loopback Embedding Service
+After=local-fs.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/embeddinggemma_biomed_fe --host 127.0.0.1 --port 8058 --backend mi50 --device 0 --ca-statutory-headers
+Restart=on-failure
+RestartSec=3
+IPAddressDeny=any
+IPAddressAllow=127.0.0.1/32
+IPAddressAllow=::1/128
+RestrictAddressFamilies=AF_INET AF_UNIX
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+ReadOnlyPaths=/mnt/weights_ro
+CapabilityBoundingSet=
+AmbientCapabilities=
+LockPersonality=yes
+MemoryDenyWriteExecute=no
+RestrictNamespaces=yes
+RestrictRealtime=yes
+RestrictSUIDSGID=yes
+SystemCallArchitectures=native
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,7 @@
+=== STAGE G GFX906 WAVE64 8KiB-LDS rANS64 + E8 GEMV KERNEL VERIFIER ===
+  LDS Block Footprint           : 8192 B (8 WGs/CU = 65,536 B fit; __launch_bounds__(256, 4) -> 4,800 waves on 5x MI50)
+  32-Bank Stride-65 Red. Audits : 0 / 256 reduction lane accesses (output canonicalized)
+  E8 F_2 Parity Coord Matches   : 81920 / 81920 (100.000% bit-exact 8th-coord F_2 XOR recovery)
+  DeepSeek-V4.1 d=5120 Row GEMV : 16 / 16 FP32 bit-exact rows (0 atomicAdd, 0 output -0.0f leaks)
+  Kernel Payload Rate (d=5120)  : F32-scale kernel actual=3.863281 bpw | 8b-scale projected=2.100781 bpw
+  STATUS: PASS | FNV1A64: 0x8addc57d025afb47

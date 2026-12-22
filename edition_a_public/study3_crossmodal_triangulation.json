@@ -1,0 +1,79 @@
+{
+  "study": "STUDY3_CROSS_MODAL_IMAGE_TEXT_CELL_TRIANGULATION",
+  "model": "google/embeddinggemma-biomed",
+  "vision_soft_token_budget": 560,
+  "images": [
+    {"id": "PDB_5YOY_Golimumab_TNF", "resized": "1104x1104", "soft_tokens": 529, "total_seq": 533, "nan_inf": 0},
+    {"id": "PDB_3WD5_Adalimumab_TNF", "resized": "1104x1104", "soft_tokens": 529, "total_seq": 533, "nan_inf": 0},
+    {"id": "PDB_5YOY_vs_3WD5_SideBySide", "resized": "1536x768", "soft_tokens": 512, "total_seq": 516, "nan_inf": 0},
+    {"id": "FDA_NDC_57894_350_01_BoxedWarning", "resized": "960x1248", "soft_tokens": 520, "total_seq": 524, "nan_inf": 0},
+    {"id": "PK_Bayesian_DQA1_Trough_Matrix", "resized": "1392x912", "soft_tokens": 551, "total_seq": 555, "nan_inf": 0},
+    {"id": "AS_Uveitis_4Quadrant_Concordance", "resized": "1392x912", "soft_tokens": 551, "total_seq": 555, "nan_inf": 0},
+    {"id": "Purinergic_AFK_Collapse_Plate", "resized": "1776x720", "soft_tokens": 555, "total_seq": 559, "nan_inf": 0}
+  ],
+  "matryoshka_triangulation": {
+    "256d": {
+      "image_text_cosines": {
+        "PDB_5YOY_Golimumab_TNF": {"FDA_BLA125433_SEC_5_2": 0.668948, "PMID_29575262": 0.784827, "PMID_39089836": 0.744354, "PMID_42161414": 0.719332},
+        "PDB_3WD5_Adalimumab_TNF": {"FDA_BLA125433_SEC_5_2": 0.678077, "PMID_29575262": 0.790378, "PMID_39089836": 0.747267, "PMID_42161414": 0.723536},
+        "PDB_5YOY_vs_3WD5_SideBySide": {"FDA_BLA125433_SEC_5_2": 0.676816, "PMID_29575262": 0.798143, "PMID_39089836": 0.752711, "PMID_42161414": 0.735114},
+        "FDA_NDC_57894_350_01_BoxedWarning": {"FDA_BLA125433_SEC_5_2": 0.804286, "PMID_29575262": 0.773634, "PMID_39089836": 0.818241, "PMID_42161414": 0.761955},
+        "PK_Bayesian_DQA1_Trough_Matrix": {"FDA_BLA125433_SEC_5_2": 0.700395, "PMID_29575262": 0.715371, "PMID_39089836": 0.747809, "PMID_42161414": 0.737344},
+        "AS_Uveitis_4Quadrant_Concordance": {"FDA_BLA125433_SEC_5_2": 0.702219, "PMID_29575262": 0.774877, "PMID_39089836": 0.750396, "PMID_42161414": 0.771993},
+        "Purinergic_AFK_Collapse_Plate": {"FDA_BLA125433_SEC_5_2": 0.727805, "PMID_29575262": 0.732682, "PMID_39089836": 0.735955, "PMID_42161414": 0.738351}
+      },
+      "image_cell_cosines": {
+        "PDB_5YOY_Golimumab_TNF": {"Anchor_Purinergic": 0.707900, "Anchor_Ribosomal_Stress": 0.755011, "GSE160097_JIA_Blood_Treg": 0.734267, "GSE160097_JIA_SF_Treg": 0.734360, "GSE178833_B27neg_Treg": 0.722257, "GSE178833_B27pos_All": 0.760437, "GSE178833_B27pos_PD1_TIGIT": 0.713476, "GSE178833_B27pos_TNFpos": 0.741890, "GSE178833_B27pos_Treg": 0.732250, "GSE178833_Ctrl_AqH": 0.706988, "GSE194315_AXI_Treg": 0.728434, "GSE194315_Healthy_Treg": 0.741773},
+        "PDB_3WD5_Adalimumab_TNF": {"Anchor_Purinergic": 0.718593, "Anchor_Ribosomal_Stress": 0.755195, "GSE160097_JIA_Blood_Treg": 0.736671, "GSE160097_JIA_SF_Treg": 0.738080, "GSE178833_B27neg_Treg": 0.727156, "GSE178833_B27pos_All": 0.766653, "GSE178833_B27pos_PD1_TIGIT": 0.721251, "GSE178833_B27pos_TNFpos": 0.748771, "GSE178833_B27pos_Treg": 0.736807, "GSE178833_Ctrl_AqH": 0.714449, "GSE194315_AXI_Treg": 0.735868, "GSE194315_Healthy_Treg": 0.748905},
+        "PDB_5YOY_vs_3WD5_SideBySide": {"Anchor_Purinergic": 0.725090, "Anchor_Ribosomal_Stress": 0.761090, "GSE160097_JIA_Blood_Treg": 0.753879, "GSE160097_JIA_SF_Treg": 0.752376, "GSE178833_B27neg_Treg": 0.739235, "GSE178833_B27pos_All": 0.779921, "GSE178833_B27pos_PD1_TIGIT": 0.731556, "GSE178833_B27pos_TNFpos": 0.761821, "GSE178833_B27pos_Treg": 0.755331, "GSE178833_Ctrl_AqH": 0.721881, "GSE194315_AXI_Treg": 0.743330, "GSE194315_Healthy_Treg": 0.758094},
+        "FDA_NDC_57894_350_01_BoxedWarning": {"Anchor_Purinergic": 0.733735, "Anchor_Ribosomal_Stress": 0.657545, "GSE160097_JIA_Blood_Treg": 0.677193, "GSE160097_JIA_SF_Treg": 0.681466, "GSE178833_B27neg_Treg": 0.696531, "GSE178833_B27pos_All": 0.741263, "GSE178833_B27pos_PD1_TIGIT": 0.702484, "GSE178833_B27pos_TNFpos": 0.730352, "GSE178833_B27pos_Treg": 0.712495, "GSE178833_Ctrl_AqH": 0.696738, "GSE194315_AXI_Treg": 0.662952, "GSE194315_Healthy_Treg": 0.680624},
+        "PK_Bayesian_DQA1_Trough_Matrix": {"Anchor_Purinergic": 0.693844, "Anchor_Ribosomal_Stress": 0.659251, "GSE160097_JIA_Blood_Treg": 0.696465, "GSE160097_JIA_SF_Treg": 0.705345, "GSE178833_B27neg_Treg": 0.723670, "GSE178833_B27pos_All": 0.746452, "GSE178833_B27pos_PD1_TIGIT": 0.704666, "GSE178833_B27pos_TNFpos": 0.731212, "GSE178833_B27pos_Treg": 0.731021, "GSE178833_Ctrl_AqH": 0.695247, "GSE194315_AXI_Treg": 0.703225, "GSE194315_Healthy_Treg": 0.716434},
+        "AS_Uveitis_4Quadrant_Concordance": {"Anchor_Purinergic": 0.736525, "Anchor_Ribosomal_Stress": 0.675507, "GSE160097_JIA_Blood_Treg": 0.707176, "GSE160097_JIA_SF_Treg": 0.719872, "GSE178833_B27neg_Treg": 0.698273, "GSE178833_B27pos_All": 0.723777, "GSE178833_B27pos_PD1_TIGIT": 0.686764, "GSE178833_B27pos_TNFpos": 0.702593, "GSE178833_B27pos_Treg": 0.702064, "GSE178833_Ctrl_AqH": 0.653225, "GSE194315_AXI_Treg": 0.689676, "GSE194315_Healthy_Treg": 0.700978},
+        "Purinergic_AFK_Collapse_Plate": {"Anchor_Purinergic": 0.711578, "Anchor_Ribosomal_Stress": 0.734538, "GSE160097_JIA_Blood_Treg": 0.697313, "GSE160097_JIA_SF_Treg": 0.702473, "GSE178833_B27neg_Treg": 0.659661, "GSE178833_B27pos_All": 0.708465, "GSE178833_B27pos_PD1_TIGIT": 0.656744, "GSE178833_B27pos_TNFpos": 0.692865, "GSE178833_B27pos_Treg": 0.682336, "GSE178833_Ctrl_AqH": 0.675810, "GSE194315_AXI_Treg": 0.651970, "GSE194315_Healthy_Treg": 0.667123}
+      },
+      "spherical_triangle_closure": {"triangles_checked": 336, "triangles_closed": 336, "min_geodesic_slack_rad": 0.570789}
+    },
+    "512d": {
+      "image_text_cosines": {
+        "PDB_5YOY_Golimumab_TNF": {"FDA_BLA125433_SEC_5_2": 0.653885, "PMID_29575262": 0.772710, "PMID_39089836": 0.728886, "PMID_42161414": 0.702824},
+        "PDB_3WD5_Adalimumab_TNF": {"FDA_BLA125433_SEC_5_2": 0.659151, "PMID_29575262": 0.776227, "PMID_39089836": 0.730059, "PMID_42161414": 0.706726},
+        "PDB_5YOY_vs_3WD5_SideBySide": {"FDA_BLA125433_SEC_5_2": 0.661859, "PMID_29575262": 0.784972, "PMID_39089836": 0.737312, "PMID_42161414": 0.717361},
+        "FDA_NDC_57894_350_01_BoxedWarning": {"FDA_BLA125433_SEC_5_2": 0.795112, "PMID_29575262": 0.762668, "PMID_39089836": 0.809294, "PMID_42161414": 0.750791},
+        "PK_Bayesian_DQA1_Trough_Matrix": {"FDA_BLA125433_SEC_5_2": 0.689275, "PMID_29575262": 0.698042, "PMID_39089836": 0.731601, "PMID_42161414": 0.722791},
+        "AS_Uveitis_4Quadrant_Concordance": {"FDA_BLA125433_SEC_5_2": 0.693138, "PMID_29575262": 0.763284, "PMID_39089836": 0.737060, "PMID_42161414": 0.755787},
+        "Purinergic_AFK_Collapse_Plate": {"FDA_BLA125433_SEC_5_2": 0.715216, "PMID_29575262": 0.721921, "PMID_39089836": 0.730474, "PMID_42161414": 0.726573}
+      },
+      "image_cell_cosines": {
+        "PDB_5YOY_Golimumab_TNF": {"Anchor_Purinergic": 0.697594, "Anchor_Ribosomal_Stress": 0.747865, "GSE160097_JIA_Blood_Treg": 0.712600, "GSE160097_JIA_SF_Treg": 0.715057, "GSE178833_B27neg_Treg": 0.712062, "GSE178833_B27pos_All": 0.751935, "GSE178833_B27pos_PD1_TIGIT": 0.703247, "GSE178833_B27pos_TNFpos": 0.734084, "GSE178833_B27pos_Treg": 0.724552, "GSE178833_Ctrl_AqH": 0.698640, "GSE194315_AXI_Treg": 0.712574, "GSE194315_Healthy_Treg": 0.724858},
+        "PDB_3WD5_Adalimumab_TNF": {"Anchor_Purinergic": 0.705691, "Anchor_Ribosomal_Stress": 0.746141, "GSE160097_JIA_Blood_Treg": 0.713657, "GSE160097_JIA_SF_Treg": 0.717524, "GSE178833_B27neg_Treg": 0.715495, "GSE178833_B27pos_All": 0.755723, "GSE178833_B27pos_PD1_TIGIT": 0.708507, "GSE178833_B27pos_TNFpos": 0.738155, "GSE178833_B27pos_Treg": 0.727506, "GSE178833_Ctrl_AqH": 0.704354, "GSE194315_AXI_Treg": 0.717179, "GSE194315_Healthy_Treg": 0.730084},
+        "PDB_5YOY_vs_3WD5_SideBySide": {"Anchor_Purinergic": 0.713446, "Anchor_Ribosomal_Stress": 0.752092, "GSE160097_JIA_Blood_Treg": 0.731691, "GSE160097_JIA_SF_Treg": 0.732466, "GSE178833_B27neg_Treg": 0.729319, "GSE178833_B27pos_All": 0.770599, "GSE178833_B27pos_PD1_TIGIT": 0.720782, "GSE178833_B27pos_TNFpos": 0.752846, "GSE178833_B27pos_Treg": 0.747293, "GSE178833_Ctrl_AqH": 0.711519, "GSE194315_AXI_Treg": 0.726377, "GSE194315_Healthy_Treg": 0.740855},
+        "FDA_NDC_57894_350_01_BoxedWarning": {"Anchor_Purinergic": 0.725428, "Anchor_Ribosomal_Stress": 0.651439, "GSE160097_JIA_Blood_Treg": 0.657784, "GSE160097_JIA_SF_Treg": 0.664482, "GSE178833_B27neg_Treg": 0.686302, "GSE178833_B27pos_All": 0.729999, "GSE178833_B27pos_PD1_TIGIT": 0.696435, "GSE178833_B27pos_TNFpos": 0.719890, "GSE178833_B27pos_Treg": 0.706220, "GSE178833_Ctrl_AqH": 0.681784, "GSE194315_AXI_Treg": 0.654004, "GSE194315_Healthy_Treg": 0.668549},
+        "PK_Bayesian_DQA1_Trough_Matrix": {"Anchor_Purinergic": 0.682474, "Anchor_Ribosomal_Stress": 0.647842, "GSE160097_JIA_Blood_Treg": 0.670330, "GSE160097_JIA_SF_Treg": 0.679607, "GSE178833_B27neg_Treg": 0.705569, "GSE178833_B27pos_All": 0.732204, "GSE178833_B27pos_PD1_TIGIT": 0.692703, "GSE178833_B27pos_TNFpos": 0.718674, "GSE178833_B27pos_Treg": 0.717306, "GSE178833_Ctrl_AqH": 0.679702, "GSE194315_AXI_Treg": 0.684313, "GSE194315_Healthy_Treg": 0.698785},
+        "AS_Uveitis_4Quadrant_Concordance": {"Anchor_Purinergic": 0.723449, "Anchor_Ribosomal_Stress": 0.672036, "GSE160097_JIA_Blood_Treg": 0.684643, "GSE160097_JIA_SF_Treg": 0.696045, "GSE178833_B27neg_Treg": 0.686275, "GSE178833_B27pos_All": 0.715459, "GSE178833_B27pos_PD1_TIGIT": 0.678906, "GSE178833_B27pos_TNFpos": 0.696349, "GSE178833_B27pos_Treg": 0.692391, "GSE178833_Ctrl_AqH": 0.651312, "GSE194315_AXI_Treg": 0.675003, "GSE194315_Healthy_Treg": 0.684678},
+        "Purinergic_AFK_Collapse_Plate": {"Anchor_Purinergic": 0.711899, "Anchor_Ribosomal_Stress": 0.725681, "GSE160097_JIA_Blood_Treg": 0.676841, "GSE160097_JIA_SF_Treg": 0.684942, "GSE178833_B27neg_Treg": 0.657100, "GSE178833_B27pos_All": 0.706907, "GSE178833_B27pos_PD1_TIGIT": 0.656167, "GSE178833_B27pos_TNFpos": 0.692334, "GSE178833_B27pos_Treg": 0.680040, "GSE178833_Ctrl_AqH": 0.675891, "GSE194315_AXI_Treg": 0.645053, "GSE194315_Healthy_Treg": 0.660064}
+      },
+      "spherical_triangle_closure": {"triangles_checked": 336, "triangles_closed": 336, "min_geodesic_slack_rad": 0.586055}
+    },
+    "768d": {
+      "image_text_cosines": {
+        "PDB_5YOY_Golimumab_TNF": {"FDA_BLA125433_SEC_5_2": 0.652933, "PMID_29575262": 0.770976, "PMID_39089836": 0.724615, "PMID_42161414": 0.701385},
+        "PDB_3WD5_Adalimumab_TNF": {"FDA_BLA125433_SEC_5_2": 0.659250, "PMID_29575262": 0.775295, "PMID_39089836": 0.726889, "PMID_42161414": 0.706100},
+        "PDB_5YOY_vs_3WD5_SideBySide": {"FDA_BLA125433_SEC_5_2": 0.660977, "PMID_29575262": 0.782995, "PMID_39089836": 0.732408, "PMID_42161414": 0.715932},
+        "FDA_NDC_57894_350_01_BoxedWarning": {"FDA_BLA125433_SEC_5_2": 0.790357, "PMID_29575262": 0.758048, "PMID_39089836": 0.804433, "PMID_42161414": 0.743622},
+        "PK_Bayesian_DQA1_Trough_Matrix": {"FDA_BLA125433_SEC_5_2": 0.687863, "PMID_29575262": 0.694908, "PMID_39089836": 0.728140, "PMID_42161414": 0.718825},
+        "AS_Uveitis_4Quadrant_Concordance": {"FDA_BLA125433_SEC_5_2": 0.690681, "PMID_29575262": 0.761317, "PMID_39089836": 0.732492, "PMID_42161414": 0.752016},
+        "Purinergic_AFK_Collapse_Plate": {"FDA_BLA125433_SEC_5_2": 0.714050, "PMID_29575262": 0.718526, "PMID_39089836": 0.728387, "PMID_42161414": 0.722210}
+      },
+      "image_cell_cosines": {
+        "PDB_5YOY_Golimumab_TNF": {"Anchor_Purinergic": 0.690291, "Anchor_Ribosomal_Stress": 0.741207, "GSE160097_JIA_Blood_Treg": 0.707098, "GSE160097_JIA_SF_Treg": 0.708577, "GSE178833_B27neg_Treg": 0.708105, "GSE178833_B27pos_All": 0.747431, "GSE178833_B27pos_PD1_TIGIT": 0.697551, "GSE178833_B27pos_TNFpos": 0.728203, "GSE178833_B27pos_Treg": 0.717910, "GSE178833_Ctrl_AqH": 0.691024, "GSE194315_AXI_Treg": 0.708064, "GSE194315_Healthy_Treg": 0.721267},
+        "PDB_3WD5_Adalimumab_TNF": {"Anchor_Purinergic": 0.698897, "Anchor_Ribosomal_Stress": 0.739951, "GSE160097_JIA_Blood_Treg": 0.707657, "GSE160097_JIA_SF_Treg": 0.710542, "GSE178833_B27neg_Treg": 0.711923, "GSE178833_B27pos_All": 0.752133, "GSE178833_B27pos_PD1_TIGIT": 0.703567, "GSE178833_B27pos_TNFpos": 0.733360, "GSE178833_B27pos_Treg": 0.722049, "GSE178833_Ctrl_AqH": 0.697799, "GSE194315_AXI_Treg": 0.712693, "GSE194315_Healthy_Treg": 0.726464},
+        "PDB_5YOY_vs_3WD5_SideBySide": {"Anchor_Purinergic": 0.707571, "Anchor_Ribosomal_Stress": 0.744558, "GSE160097_JIA_Blood_Treg": 0.726236, "GSE160097_JIA_SF_Treg": 0.726461, "GSE178833_B27neg_Treg": 0.726903, "GSE178833_B27pos_All": 0.766809, "GSE178833_B27pos_PD1_TIGIT": 0.716203, "GSE178833_B27pos_TNFpos": 0.747856, "GSE178833_B27pos_Treg": 0.741634, "GSE178833_Ctrl_AqH": 0.705852, "GSE194315_AXI_Treg": 0.722896, "GSE194315_Healthy_Treg": 0.737755},
+        "FDA_NDC_57894_350_01_BoxedWarning": {"Anchor_Purinergic": 0.718481, "Anchor_Ribosomal_Stress": 0.642874, "GSE160097_JIA_Blood_Treg": 0.654366, "GSE160097_JIA_SF_Treg": 0.659112, "GSE178833_B27neg_Treg": 0.678596, "GSE178833_B27pos_All": 0.722014, "GSE178833_B27pos_PD1_TIGIT": 0.686121, "GSE178833_B27pos_TNFpos": 0.710868, "GSE178833_B27pos_Treg": 0.695959, "GSE178833_Ctrl_AqH": 0.675164, "GSE194315_AXI_Treg": 0.645470, "GSE194315_Healthy_Treg": 0.660374},
+        "PK_Bayesian_DQA1_Trough_Matrix": {"Anchor_Purinergic": 0.676362, "Anchor_Ribosomal_Stress": 0.641209, "GSE160097_JIA_Blood_Treg": 0.663918, "GSE160097_JIA_SF_Treg": 0.672658, "GSE178833_B27neg_Treg": 0.701240, "GSE178833_B27pos_All": 0.730251, "GSE178833_B27pos_PD1_TIGIT": 0.687990, "GSE178833_B27pos_TNFpos": 0.715631, "GSE178833_B27pos_Treg": 0.712231, "GSE178833_Ctrl_AqH": 0.677845, "GSE194315_AXI_Treg": 0.677697, "GSE194315_Healthy_Treg": 0.690910},
+        "AS_Uveitis_4Quadrant_Concordance": {"Anchor_Purinergic": 0.718558, "Anchor_Ribosomal_Stress": 0.666677, "GSE160097_JIA_Blood_Treg": 0.678252, "GSE160097_JIA_SF_Treg": 0.690553, "GSE178833_B27neg_Treg": 0.681259, "GSE178833_B27pos_All": 0.710351, "GSE178833_B27pos_PD1_TIGIT": 0.672855, "GSE178833_B27pos_TNFpos": 0.690510, "GSE178833_B27pos_Treg": 0.685507, "GSE178833_Ctrl_AqH": 0.644325, "GSE194315_AXI_Treg": 0.667680, "GSE194315_Healthy_Treg": 0.677876},
+        "Purinergic_AFK_Collapse_Plate": {"Anchor_Purinergic": 0.705639, "Anchor_Ribosomal_Stress": 0.718504, "GSE160097_JIA_Blood_Treg": 0.673483, "GSE160097_JIA_SF_Treg": 0.680974, "GSE178833_B27neg_Treg": 0.653503, "GSE178833_B27pos_All": 0.699439, "GSE178833_B27pos_PD1_TIGIT": 0.648128, "GSE178833_B27pos_TNFpos": 0.683567, "GSE178833_B27pos_Treg": 0.671910, "GSE178833_Ctrl_AqH": 0.669075, "GSE194315_AXI_Treg": 0.643156, "GSE194315_Healthy_Treg": 0.657019}
+      },
+      "spherical_triangle_closure": {"triangles_checked": 336, "triangles_closed": 336, "min_geodesic_slack_rad": 0.588750}
+    }
+  }
+}

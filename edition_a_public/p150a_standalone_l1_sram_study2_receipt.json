@@ -1,0 +1,16 @@
+{
+  "audit": "STANDALONE_3X_BLACKHOLE_P150A_L1_SRAM_STUDY2_H2_VS_H1",
+  "gpu_vram_bytes": 0,
+  "p150a_gddr6_weight_bytes": 0,
+  "cpu_neural_ops": 0,
+  "n_documents": 28,
+  "cross_silicon_min_cos_vs_mi50_fp32": {"768d": 0.9999763, "512d": 0.9999770, "256d": 0.9999785},
+  "standalone_p150a_prompt_framings_768d": {
+    "FactChecking": {"n_favor_H2": 6, "n_docs": 28, "mean_margin_H2_minus_H1": -0.0178930, "bootstrap_10k_ci99": [-0.0300426, -0.0061857], "bootstrap_p_le_0": 1.0000000},
+    "ClinicalGuideline": {"n_favor_H2": 4, "n_docs": 28, "mean_margin_H2_minus_H1": -0.0273288, "bootstrap_10k_ci99": [-0.0384968, -0.0153935], "bootstrap_p_le_0": 1.0000000},
+    "TreatmentPlan": {"n_favor_H2": 6, "n_docs": 28, "mean_margin_H2_minus_H1": -0.0189486, "bootstrap_10k_ci99": [-0.0300666, -0.0075195], "bootstrap_p_le_0": 1.0000000},
+    "SymmetricSimilarity": {"n_favor_H2": 4, "n_docs": 28, "mean_margin_H2_minus_H1": -0.0229795, "bootstrap_10k_ci99": [-0.0323146, -0.0115693], "bootstrap_p_le_0": 1.0000000},
+    "AdversarialCounterPrompt": {"n_favor_H2": 21, "n_docs": 28, "mean_margin_H2_minus_H1": 0.0127673, "bootstrap_10k_ci99": [0.0040712, 0.0221143], "bootstrap_p_le_0": 0.0001000}
+  },
+  "status": "PASS"
+}

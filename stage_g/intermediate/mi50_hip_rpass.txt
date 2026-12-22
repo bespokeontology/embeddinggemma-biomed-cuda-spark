@@ -1,0 +1,50 @@
+mi50/stage_g_mi50_rans64_e8_runner.hip:179:1: remark: Function Name: _ZN20bo_stage_g_mi50_live35k_gfx906_stage_g_rans64_e8_gemv_4wgEPKhPKjS3_S3_PKtPKfS7_S7_S7_Pfjj [-Rpass-analysis=kernel-resource-usage]
+) {
+^
+mi50/stage_g_mi50_rans64_e8_runner.hip:179:1: remark:     SGPRs: 36 [-Rpass-analysis=kernel-resource-usage]
+mi50/stage_g_mi50_rans64_e8_runner.hip:179:1: remark:     VGPRs: 32 [-Rpass-analysis=kernel-resource-usage]
+mi50/stage_g_mi50_rans64_e8_runner.hip:179:1: remark:     ScratchSize [bytes/lane]: 0 [-Rpass-analysis=kernel-resource-usage]
+mi50/stage_g_mi50_rans64_e8_runner.hip:179:1: remark:     Occupancy [waves/SIMD]: 8 [-Rpass-analysis=kernel-resource-usage]
+mi50/stage_g_mi50_rans64_e8_runner.hip:179:1: remark:     SGPRs Spill: 0 [-Rpass-analysis=kernel-resource-usage]
+mi50/stage_g_mi50_rans64_e8_runner.hip:179:1: remark:     VGPRs Spill: 0 [-Rpass-analysis=kernel-resource-usage]
+mi50/stage_g_mi50_rans64_e8_runner.hip:179:1: remark:     LDS Size [bytes/block]: 8192 [-Rpass-analysis=kernel-resource-usage]
+mi50/stage_g_mi50_rans64_e8_runner.hip:201:1: remark: Function Name: _ZN20bo_stage_g_mi50_live35k_gfx906_stage_g_rans64_e8_gemv_8wgEPKhPKjS3_S3_PKtPKfS7_S7_S7_Pfjj [-Rpass-analysis=kernel-resource-usage]
+) {
+^
+mi50/stage_g_mi50_rans64_e8_runner.hip:201:1: remark:     SGPRs: 36 [-Rpass-analysis=kernel-resource-usage]
+mi50/stage_g_mi50_rans64_e8_runner.hip:201:1: remark:     VGPRs: 31 [-Rpass-analysis=kernel-resource-usage]
+mi50/stage_g_mi50_rans64_e8_runner.hip:201:1: remark:     ScratchSize [bytes/lane]: 0 [-Rpass-analysis=kernel-resource-usage]
+mi50/stage_g_mi50_rans64_e8_runner.hip:201:1: remark:     Occupancy [waves/SIMD]: 8 [-Rpass-analysis=kernel-resource-usage]
+mi50/stage_g_mi50_rans64_e8_runner.hip:201:1: remark:     SGPRs Spill: 0 [-Rpass-analysis=kernel-resource-usage]
+mi50/stage_g_mi50_rans64_e8_runner.hip:201:1: remark:     VGPRs Spill: 0 [-Rpass-analysis=kernel-resource-usage]
+mi50/stage_g_mi50_rans64_e8_runner.hip:201:1: remark:     LDS Size [bytes/block]: 8192 [-Rpass-analysis=kernel-resource-usage]
+mi50/stage_g_mi50_rans64_e8_runner.hip:225:1: remark: Function Name: _ZN20bo_stage_g_mi50_live41k_gfx906_stage_g_rans64_e8_gemv_coalescedEPKhPKjS3_S3_PKtPKfS7_S7_S7_Pfjj [-Rpass-analysis=kernel-resource-usage]
+) {
+^
+mi50/stage_g_mi50_rans64_e8_runner.hip:225:1: remark:     SGPRs: 36 [-Rpass-analysis=kernel-resource-usage]
+mi50/stage_g_mi50_rans64_e8_runner.hip:225:1: remark:     VGPRs: 37 [-Rpass-analysis=kernel-resource-usage]
+mi50/stage_g_mi50_rans64_e8_runner.hip:225:1: remark:     ScratchSize [bytes/lane]: 0 [-Rpass-analysis=kernel-resource-usage]
+mi50/stage_g_mi50_rans64_e8_runner.hip:225:1: remark:     Occupancy [waves/SIMD]: 6 [-Rpass-analysis=kernel-resource-usage]
+mi50/stage_g_mi50_rans64_e8_runner.hip:225:1: remark:     SGPRs Spill: 0 [-Rpass-analysis=kernel-resource-usage]
+mi50/stage_g_mi50_rans64_e8_runner.hip:225:1: remark:     VGPRs Spill: 0 [-Rpass-analysis=kernel-resource-usage]
+mi50/stage_g_mi50_rans64_e8_runner.hip:225:1: remark:     LDS Size [bytes/block]: 8192 [-Rpass-analysis=kernel-resource-usage]
+mi50/stage_g_mi50_rans64_e8_runner.hip:327:1: remark: Function Name: _ZN20bo_stage_g_mi50_live39k_gfx906_stage_g_rans64_e8_gemv_2x_1ldsEPKjS1_S1_PKtPKfPK15HIP_vector_typeIfLj4EES5_Pfjj [-Rpass-analysis=kernel-resource-usage]
+) {
+^
+mi50/stage_g_mi50_rans64_e8_runner.hip:327:1: remark:     SGPRs: 28 [-Rpass-analysis=kernel-resource-usage]
+mi50/stage_g_mi50_rans64_e8_runner.hip:327:1: remark:     VGPRs: 37 [-Rpass-analysis=kernel-resource-usage]
+mi50/stage_g_mi50_rans64_e8_runner.hip:327:1: remark:     ScratchSize [bytes/lane]: 0 [-Rpass-analysis=kernel-resource-usage]
+mi50/stage_g_mi50_rans64_e8_runner.hip:327:1: remark:     Occupancy [waves/SIMD]: 4 [-Rpass-analysis=kernel-resource-usage]
+mi50/stage_g_mi50_rans64_e8_runner.hip:327:1: remark:     SGPRs Spill: 0 [-Rpass-analysis=kernel-resource-usage]
+mi50/stage_g_mi50_rans64_e8_runner.hip:327:1: remark:     VGPRs Spill: 0 [-Rpass-analysis=kernel-resource-usage]
+mi50/stage_g_mi50_rans64_e8_runner.hip:327:1: remark:     LDS Size [bytes/block]: 16384 [-Rpass-analysis=kernel-resource-usage]
+mi50/stage_g_mi50_rans64_e8_runner.hip:430:1: remark: Function Name: _ZN20bo_stage_g_mi50_live27k_gfx906_bf16_baseline_gemvEPKtPKfS3_Pfjj [-Rpass-analysis=kernel-resource-usage]
+) {
+^
+mi50/stage_g_mi50_rans64_e8_runner.hip:430:1: remark:     SGPRs: 18 [-Rpass-analysis=kernel-resource-usage]
+mi50/stage_g_mi50_rans64_e8_runner.hip:430:1: remark:     VGPRs: 12 [-Rpass-analysis=kernel-resource-usage]
+mi50/stage_g_mi50_rans64_e8_runner.hip:430:1: remark:     ScratchSize [bytes/lane]: 0 [-Rpass-analysis=kernel-resource-usage]
+mi50/stage_g_mi50_rans64_e8_runner.hip:430:1: remark:     Occupancy [waves/SIMD]: 10 [-Rpass-analysis=kernel-resource-usage]
+mi50/stage_g_mi50_rans64_e8_runner.hip:430:1: remark:     SGPRs Spill: 0 [-Rpass-analysis=kernel-resource-usage]
+mi50/stage_g_mi50_rans64_e8_runner.hip:430:1: remark:     VGPRs Spill: 0 [-Rpass-analysis=kernel-resource-usage]
+mi50/stage_g_mi50_rans64_e8_runner.hip:430:1: remark:     LDS Size [bytes/block]: 1040 [-Rpass-analysis=kernel-resource-usage]

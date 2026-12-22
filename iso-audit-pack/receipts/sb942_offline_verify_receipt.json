@@ -1,0 +1,11 @@
+{
+  "statute": "Cal. Bus. and Prof. Code 22757.2 / 22757.3 (SB 942)",
+  "sb942_detected": true,
+  "provider": "bespoke ontology",
+  "system": "EmbeddingGemma-Biomed-WHT128-HLUT4",
+  "version": "v1.0.0-day0-iso-ca17",
+  "utc_timestamp": "2026-12-17T00:00:00Z",
+  "unique_id": "bo-sb942-8919650f08bc3bd586293b0e543f6855",
+  "ai_generated": true,
+  "tamper_free": true
+}

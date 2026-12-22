@@ -1,0 +1,244 @@
+{
+  "schema": "bespoke-ontology.embeddinggemma-biomed-v102-tp3-ring-224g.v1",
+  "release_tag": "v1.0.2-edition-a1-tp3-ring-224g-kolmogorov-dumitrescu",
+  "status": "PASS",
+  "hardware_baseline": {
+    "pcie_gen4_cards": "8/8 (16.0 GT/s; 7/8 x16, 41:00.0 x4)",
+    "eth_400g_endpoints_up": "24/24 (6x 800G QSFP-DD symmetric K_3 triangle = 4.8 Tbps aggregate, 1.6 Tbps/edge)",
+    "fabric_config": "FabricConfig::FABRIC_1D_RING",
+    "ccl_topology": "Topology::Ring",
+    "mgd_dim_types": [
+      "LINE",
+      "RING"
+    ],
+    "mgd_channels_count": 4,
+    "num_links": 4,
+    "aer_uncor_delta": 0,
+    "edac_ue": 0,
+    "gcp_tpu_nodes": 0,
+    "gcp_queued_resources": 0,
+    "gcp_cloud_run_jobs": 0,
+    "gcp_gce_vms": 0
+  },
+  "p150a_l1_sram_budget": {
+    "per_card_mib": [
+      87.5625,
+      87.5625,
+      91.125
+    ],
+    "total_l1_mib": 266.25,
+    "packed_text_24l_mib": 138.875,
+    "packed_vision_16l_mib": 81.2178,
+    "packed_multimodal_total_mib": 220.0928,
+    "gddr6_weight_bytes": 0,
+    "cpu_neural_ops": 0,
+    "safetensors_bytes": 565121600,
+    "safetensors_reupload_bytes": 0
+  },
+  "ab_linear_vs_ring_parity": {
+    "hlut4_q8ffn_encoder_probes_bit_exact": true,
+    "hlut4_q8ffn_encoder_bit_diffs": 0,
+    "ccl_linear": {
+      "fabric_config": "FabricConfig::FABRIC_1D",
+      "ccl_topology": "Topology::Linear",
+      "num_links": 4,
+      "cluster_axis": 1,
+      "cases": [
+        {
+          "name": "emb768_m32_l1",
+          "M": 32,
+          "N": 768,
+          "mem": "L1",
+          "iters": 60,
+          "all_reduce_us": 67.88795,
+          "all_reduce_bit_diffs": 0,
+          "all_reduce_max_abs": 0,
+          "broadcast_us": 24.791217,
+          "broadcast_bit_diffs": 0
+        },
+        {
+          "name": "hid512_m32_l1",
+          "M": 32,
+          "N": 512,
+          "mem": "L1",
+          "iters": 60,
+          "all_reduce_us": 121.461067,
+          "all_reduce_bit_diffs": 0,
+          "all_reduce_max_abs": 0,
+          "broadcast_us": 25.076067,
+          "broadcast_bit_diffs": 0
+        },
+        {
+          "name": "hid512_m256_l1",
+          "M": 256,
+          "N": 512,
+          "mem": "L1",
+          "iters": 40,
+          "all_reduce_us": 125.922,
+          "all_reduce_bit_diffs": 0,
+          "all_reduce_max_abs": 0,
+          "broadcast_us": 28.390275,
+          "broadcast_bit_diffs": 0
+        },
+        {
+          "name": "hid512_m2048_dram",
+          "M": 2048,
+          "N": 512,
+          "mem": "DRAM",
+          "iters": 20,
+          "all_reduce_us": 194.37415,
+          "all_reduce_bit_diffs": 0,
+          "all_reduce_max_abs": 0,
+          "broadcast_us": 65.8418,
+          "broadcast_bit_diffs": 0
+        }
+      ]
+    },
+    "ccl_ring": {
+      "fabric_config": "FabricConfig::FABRIC_1D_RING",
+      "ccl_topology": "Topology::Ring",
+      "num_links": 4,
+      "cluster_axis": 1,
+      "cases": [
+        {
+          "name": "emb768_m32_l1",
+          "M": 32,
+          "N": 768,
+          "mem": "L1",
+          "iters": 60,
+          "all_reduce_us": 70.1518,
+          "all_reduce_bit_diffs": 0,
+          "all_reduce_max_abs": 0,
+          "broadcast_us": 25.848833,
+          "broadcast_bit_diffs": 0
+        },
+        {
+          "name": "hid512_m32_l1",
+          "M": 32,
+          "N": 512,
+          "mem": "L1",
+          "iters": 60,
+          "all_reduce_us": 124.468467,
+          "all_reduce_bit_diffs": 0,
+          "all_reduce_max_abs": 0,
+          "broadcast_us": 25.762167,
+          "broadcast_bit_diffs": 0
+        },
+        {
+          "name": "hid512_m256_l1",
+          "M": 256,
+          "N": 512,
+          "mem": "L1",
+          "iters": 40,
+          "all_reduce_us": 124.54845,
+          "all_reduce_bit_diffs": 0,
+          "all_reduce_max_abs": 0,
+          "broadcast_us": 25.83305,
+          "broadcast_bit_diffs": 0
+        },
+        {
+          "name": "hid512_m2048_dram",
+          "M": 2048,
+          "N": 512,
+          "mem": "DRAM",
+          "iters": 20,
+          "all_reduce_us": 194.20985,
+          "all_reduce_bit_diffs": 0,
+          "all_reduce_max_abs": 0,
+          "broadcast_us": 65.7762,
+          "broadcast_bit_diffs": 0
+        }
+      ]
+    }
+  },
+  "gate0_ring_metrology": {
+    "gate": "GATE0_ISO5725_2_CROSS_SILICON_METROLOGY",
+    "status": "PASS",
+    "model": "google/embeddinggemma-biomed",
+    "golden_single_cell_byte_exact": true,
+    "mrl_untrained_128_rejected": true,
+    "fp16_activations_banned": true,
+    "audio_tower_stripped": true,
+    "total_nan_inf": 0,
+    "stress_8192_seq_len": 8192,
+    "stress_8192_mi50_ms": 731.070872,
+    "stress_8192_norm768": 1,
+    "epyc_fp32_vs_mi50_fp32_text_min_cos": {
+      "768": 1,
+      "512": 1,
+      "256": 1
+    },
+    "epyc_fp32_vs_mi50_fp32_vision_cos": {
+      "768": 1,
+      "512": 1,
+      "256": 1,
+      "soft_tokens": 273
+    },
+    "epyc_fp32_vs_p150a_bf16_l1_min_cos": {
+      "768": 0.999904,
+      "512": 0.9999085,
+      "256": 0.9999171
+    },
+    "epyc_fp32_vs_p150a_hlut4_l1_min_cos": {
+      "768": 0.9995947,
+      "512": 0.9996181,
+      "256": 0.99966
+    },
+    "p150a_bf16_l1_bytes_per_card": [
+      91815936,
+      91815936,
+      95551488
+    ],
+    "p150a_gddr6_weight_bytes": 0,
+    "p150a_hlut4_packed_bytes": {
+      "text_24l": 145620992,
+      "vision_16l": 85163072,
+      "total": 230784064
+    },
+    "aer_total": 0,
+    "edac_ue": 0
+  },
+  "live_fe_8058_check": {
+    "audit": "LIVE_LOOPBACK_8058_CA_STATUTORY_AND_GUARDS_CHECK",
+    "version": "v1.0.2-edition-a1-tp3-ring-224g-kolmogorov-dumitrescu",
+    "bind_host": "127.0.0.1",
+    "port": 8058,
+    "loopback_only": true,
+    "default_ca_statutory_headers_flag": false,
+    "default_ca_headers_emitted_count": 0,
+    "opt_in_ca_headers_emitted_count_200": 6,
+    "opt_in_ca_headers_emitted_count_400": 6,
+    "opt_in_headers_verified": [
+      "X-CA-AB3030-Human-Review-Required: true",
+      "X-CA-AB489-Licensed-Practitioner: false",
+      "X-CA-SB1120-Autonomous-Denial-Prohibited: true",
+      "X-CA-NonHuman-Automated-System: true",
+      "X-CA-EO-N16-26-Audit-Mode: offline-local-127.0.0.1",
+      "X-Federal-EO-14363-Genesis-Provenance: verified"
+    ],
+    "mrl_128_rejected_http": 400,
+    "trained_mrl_shells_http_200": [
+      768,
+      512,
+      256
+    ],
+    "over_8mib_content_length_http": 413,
+    "kolmogorov_audit_http": 200,
+    "kolmogorov_audit_sample": {
+      "d_ks": 0.25,
+      "ks_p_asymp": 0.9968756885,
+      "w1_distance": 0.01
+    },
+    "graceful_shutdown_default_exit_code": 0,
+    "graceful_shutdown_optin_exit_code": 0,
+    "overall_status": "PASS"
+  },
+  "cross_track_verification": {
+    "track2_tpu_offline_checks": "10/10 PASS",
+    "track3_cuda_offline_checks": "73/73 PASS",
+    "track3_fe_guards": "58/58 PASS",
+    "track3_python_files": 0,
+    "track1_code_guards": "37/37 PASS",
+    "stack_8mib_o3_and_asan_ubsan": "PASS"
+  }
+}
