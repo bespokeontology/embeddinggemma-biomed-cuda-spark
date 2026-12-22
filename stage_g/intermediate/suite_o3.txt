@@ -1,0 +1,23 @@
+=== WAVE 11 STAGE G: ZERO-GAUSSIAN APPLIED ONTOLOGY SUITE (PURE C++17) ===
+[PILLAR G1] Cross-Expert Dumitrescu Thm. 5.7 + 64-Lane Wave64/L1 rANS (Student-t2 Non-Gaussian MoE)
+  U_layer Jacobi Orth Err       : 6.794565e-14
+  64-Lane rANS Bit-Exact Symbols: 262144 / 262144 (max_lut_dequant_diff = 0.0000000000)
+  Distortion (MSE)              : Raw HLUT4 = 0.046475 -> Cross-Expert KD+rANS = 0.020597 (strictly lower error)
+  Rate (16x256x64 self-contain) : Raw HLUT4 = 4.125000 bpw -> Uncond rANS = 3.768005 bpw -> Self-Contained KD+rANS = 3.105957 bpw (2304x5120 MoE proj = 2.930219 bpw)
+  MoE-Weighted Projection       : DeepSeek-V4.1 routed MoE frees 103.51 GiB | ERNIE 5.5 weighted total = 106.19 GiB
+
+[PILLAR G2] Dumitrescu Subspace-Split E8 Gosset Lattice ([8,4,4] F_2 Coset + Empirical Shells)
+  Sub-2bpw E8 (1.9745 bpw, 56,881 pts) vs Z_4^8 (2.0000 bpw, 65,536 pts): +2.821 dB
+  Injective E8 F_2 Decode Check : 16384 / 16384 exact coordinates
+  4.125 bpw Scalar HLUT4 KLD           : 0.061660 nats
+  3.125 bpw Gaussian HLUT3 KLD         : 0.739968 nats (Rare Polarity >=65%: 6/6)
+  Blind WHT64 + Gaussian-Clipped E8 KLD: 1.431432 nats (Rare Polarity >=65%: 4/6)
+  Stage G Subspace-Split E8 (amort 2.546 bpw; sim self-contained 6.143 bpw) KLD: 0.038200 nats (Rare Polarity >=65%: 6/6)
+
+[PILLAR G3] Sobol-Style 12D F_2 Digital Net (BB288-Named Scramble) + Radon-Nikodym Tail Estimator
+  12D Purinergic Flare Ref CVaR_0.96 (262,144-pt) : 7.833884 +/- 0.017035 SE
+  N=256 Standard MC CVaR_0.96 Rel Err (fixed VaR) : 20.222038% (D_KS = 0.049316, W1 = 0.136615)
+  N=256 Stage G F_2+RN CVaR_0.96 Rel Err (fixed)  : 2.672828% (D_KS = 0.029298, W1 = 0.093575)
+  Tail Error Reduction at N=256 Rollouts          : 7.57x
+
+GATES_PASSED: 12 / 12 | FNV1A64: 0xd6d5608e61a49ee9

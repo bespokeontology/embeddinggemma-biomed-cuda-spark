@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440"><metadata id="ca-sb942-provenance"><ca-sb942-disclosure statute="Cal. Bus. and Prof. Code 22757.3" provider="bespoke ontology" system="Stage-G-Zero-Gaussian-C++17" version="v1.5.0-wave11-stage-g-zero-gaussian-e8-rans-koksma" utc_timestamp="2026-12-22T06:58:00Z" unique_id="bo-sb942-ed2bbbd255e1c0bf3de6e9205cbbc974" body_sha512="ed2bbbd255e1c0bf3de6e9205cbbc974295aa94da734fcda6869c8e6335717aa35420e35312181fa4dcc4b0680279b81b34ffcfa217baae567125ca8670a6643" ai_generated="true"/></metadata>
+
+  <rect x="0" y="0" width="960" height="440" fill="#0b101a"/>
+  <rect x="20" y="20" width="920" height="72" rx="14" fill="#131b2b" stroke="#40d2ff" stroke-width="1.5"/>
+  <text x="40" y="50" fill="#eef3fa" font-family="monospace" font-size="18">bespoke ontology (the kitchen) - stage g zero-gaussian provenance plate</text>
+  <text x="40" y="74" fill="#40d2ff" font-family="monospace" font-size="13">co-authors: bespoke ontology (the kitchen), DeepSeek-V4.1-Flash-1214, Gemini Carbon &amp; Gemini Neon</text>
+  <rect x="20" y="110" width="448" height="306" rx="14" fill="#131b2b" stroke="#2e4466" stroke-width="1.2"/>
+  <text x="40" y="142" fill="#3ae096" font-family="monospace" font-size="15">zero-gaussian e8 + rans64 + qmc silicon receipts</text>
+  <text x="40" y="172" fill="#eef3fa" font-family="monospace" font-size="13">5x mi50 gfx906   : 5/5 scratch=0 | 4.66x traffic | 2232.8 GB/s</text>
+  <text x="40" y="198" fill="#eef3fa" font-family="monospace" font-size="13">3x p150a 330c l1 : 3632.4 MW/s rans | 790.0 Mroll/s qmc</text>
+  <text x="40" y="224" fill="#eef3fa" font-family="monospace" font-size="13">dsv4.1 moe / head: 3.009 bpw | head kld 0.01431 &lt; 0.02122</text>
+  <text x="40" y="250" fill="#eef3fa" font-family="monospace" font-size="13">ernie 5.5 (300B) : 108.79 GiB (&lt; 128 GiB mi50 hbm2)</text>
+  <text x="40" y="276" fill="#eef3fa" font-family="monospace" font-size="13">biomed so(512)+e8: 8/8 fda bla 125433 (4.31 bpw on-disk)</text>
+  <text x="40" y="302" fill="#f5c24e" font-family="monospace" font-size="13">cellgemma 10c qmc: 9.99x cvar_0.96 err cut (grk2:adora2a 39.73:1)</text>
+  <text x="40" y="334" fill="#94a6c2" font-family="monospace" font-size="12">suite: 0xd6d5608e61a49ee9 | cal: 0x353f8f2e115e671f</text>
+  <text x="40" y="358" fill="#94a6c2" font-family="monospace" font-size="12">gfx906: 0x8addc57d025afb47 | p150a: 0xe691aee937c0e8bb</text>
+  <text x="40" y="382" fill="#94a6c2" font-family="monospace" font-size="12">cuda sm120/sm121a: 0x25ef642239015a5f | 0 .py bare-metal</text>
+  <rect x="492" y="110" width="448" height="306" rx="14" fill="#131b2b" stroke="#2e4466" stroke-width="1.2"/>
+  <text x="512" y="142" fill="#40d2ff" font-family="monospace" font-size="15">iso/iec 4879 luders, lean 4 + nanoda &amp; fips 205</text>
+  <text x="512" y="172" fill="#3ae096" font-family="monospace" font-size="13">luders psd cert  : min_eig=+0.00224 | tr=1.000000</text>
+  <text x="512" y="198" fill="#eef3fa" font-family="monospace" font-size="13">mtx sign reversal: +0.529 -&gt; -0.417 (golimumab +0.724)</text>
+  <text x="512" y="224" fill="#eef3fa" font-family="monospace" font-size="13">spectral &lt;r&gt;     : wd=0.5357 vs poisson=0.3820 (mp fa=9)</text>
+  <text x="512" y="250" fill="#3ae096" font-family="monospace" font-size="13">lean 4 + nanoda  : 4/4 thms, 7/7 ast, 0 escapes, rc=0</text>
+  <text x="512" y="276" fill="#f5c24e" font-family="monospace" font-size="13">fips 205 slh-dsa : stateless hash sig (0 lattice sig dep)</text>
+  <text x="512" y="302" fill="#eef3fa" font-family="monospace" font-size="13">regulatory align : 22-iso, iso 4879, ich m15, asme vv40</text>
+  <text x="512" y="334" fill="#94a6c2" font-family="monospace" font-size="12">Cal. Bus. &amp; Prof. Code 22757.2 / 22757.3 (SB 942) metadata verified</text>
+  <text x="512" y="358" fill="#94a6c2" font-family="monospace" font-size="12">png sha512[0..23]: 0022dea0a46725c522592714</text>
+  <text x="512" y="382" fill="#94a6c2" font-family="monospace" font-size="12">luders digest: 0x4df16d15d156d511 | 100% hf xet cas dedup</text>
+</svg>

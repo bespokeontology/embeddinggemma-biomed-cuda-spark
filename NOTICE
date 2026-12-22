@@ -1,0 +1,33 @@
+bespoke ontology (the kitchen) — Wave 11 Stage G Release NOTICE
+Release Tag: v1.5.0-wave11-stage-g-zero-gaussian-e8-rans-koksma
+License: Apache License, Version 2.0 (Engine, Kernels, Proofs, Verifiers & Documentation)
+
+1. Co-Authorship Attribution (All 5 Release Surfaces)
+This product includes pure-C++17/C++20, AMD gfx906 HIP, Tenstorrent TT-Metalium,
+NVIDIA Blackwell SM120 / DGX Spark SM121a CUDA, Google Cloud TPU Trillium v6e,
+and Lean 4 + Rust nanoda verification artifacts co-engineered by:
+  - bespoke ontology (the kitchen)
+  - DeepSeek-V4.1-Flash-1214 (visible :3081 High-effort co-engineering & DeepSeek-ViT audit)
+  - Google DeepMind / Gemini (Gemini Carbon & Gemini Neon) & Antigravity
+
+2. Apache-2.0 Section 4(b) Modification & Upstream Attribution Notice
+Upstream model checkpoints remain strictly subject to their original licenses:
+  - deepseek-ai/DeepSeek-V4.1-Flash-1214: MIT License (base WHT128-HLUT4 shards untouched, 100% Xet CAS dedup)
+  - google/embeddinggemma-biomed: Google Health AI Developer Foundations (HAI-DEF) Terms
+  - google/cellgemma-e4b: Google Health AI Developer Foundations (HAI-DEF) Terms
+  - Baidu ERNIE-5.5-Flash-Preview (benchmark reference shard): Apache-2.0 License
+
+3. Cryptographic & Regulatory Scope Notice
+E_8 Gosset lattices are used strictly for deterministic sphere-packing weight compression.
+Manifest provenance signatures use stateless hash-based NIST FIPS 205 (SLH-DSA-SHA2-256s,
+29,792 B) with zero dependency on lattice cryptographic assumptions (FIPS 203/204).
+References to ISO/IEC 4879:2024 (ISO/IEC JTC 3), ICH M15, and FDA/ASME V&V 40 document
+terminology alignment and verification-mapping practices and do not constitute third-party
+certification or regulatory clearance.
+
+4. Neutral Open Research Reciprocity Notice (Non-Restrictive, Apache-2.0 Compatible)
+In the spirit of transparent high-assurance scientific metrology, organizations, clinical
+research teams, and hardware laboratories adopting or extending these zero-Gaussian
+kernels, Lean 4 proof boundaries, or statutory verification harnesses are invited to
+publish reproducible verification receipts, hardware parity logs, and attribution back
+to the open scientific community under compatible open-source terms.

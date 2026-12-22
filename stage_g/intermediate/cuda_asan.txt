@@ -1,0 +1,5 @@
+=== STAGE G TRACK 3 BLACKWELL SM120 / DGX SPARK SM121A TWO-WARP 64-LANE rANS64+E8 VERIFIER ===
+  SMEM Layout : 8192 B (uniform barrier, 0 atomicAdd)
+  E8 F2 Coords: 81920 / 81920 exact
+  d=5120 Rows : 16 / 16 within 1e-3 FP64 ref | neg_zero_leaks=0
+  FNV1A64     : 0x25ef642239015a5f | STATUS: PASS

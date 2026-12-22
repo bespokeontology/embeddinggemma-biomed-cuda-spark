@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BespokeOntology.StageG.challenge1_e8_d8_gf2_parity_recovery",
+    "BespokeOntology.StageG.challenge2_dumitrescu_cross_expert_energy_contraction",
+    "BespokeOntology.StageG.challenge3_kolmogorov_radon_nikodym_and_rans_invertibility",
+    "BespokeOntology.StageG.challenge4_luders_quantum_conditioning"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

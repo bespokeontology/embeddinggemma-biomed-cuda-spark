@@ -1,0 +1,335 @@
+[
+  {
+    "pmid": "24917273",
+    "title": "A randomized clinical trial comparing methotrexate and mycophenolate mofetil for noninfectious uveitis.",
+    "authors": [
+      "Rathinam SR",
+      "Babu M",
+      "Thundikandy R",
+      "Kanakath A",
+      "Nardone N",
+      "Esterberg E",
+      "Lee SM",
+      "Enanoria WT",
+      "Porco TC",
+      "Browne EN",
+      "Weinrib R",
+      "Acharya NR"
+    ],
+    "journal": "Ophthalmology",
+    "pubdate": "2014 Oct",
+    "doi": "10.1016/j.ophtha.2014.04.023",
+    "abstract": "OBJECTIVE: To compare the relative effectiveness of methotrexate and mycophenolate mofetil for noninfectious intermediate uveitis, posterior uveitis, or panuveitis.\nDESIGN: Multicenter, block-randomized, observer-masked clinical trial.\nPARTICIPANTS: Eighty patients with noninfectious intermediate, posterior, or panuveitis requiring corticosteroid-sparing therapy at Aravind Eye Hospitals in Madurai and Coimbatore, India.\nINTERVENTION: Patients were randomized to receive 25 mg weekly oral methotrexate or 1 g twice daily oral mycophenolate mofetil and were monitored monthly for 6 months. Oral prednisone and topical corticosteroids were tapered.\nMAIN OUTCOME MEASURES: Masked examiners assessed the primary outcome of treatment success, defined by achieving the following at 5 and 6 months: (1) \u22640.5+ anterior chamber cells, \u22640.5+ vitreous cells, \u22640.5+ vitreous haze and no active retinal/choroidal lesions in both eyes, (2) \u226410 mg of prednisone and \u22642 drops of prednisolone acetate 1% a day, and (3) no declaration of treatment failure because of intolerability or safety. Additional outcomes included time to sustained corticosteroid-sparing control of inflammation, change in best spectacle-corrected visual acuity, resolution of macular edema, adverse events, subgroup analysis by anatomic location, and medication adherence.\nRESULTS: Forty-one patients were randomized to methotrexate and 39 to mycophenolate mofetil. A total of 67 patients (35 methotrexate, 32 mycophenolate mofetil) contributed to the primary outcome. Sixty-nine percent of patients achieved treatment success with methotrexate and 47% with mycophenolate mofetil (P = 0.09). Treatment failure from adverse events or tolerability was not different by treatment arm (P = 0.99). There were no differences between treatment groups in time to corticosteroid-sparing control of inflammation (P = 0.44), change in best spectacle-corrected visual acuity (P = 0.68), or resolution of macular edema (P = 0.31).\nCONCLUSIONS: There was no statistically significant difference in corticosteroid-sparing control of inflammation between patients receiving methotrexate or mycophenolate mofetil. However, there was a 22% difference in treatment success favoring methotrexate."
+  },
+  {
+    "pmid": "29575262",
+    "title": "Structural basis for tumor necrosis factor blockade with the therapeutic antibody golimumab.",
+    "authors": [
+      "Ono M",
+      "Horita S",
+      "Sato Y",
+      "Nomura Y",
+      "Iwata S",
+      "Nomura N"
+    ],
+    "journal": "Protein science : a publication of the Protein Society",
+    "pubdate": "2018 Jun",
+    "doi": "10.1002/pro.3407",
+    "abstract": "Tumor necrosis factor \u03b1 (TNF\u03b1) is a proinflammatory cytokine, and elevated levels of TNF\u03b1 in serum are associated with various autoimmune diseases, including rheumatoid arthritis (RA), ankylosing spondylitis (AS), Crohn's disease (CD), psoriasis, and systemic lupus erythaematosus. TNF\u03b1 performs its pleiotropic functions by binding to two structurally distinct transmembrane receptors, TNF receptor (TNFR) 1 and TNFR2. Antibody-based therapeutic strategies that block excessive TNF\u03b1 signaling have been shown to be effective in suppressing such harmful inflammatory conditions. Golimumab (Simponi\u00ae) is an FDA-approved fully human monoclonal antibody targeting TNF\u03b1 that has been widely used for the treatment of RA, AS, and CD. However, the structural basis underlying the inhibitory action of golimumab remains unclear. Here, we report the crystal structure of the Fv fragment of golimumab in complex with TNF\u03b1 at a resolution of 2.73 \u00c5. The resolved structure reveals that golimumab binds to a distinct epitope on TNF\u03b1 that does not overlap with the binding residues of TNFR2. Golimumab exerts its inhibitory effect by preventing binding of TNFR1 and TNFR2 to TNF\u03b1 by steric hindrance. Golimumab does not induce conformational changes in TNF\u03b1 that could affect receptor binding. This mode of action is specific to golimumab among the four anti-TNF\u03b1 therapeutic antibodies currently approved for clinical use."
+  },
+  {
+    "pmid": "25502872",
+    "title": "Different binding motifs of the celiac disease-associated HLA molecules DQ2.5, DQ2.2, and DQ7.5 revealed by relative quantitative proteomics of endogenous peptide repertoires.",
+    "authors": [
+      "Bergseng E",
+      "D\u00f8rum S",
+      "Arntzen M\u00d8",
+      "Nielsen M",
+      "Nyg\u00e5rd S",
+      "Buus S",
+      "de Souza GA",
+      "Sollid LM"
+    ],
+    "journal": "Immunogenetics",
+    "pubdate": "2015 Feb",
+    "doi": "10.1007/s00251-014-0819-9",
+    "abstract": "Celiac disease is caused by intolerance to cereal gluten proteins, and HLA-DQ molecules are involved in the disease pathogenesis by presentation of gluten peptides to CD4(+) T cells. The \u03b1- or \u03b2-chain sharing HLA molecules DQ2.5, DQ2.2, and DQ7.5 display different risks for the disease. It was recently demonstrated that T cells of DQ2.5 and DQ2.2 patients recognize distinct sets of gluten epitopes, suggesting that these two DQ2 variants select different peptides for display. To explore whether this is the case, we performed a comprehensive comparison of the endogenous self-peptides bound to HLA-DQ molecules of B-lymphoblastoid cell lines. Peptides were eluted from affinity-purified HLA molecules of nine cell lines and subjected to quadrupole orbitrap mass spectrometry and MaxQuant software analysis. Altogether, 12,712 endogenous peptides were identified at very different relative abundances. Hierarchical clustering of normalized quantitative data demonstrated significant differences in repertoires of peptides between the three DQ variant molecules. The neural network-based method, NNAlign, was used to identify peptide-binding motifs. The binding motifs of DQ2.5 and DQ7.5 concurred with previously established binding motifs. The binding motif of DQ2.2 was strikingly different from that of DQ2.5 with position P3 being a major anchor having a preference for threonine and serine. This is notable as three recently identified epitopes of gluten recognized by T cells of DQ2.2 celiac patients harbor serine at position P3. This study demonstrates that relative quantitative comparison of endogenous peptides sampled from our protein metabolism by HLA molecules provides clues to understand HLA association with disease."
+  },
+  {
+    "pmid": "41388917",
+    "title": "HLA-DQA1*05:01 and DQA1*05:05 inform choice of anti-tumor necrosis factor and concomitant use of immunomodulators in patients with inflammatory bowel disease.",
+    "authors": [
+      "Zhang Q",
+      "Sharip M",
+      "Roberts C",
+      "Shakweh E",
+      "Parkes M",
+      "Ahmad T"
+    ],
+    "journal": "Journal of Crohn's & colitis",
+    "pubdate": "2025 Dec 05",
+    "doi": "10.1093/ecco-jcc/jjaf195",
+    "abstract": "BACKGROUND AND AIMS: Loss of response (LoR) is a major limitation of anti-tumor necrosis factor (anti-TNF) therapy in inflammatory bowel disease (IBD). It can result from immunogenicity or other, less well-defined mechanisms. Specific HLA alleles have been linked to immunogenicity, but their association with LoR are not fully understood. In this study, we aimed to assess the relationship between HLA alleles and LoR, and investigate the impact of concomitant immunomodulator use.\nMETHODS: LoR and sustained response to infliximab or adalimumab were defined in 25\u2009642 IBD patients from the IBD BioResource. We applied multivariable Cox proportional hazards models to assess the effect of HLA alleles on time to LoR. The effect of concomitant immunomodulator use was also evaluated. Significantly associated alleles were further tested in patients treated with ustekinumab and vedolizumab.\nRESULTS: HLA-DQA1*05:01 was associated with reduced time to LoR in infliximab-treated patients (P\u2009=\u20095.34E-07), while HLA-DQA1*05:05 was associated with reduced time to LoR in adalimumab-treated patients (P\u2009=\u20093.20E-05). Neither allele was associated with LoR to ustekinumab or vedolizumab. Concomitant use of immunomodulators conferred a protective effect against LoR to infliximab and adalimumab in carriers of HLA-DQA1*05:01 and HLA-DQA1*05:05, respectively. However, this protective effect was not observed in adalimumab-treated patients who carried neither allele subtype (P\u2009=\u2009.11).\nCONCLUSIONS: Our findings highlight distinct associations between HLA-DQA1*05 allele subtypes and time to LoR of infliximab and adalimumab in IBD-treated patients. The protective effect of immunomodulator use is allele-specific for adalimumab. These results provide a rationale for incorporating HLA testing into personalized anti-TNF management to optimize treatment durability."
+  },
+  {
+    "pmid": "40688071",
+    "title": "The TNF\u03b1-binding domain of the therapeutic antibody adalimumab elicits CD4 T-cell responses in rheumatoid arthritis patients.",
+    "authors": [
+      "Makuch M",
+      "van Beek J",
+      "Wijbrandts CA",
+      "Aalbers M",
+      "Stas P",
+      "Meijer AB",
+      "Brinke AT",
+      "Rispens T",
+      "Tak PP",
+      "Wolbink G",
+      "Schuurman J",
+      "Parren PWHI",
+      "van Ham SM"
+    ],
+    "journal": "Frontiers in immunology",
+    "pubdate": "2025",
+    "doi": "10.3389/fimmu.2025.1549781",
+    "abstract": "Treatment efficacy of patients receiving anti-TNF antibodies is limited by the formation of anti-drug antibodies. These are observed in most adalimumab-treated rheumatoid arthritis patients, despite the adjuvant-free and human sequence-derived nature of the antibody. The class switched phenotype and high affinity of these antibodies suggest CD4 T-cell involvement in their formation. In this study, we investigated the potential epitopes in the functional domain of adalimumab and assessed their actual HLA II presentation and induction of CD4 T-cell responses in exposed patients. The binding strength of overlapping adalimumab-derived peptides to 27 DR and 14 DQ HLA alleles was predicted in silico. 10 strong and 44 medium-binding 10-mer peptides were identified within the variable regions of the heavy and light chain of adalimumab. HLA-DR-mediated antigen presentation of selected peptides by monocyte-derived dendritic cells was determined by mass spectrometry of the peptide pool eluted from isolated HLA-DR complexes. Binding of the variable region peptides of heavy (H41-62) and light chains (L18-39) was demonstrated. The presence of adalimumab-specific CD4 T-cells in adalimumab-experienced patients was investigated via peptide stimulation of peripheral blood mononuclear cells and assessment of T-cell proliferation. Anti-adalimumab CD4 T-cell responses were observed against four variable region peptides in a group of adalimumab-experienced RA patients. Some of these responses were also present in healthy control donors. This study identifies immunologically relevant CD4 T-cell epitopes in the variable region of the human therapeutic antibody adalimumab based on RA patients' reactivity. Modification of these epitopes or concomitant therapy that targets or prevents adalimumab-specific T cell responses could be beneficial for patients with significant anti-drug responses."
+  },
+  {
+    "pmid": "25066841",
+    "title": "Withdrawal of immunomodulators after co-treatment does not reduce trough level of infliximab in patients with Crohn's disease.",
+    "authors": [
+      "Drobne D",
+      "Bossuyt P",
+      "Breynaert C",
+      "Cattaert T",
+      "Vande Casteele N",
+      "Compernolle G",
+      "J\u00fcrgens M",
+      "Ferrante M",
+      "Ballet V",
+      "Wollants WJ",
+      "Cleynen I",
+      "Van Steen K",
+      "Gils A",
+      "Rutgeerts P",
+      "Vermeire S",
+      "Van Assche G"
+    ],
+    "journal": "Clinical gastroenterology and hepatology : the official clinical practice journal of the American Gastroenterological Association",
+    "pubdate": "2015 Mar",
+    "doi": "10.1016/j.cgh.2014.07.027",
+    "abstract": "BACKGROUND & AIMS: The addition of immunomodulators increases the efficacy of maintenance therapy with infliximab for up to 1 year in patients with Crohn's disease who have not been previously treated with immunomodulators. However, there are questions about the effect of withdrawing immunomodulator therapy from these patients. We studied the effects of treatment with infliximab and immunomodulators (co-treatment) and then immunomodulator withdrawal on long-term outcomes of patients, as well as trough levels of infliximab and formation of anti-infliximab antibodies (ATI).\nMETHODS: In a retrospective study with the median follow-up period of 34 months (interquartile range, 19-58 months), we analyzed data from 223 patients treated for Crohn's disease between May 1999 and December 2010 at the University Hospitals, Leuven, Belgium (65 received infliximab monotherapy, 158 received infliximab and an immunomodulator). Trough levels of infliximab and levels of ATI were measured in blood samples collected from 117 patients throughout co-treatment, as well as the time of immunomodulator withdrawal and after withdrawal.\nRESULTS: Patients receiving co-treatment had higher trough levels of infliximab (adjusted mean increase, 1.44-fold) than those receiving infliximab monotherapy (95% confidence interval [CI], 1.07-1.92; P\u00a0= .02). A smaller percentage of patients receiving co-treatment developed ATI (35 of 158, 22%) than those receiving infliximab monotherapy (25 of 65, 38%; P\u00a0= .01). Among co-treated patients, levels of infliximab remained stable after immunomodulators were withdrawn (before: 3.2 \u03bcg/mL; 95% CI, 1.6-5.8 \u03bcg/mL and after: 3.7 \u03bcg/mL; 95% CI, 1.3-6.3 \u03bcg/mL; P\u00a0= .70). After withdrawal of immunomodulators, 45 of 117 patients (38%) required increasing doses of infliximab, and 21 of 117 (18%) discontinued infliximab. At the time of immunomodulator withdrawal, trough levels of infliximab and C-reactive protein were most strongly associated with response to infliximab thereafter.\nCONCLUSIONS: In a retrospective analysis, we confirmed that withdrawal of immunomodulators after at least 6\u00a0months (median, 13 months) of co-treatment with infliximab does not reduce the trough levels of infliximab in patients with Crohn's disease. Detectable trough levels of infliximab at the time of immunomodulator withdrawal are associated with long-term response."
+  },
+  {
+    "pmid": "23450553",
+    "title": "Methotrexate for ankylosing spondylitis.",
+    "authors": [
+      "Chen J",
+      "Veras MM",
+      "Liu C",
+      "Lin J"
+    ],
+    "journal": "The Cochrane database of systematic reviews",
+    "pubdate": "2013 Feb 28",
+    "doi": "10.1002/14651858.CD004524.pub4",
+    "abstract": "BACKGROUND: Ankylosing spondylitis (AS) is a chronic inflammatory disease of unknown cause, characterized by sacroiliitis and spondylitis. Methotrexate (MTX), a widely used disease-modifying antirheumatic drug (DMARD), is effective for rheumatoid arthritis (RA), and so might work for AS. This is an update of a Cochrane review first published in 2004, and previously updated in 2006.\nOBJECTIVES: To evaluate the benefits and harms of MTX for treating AS.\nSEARCH METHODS: We searched CENTRAL (The Cochrane Library Issue 6, 2012), MEDLINE (2005 to June 25, 2012), EMBASE (2005 to June 25, 2012), Ovid MEDLINE Scopus, World Health Organization International Clinical Trials Registry Platform and the reference sections of retrieved articles. Trials published in any language were acceptable.\nSELECTION CRITERIA: Randomized controlled trials (RCTs) and quasi-randomized controlled trials (qRCTs) examining the benefits and harms of MTX versus placebo, other medication, or no medication for treatment of AS.\nDATA COLLECTION AND ANALYSIS: Two review authors independently extracted data and assessed risk of bias. We resolved any disagreements through discussions with a third review author. In the absence of significant heterogeneity, we combined results for continuous data using mean difference or standardized mean difference values. We calculated the risk ratio for dichotomous data.\nMAIN RESULTS: We identified three RCTs (no additional new studies), which included 116 participants. Of these three trials, one was a 12-month trial that compared naproxen plus MTX with naproxen alone. Also, there were two 24-week trials that compared different doses of MTX with placebo. We included the outcomes of response, physical function, pain, spinal mobility, peripheral joints/entheses pain, swelling and tenderness, changes in spine radiographs, and patient and physician global assessment. We judged only one trial to be at low risk of bias. Across these three trials, we did not identify any statistically signi\ufb01cant differences favoring MTX treatment over no MTX treatment apart from one exception. The response rate in one trial showed a statistically significant absolute benefit of 36% and a number to treat for benefit (NNT) of three in the MTX group compared to the placebo group (RR 3.18, 95% CI 1.03 to 9.79). This response rate was based on a composite index that included assessments of morning stiffness, physical well-being, Bath ankylosing spondylitis disease activity index (BASDAI), Bath ankylosing spondylitis functional index (BASFI), health assessment questionnaire for spondyloarthropathies (HAQ-S), and physician and patient global assessment. We did not identify any outcome that showed a statistically significant difference between the MTX treated and no MTX treatment groups when endpoint results were compared. Furthermore, no serious side effects were reported in any of the included trials.\nAUTHORS' CONCLUSIONS: There is not enough evidence to support any benefit of MTX in the treatment of AS. High-quality RCTs of larger sample sizes are needed to clarify the effect(s) of MTX on AS."
+  },
+  {
+    "pmid": "36450267",
+    "title": "Evidence-Based Approach to the Discontinuation of Immunomodulators or Biologics in Inflammatory Bowel Disease.",
+    "authors": [
+      "Miyatani Y",
+      "Kobayashi T"
+    ],
+    "journal": "Digestion",
+    "pubdate": "2023",
+    "doi": "10.1159/000527776",
+    "abstract": "BACKGROUND: Biologics and immunomodulators are key drugs in the long-term treatment of inflammatory bowel diseases, while they may negatively impact patients' quality of life due to concerns of adverse events, need for frequent hospital visits, and medical expenses. The basic concept of drug withdrawal should be based on the risk of relapse and the efficacy of re-treatment. Considering a number of patients may relapse even if treatment is continued, the disadvantage of discontinuation should be recognized not by all relapse after discontinuation, but by the increase in relapse.\nSUMMARY: Discontinuation of immunomodulator monotherapy is associated with an increased risk of relapse. However, prolonged remission might be an indication of withdrawal, concerning the long-term adverse effect including lymphoma and nonmelanoma skin cancers. When considering discontinuation from combination therapy of anti-tumor necrosis factor (TNF) agents with immunomodulators, therapeutic drug monitoring may be useful to understand the pharmacokinetic effect. However, recent randomized controlled trials, as well as large-scale observational studies, demonstrated that discontinuation of anti-TNF agents, but not of immunomodulators, resulted in a significantly higher risk of relapse even in deep remission. Therefore, discontinuation of anti-TNF agents should be considered with caution and close monitoring combined with fecal calprotectin may be necessary. On the other hand, evidence of not only short-term relapse rate but of the true long-term influence on the patient's quality of life should be clarified by a multidimensional approach.\nKEY MESSAGES: Discontinuation of treatment should be implemented based on shared decision-making with careful interpretation of evidence and the condition."
+  },
+  {
+    "pmid": "31958280",
+    "title": "Methotrexate effect on immunogenicity and long-term maintenance of adalimumab in axial spondyloarthritis: a multicentric randomised trial.",
+    "authors": [
+      "Ducourau E",
+      "Rispens T",
+      "Samain M",
+      "Dernis E",
+      "Le Guilchard F",
+      "Andras L",
+      "Perdriger A",
+      "Lespessailles E",
+      "Martin A",
+      "Cormier G",
+      "Armingeat T",
+      "Devauchelle-Pensec V",
+      "Gervais E",
+      "Le Goff B",
+      "de Vries A",
+      "Piver E",
+      "Paintaud G",
+      "Desvignes C",
+      "Ternant D",
+      "Watier H",
+      "Goupille P",
+      "Mulleman D"
+    ],
+    "journal": "RMD open",
+    "pubdate": "2020 Jan",
+    "doi": "10.1136/rmdopen-2019-001047",
+    "abstract": "OBJECTIVES: Anti-drug antibodies (ADA) are responsible for decreased adalimumab efficacy in axial spondyloarthritis (SpA). We aimed to evaluate the ability of methotrexate (MTX) to decrease adalimumab immunisation.\nMETHODS: A total of 110 patients eligible to receive adalimumab 40\u2009mg subcutaneously (s.c.) every other week were randomised (1:1 ratio) to receive, 2 weeks before adalimumab (W-2) and weekly, MTX 10\u2009mg s.c. (MTX+) or not (MTX-). ADA detection and adalimumab serum concentration were assessed at weeks 4 (W4), 8 (W8), 12 (W12) and 26 (W26) after starting adalimumab (W0). The primary outcome was the proportion of patients with ADA at W26. Four years after the study completion, we retrospectively analysed adalimumab maintenance in relation with MTX co-treatment duration.\nRESULTS: We analysed data for 107 patients (MTX+; n=52; MTX-; n=55). ADA were detected at W26 in 39/107 (36.4%) patients: 13/52 (25%) in the MTX+ group\u2009and 26/55 (47.3%) in the MTX- group (p=0.03). Adalimumab concentration was significantly higher in the MTX+ than MTX- group at W4, W8, W12 and W26. The two groups did not differ in adverse events or efficacy. In the follow-up study, MTX co-treatment >W26 versus no MTX or \u2264W26 was significantly associated with adalimumab long-term maintenance (p=0.04).\nCONCLUSION: MTX reduces the immunogenicity and ameliorate the pharmacokinetics of adalimumab in axial SpA. A prolonged co-treatment of MTX>W26 seems to increase adalimumab long-term maintenance."
+  },
+  {
+    "pmid": "39089836",
+    "title": "Intravenous Golimumab in Children With Polyarticular-Course Juvenile Idiopathic Arthritis: Long-Term Extension of an Open-Label Phase III Study.",
+    "authors": [
+      "Brunner HI",
+      "Pacheco-Tena C",
+      "Louw I",
+      "Vega-Cornejo G",
+      "Alexeeva E",
+      "Appenzeller S",
+      "Chasnyk V",
+      "Griffin T",
+      "Suarez CN",
+      "Knupp-Oliveira S",
+      "Zeft A",
+      "Aviel YB",
+      "De Ranieri D",
+      "Gottlieb BS",
+      "Levy DM",
+      "Rabinovich CE",
+      "Silva CA",
+      "Spivakovsky Y",
+      "Uziel Y",
+      "Ringold S",
+      "Xu XL",
+      "Leu JH",
+      "Lam E",
+      "Wang Y",
+      "Lovell DJ",
+      "Martini A",
+      "Ruperto N",
+      "Pediatric Rheumatology Collaborative Study Group (PRCSG) and Paediatric Rheumatology International Trials Organisation (PRINTO)"
+    ],
+    "journal": "The Journal of rheumatology",
+    "pubdate": "2024 Nov 01",
+    "doi": "10.3899/jrheum.2024-0298",
+    "abstract": "OBJECTIVE: To report pharmacokinetics (PK), immunogenicity, clinical effect, and safety of intravenous (IV) golimumab in children with active polyarticular-course juvenile idiopathic arthritis (pcJIA) who participated in A Study to Evaluate the Pharmacokinetics, Efficacy and Safety of Intravenous Golimumab in Pediatric Participants With Active Polyarticular Course Juvenile Idiopathic Arthritis Despite Methotrexate Therapy (GO-VIVA)'s open-label, long-term extension (LTE) through week 252.\nMETHODS: GO-VIVA participants who continued IV golimumab (80 mg/m2 every 8 weeks) after week 52 were included. PK and safety were assessed through week 244 (last dose) and week 252, respectively, and clinical response through week 116. Clinical outcomes included JIA-American College of Rheumatology (ACR) responses and clinical Juvenile Arthritis Disease Activity Score in 10 joints (cJADAS10). Binary outcomes used nonresponder imputation, and other descriptive analyses used observed data.\nRESULTS: Of 112/127 (88.2%) participants entering the LTE, 69 completed the week 252 visit. Median steady-state trough golimumab concentrations were generally maintained from week 52 through week 244 (range 0.3-0.6 \u03bcg/mL). Antigolimumab antibody rates were consistent through week 52 (39.2% [49/125]) and week 244 (44.8% [56/125]). Week 52 JIA-ACR 30/50/70/90 response rates (75.6% [96/127], 74% [94/127], 65.4% [83/127], and 48.8% [62/127], respectively) were generally maintained through week 116 (72.4% [92/127], 71.7% [91/127], 63.8% [81/127], and 50.4% [64/127], respectively), when the median cJADAS10 was 1.6 and 56.7% (72/127) of participants achieved cJADAS10 \u2264 5 (minimal disease activity). Rates (per 100 patient-years) of serious adverse events and serious infections through week 252 were 7.7 and 3.9, respectively.\nCONCLUSION: GO-VIVA LTE participants experienced adequate PK exposure and stable safety and immunogenicity. The majority of participants experienced no more than minimal residual disease activity. Data suggest IV golimumab treatment provided durable clinical response through week 116, with an acceptable risk-benefit profile."
+  },
+  {
+    "pmid": "41007651",
+    "title": "Association Between Adalimumab Dosing Interval and Uveitis Recurrence in Patients with Ankylosing Spondylitis.",
+    "authors": [
+      "Lee YJ",
+      "Ahn SM",
+      "Hong S",
+      "Oh JS",
+      "Lee CK",
+      "Yoo B",
+      "Kim YG"
+    ],
+    "journal": "Biomedicines",
+    "pubdate": "2025 Aug 27",
+    "doi": "10.3390/biomedicines13092089",
+    "abstract": "Background/Objectives: Ankylosing spondylitis (AS) is a chronic inflammatory disease frequently associated with acute uveitis (AU). Adalimumab, a monoclonal tumor necrosis factor (TNF) inhibitor, is widely used to manage AS and AU. While biologic tapering is recommended in stable AS, its impact on uveitis recurrence remains unclear. Methods: This real-world retrospective cohort study analyzed 65 AS patients with a history of AU who received adalimumab for \u22656 months. Time-dependent covariates, including the Bath Ankylosing Spondylitis Disease Activity Index (BASDAI), erythrocyte sedimentation rate (ESR), and adalimumab dosing interval, were incorporated into a logistic regression model using generalized estimating equations to identify risk factors for uveitis recurrence. Uveitis recurrence rates were compared among different dosing intervals: every 2 weeks (q2w), every 3 weeks (q3w), and every 4 weeks or longer (q4w+). Results: Among the 65 patients, 27 (41.5%) experienced a total of 50 AU flares during adalimumab treatment. Recurrence rates increased with dosing interval extension (1.5% for q2w, 3.6% for q3w, and 4.0% for q4w+; p = 0.036). In adjusted logistic analysis, the odds ratio (OR) for AU recurrence was significantly higher for q3w (OR = 3.766) and q4w+ (OR = 4.916) compared to q2w. Other factors, including age, sex, ESR, and BASDAI, were not significantly associated with uveitis recurrence. Conclusions: Extended dosing intervals of adalimumab in AS patients with prior AU may be associated with a higher prevalence of uveitis recurrence, even when axial symptoms remain controlled. Therefore, adalimumab spacing strategies should be implemented with caution in these patients to minimize the risk of uveitis recurrence."
+  },
+  {
+    "pmid": "34552357",
+    "title": "Effect of Missed Doses on the Therapeutic Effect of Methotrexate for Rheumatoid Arthritis: A Pharmacokinetic Modeling Study.",
+    "authors": [
+      "Morrison A",
+      "Stauffer ME",
+      "Kaufman AS"
+    ],
+    "journal": "Open access rheumatology : research and reviews",
+    "pubdate": "2021",
+    "doi": "10.2147/OARRR.S329178",
+    "abstract": "INTRODUCTION: Patients rarely, if ever, take their medications exactly as prescribed. The extent to which missed doses interfere with a drug's therapeutic effect remains unclear.\nMETHODS: After weekly oral dosing of methotrexate (MTX) for rheumatoid arthritis, its polyglutamate derivatives (MTXglu) accumulate in red blood cells, where they are markers for the drug's therapeutic effectiveness. We used Medication Event Monitoring System data and pharmacokinetic modeling to analyze whether missing MTX doses causes the MTXglu level in red blood cells to fall below the range associated with the drug's clinical effect.\nRESULTS: For patients initiating oral MTX, the threshold for clinical effectiveness and the steady state level were reached in medians of 6 weeks and 22 weeks, respectively. For patients at steady state who discontinued MTX, the MTXglu level fell below the therapeutic threshold after a median of 3 weeks. After initiating MTX, single missed doses did not cause a loss of therapeutic effect in the median patient if they occurred after 10 weeks, while runs of \u22653 consecutive missed doses did cause the MTXglu level to fall below the therapeutic threshold.\nCONCLUSION: While there is considerable variation between patients, pharmacokinetic modeling indicates that instances of isolated single missed doses of MTX typically will not cause polyglutamated methotrexate levels in red blood cells to fall below the range associated with the therapeutic effect. Runs of \u22653 consecutive missed doses, however, are typically expected to result in a loss of the therapeutic effect."
+  },
+  {
+    "pmid": "36171515",
+    "title": "Intravenous Golimumab in Patients with Polyarticular Juvenile Idiopathic Arthritis and Juvenile Psoriatic Arthritis and Subcutaneous Ustekinumab in Patients with Juvenile Psoriatic Arthritis: Extrapolation of Data from Studies in Adults and Adjacent Pediatric Populations.",
+    "authors": [
+      "Leu JH",
+      "Shiff NJ",
+      "Clark M",
+      "Bensley K",
+      "Lomax KG",
+      "Berezny K",
+      "Nelson RM",
+      "Zhou H",
+      "Xu Z"
+    ],
+    "journal": "Paediatric drugs",
+    "pubdate": "2022 Nov",
+    "doi": "10.1007/s40272-022-00533-y",
+    "abstract": "OBJECTIVES: To describe the extrapolation approaches used to support intravenous (IV) golimumab for polyarticular juvenile idiopathic arthritis (pJIA) and juvenile psoriatic arthritis (jPsA) and subcutaneous (SC) ustekinumab for jPsA.\nMETHODS: Pharmacokinetic, clinical response, and safety data from trials of IV golimumab and SC ustekinumab in polyarticular-course JIA (pc-JIA) (GO-VIVA) or pediatric psoriasis (PsO) (CADMUS and CADMUS Jr) and data from pivotal, phase 3 trials of these agents in adults with similar diseases were used to support extrapolation in pJIA and jPsA. In the phase 3 GO-VIVA trial, patients with pc-JIA aged 2 to <\u00a018 years received IV golimumab 80 mg/m2 at weeks 0, 4, then every 8 weeks\u00a0(Q8W). In the phase 3, randomized, placebo-controlled CADMUS trial, patients with PsO aged \u2265\u00a012 to <\u00a018\u00a0years received ustekinumab at weeks 0, 4, then Q12W. In the phase 3 CADMUS Jr trial, patients with PsO aged \u2265\u00a06 to <\u00a012 years received ustekinumab at weeks 0, 4, then Q12W. The ustekinumab analyses used data only from patients who received the standard ustekinumab dosing regimen (\u2264\u00a060 kg: 0.75 mg/kg; >\u00a060\u00a0to\u00a0\u2264\u00a0100 kg: 45 mg; >\u00a0100 kg: 90 mg).\nRESULTS: In the 127 patients with pc-JIA treated with IV golimumab (GO-VIVA), pharmacokinetic and exposure-response results were similar to those in adults with rheumatoid arthritis treated with IV golimumab. Additionally, pharmacokinetic and clinical response data from five patients with jPsA in GO-VIVA were comparable to those in adults with PsA treated with IV golimumab. No new safety signals were observed in GO-VIVA. Pharmacokinetic and clinical response data observed in the four pediatric patients with PsO and jPsA treated with ustekinumab in CADMUS and CADMUS Jr were similar to those in the 91 pediatric patients with PsO without jPsA in these trials and to those in adults with PsA treated with ustekinumab. Safety was extrapolated from CADMUS or CADMUS Jr; no new signals were observed.\nCONCLUSIONS: These three sets of analyses corroborate similar exposure and efficacy of IV golimumab in pediatric patients with pc-JIA or jPsA and SC ustekinumab in patients with jPsA to support extrapolation of established adult efficacy. The overall safety profiles of IV golimumab in pediatric patients with pc-JIA or jPsA and SC ustekinumab in pediatric patients with PsO with or without jPsA were consistent with the safety profiles of these agents in the context of their clinical programs and cumulative use. Based on these analyses, the US Food and Drug Administration approved IV golimumab\u00a0for polyarticular JIA and active\u00a0PsA\u00a0in patients 2\u00a0years and older\u00a0and SC ustekinumab for pediatric PsA in patients 6\u00a0years and older, highlighting how use of an extrapolation approach can help streamline drug development for pediatric patient populations in whom larger clinical trials are not feasible.\nCLINICAL TRIAL REGISTRATION: GO-VIVA (NCT02277444) was registered at clinicaltrials.gov on 29 October 2014; CADMUS (NCT01090427) was registered on 22 March 2010; and CADMUS Jr (NCT02698475) was registered on 3 March 2016."
+  },
+  {
+    "pmid": "42161414",
+    "title": "PD1",
+    "authors": [
+      "Bitoun S",
+      "Roulleaux-Dugage M",
+      "Naigeon M",
+      "de Oliveira C",
+      "Berthot C",
+      "Mariette X",
+      "Nocturne G",
+      "Chaput N"
+    ],
+    "journal": "RMD open",
+    "pubdate": "2026 May 20",
+    "doi": "10.1136/rmdopen-2025-006537",
+    "abstract": "BACKGROUND: Programmed cell death protein 1 (PD-1) and T cell immunoreceptor with Ig and ITIM domains (TIGIT) are immune checkpoints expressed on T cells. Despite recent development of PD-1 agonists in rheumatoid arthritis (RA), little is known about PD-1 and TIGIT coexpression in RA and other immune-mediated inflammatory diseases (IMIDs). This study quantified PD-1 and TIGIT expression in CD4 and CD8 T cells in patients with IMID and examined associations with disease characteristics and anti-tumour necrosis factor (TNF) response.\nMETHODS: Biologics-na\u00efve patients with RA and spondyloarthritis (AS) were followed prospectively to assess anti-TNF response at 12 months. Sj\u00f6gren's disease (SjD) patients and healthy volunteers (HV) were also included at baseline. PD-1 and TIGIT expression on CD4 and CD8 T cells was analysed by flow cytometry at baseline and after 3 months of anti-TNF treatment. Plasma cytokines were quantified using the Meso Scale Discovery assay.\nRESULTS: 67 patients were included. Median CD8+PD-1+TIGIT+ levels were higher in RA (24%) and SjD (23.2%) than in HV (18.8%) and AS (16.2%). CD4+PD-1+TIGIT+ were positively correlated with circulating immunoglobulin G (r=0.698,\u2009p<0.001), interferon gamma (r=0.635, p=0.017) and IP-10 (r=0.612 p=0.005) levels in patients with SjD. Baseline CD4+PD-1+TIGIT+ levels were higher in future anti-TNF responders (9.9%) compared with non-responders (6.1%, p=0.003). Both CD4+PD-1+TIGIT+ and CD8+PD-1+TIGIT+ cells increased after 3 months of anti-TNF treatment in RA and AS.\nCONCLUSION: CD8+PD-1+TIGIT+ T-cell expression is elevated in SjD and RA compared with HV and AS. CD4+PD-1+TIGIT+ levels are higher in future anti-TNF responders compared with non-responders and rise after treatment in patients with RA and AS. Further studies should clarify the functional role of CD4+PD-1+TIGIT+ cells in IMIDs."
+  },
+  {
+    "pmid": "40655132",
+    "title": "Predicting resistance to biological therapy using human leukocyte antigen genes in patients with inflammatory bowel disease.",
+    "authors": [
+      "Domingues \u00c2",
+      "Carvalho A",
+      "Martinho A",
+      "Soares C",
+      "Martins D",
+      "Sousa P",
+      "Ara\u00fajo R",
+      "Cancela E",
+      "Silva A",
+      "Ministro P"
+    ],
+    "journal": "Therapeutic advances in gastroenterology",
+    "pubdate": "2025",
+    "doi": "10.1177/17562848251353293",
+    "abstract": "BACKGROUND: The efficacy of anti-tumor necrosis factor (TNF) therapy in inflammatory bowel disease (IBD) is often compromised by the development of antidrug antibodies. In this setting, the human leukocyte antigen (HLA)-DQA1*05 allele has been significantly associated with the formation of antidrug antibodies to anti-TNF agents, loss of response, and treatment discontinuation.\nOBJECTIVES: We aimed to determine whether HLA-DQA1*05 genotyping is associated with clinically meaningful outcomes in patients with IBD.\nDESIGN: A single-center, prospective study was conducted on patients with IBD who were na\u00efve to biological treatment and were initiating therapy with anti-TNF agents, vedolizumab, or ustekinumab.\nMETHODS: All patients were genotyped for HLA-DQA1*05. The primary endpoint was the achievement of a composite outcome encompassing clinical, biochemical, and endoscopic remission at week 54, stratified by HLA-DQA1*05 status. The secondary endpoints included the evaluation of therapeutic persistence and the development of antidrug antibodies.\nRESULTS: One hundred biologic-na\u00efve patients with IBD initiating biological therapy were included in the study (72 on anti-TNF, 18 on vedolizumab, and 10 on ustekinumab); of these, 43% were HLA-DQA1*05 positive. The presence of the HLA-DQA1*05 allele was not associated with worse clinical outcomes, defined as the composite of clinical, biochemical, and endoscopic remission at week 54, in patients treated with anti-TNF agents, vedolizumab, or ustekinumab. In addition, no significant correlation was observed between the HLA-DQA1*05 genotype and reduced therapy persistence or increased immunogenicity.\nCONCLUSION: In our cohort of patients with IBD, the HLA-DQA1*05 genotype was not associated with a higher risk of treatment cessation or worse clinical outcomes.\nTRIAL REGISTRATION: Can we rely on HLA to predict resistance to biological therapy in patients with IBD?URL: https://clinicaltrials.gov/study/NCT05040854?cond=Can%20we%20rely%20on%20HLA&rank=1. Registration number: NCT05040854 (clinicaltrials.gov)."
+  },
+  {
+    "pmid": "37695555",
+    "title": "Precision Dosing of Anti-TNF Therapy in Pediatric Inflammatory Bowel Disease.",
+    "authors": [
+      "Samuels A",
+      "Whaley KG",
+      "Minar P"
+    ],
+    "journal": "Current gastroenterology reports",
+    "pubdate": "2023 Nov",
+    "doi": "10.1007/s11894-023-00895-4",
+    "abstract": "PURPOSE OF THE REVIEW: This review focuses on recent advancements in anti-TNF therapeutic drug monitoring (TDM), pharmacogenetics and personalized drug selection for children with inflammatory bowel disease (IBD).\nRECENT FINDINGS: Several real-world studies and one clinical trial in children have demonstrated that proactive TDM, targeting higher exposure concentrations (>\u20095\u00a0\u00b5g/mL), can improve disease remission rates and enhance durability of the anti-TNF biologics. Recent data from both adult and pediatric IBD patients have revealed an association between a genetic polymorphism (HLA-DQA1*05) and the development of auto-drug antibodies. The impact of this association on clinical outcomes, considering more routine use proactive TDM and dose optimization in children, is still under investigation. Additionally, recent studies have identified potential inflammatory signatures and biomarkers that may serve as companion diagnostics for anti-TNF biologics. The effective management of anti-TNF therapies in children with IBD requires evidence-based precision dosing strategies, including routine TDM and proactive pharmacodynamic assessments."
+  },
+  {
+    "pmid": "41664534",
+    "title": "Treatment of a Large Cohort of Childhood Chronic Noninfectious Uveitis in a Multicentric Large Study: Adalimumab Versus Methotrexate as First-Line Therapy.",
+    "authors": [
+      "Maccora I",
+      "Guly C",
+      "de Libero C",
+      "Carreras G",
+      "Ramanan AV",
+      "Simonini G"
+    ],
+    "journal": "Arthritis & rheumatology (Hoboken, N.J.)",
+    "pubdate": "2026 Aug",
+    "doi": "10.1002/art.70090",
+    "abstract": "OBJECTIVE: Treatment of childhood chronic idiopathic uveitis (cCIU) is predominantly based on studies in juvenile idiopathic arthritis-associated uveitis and expert opinion. Our aim was to report the treatment outcomes of our cohort of cCIU.\nMETHODS: Retrospective multicenter study involving the rheumatology and ophthalmology units at Florence, Italy, and Bristol, United Kingdom. We included children with cCIU, who received at least one systemic treatment. Ocular inflammation and treatment response were assessed according to the standardized uveitis nomenclature.\nRESULTS: A total of 116 patients with cCIU received at least one systemic treatment (93 methotrexate, 22 adalimumab, and 1 mycophenolate), whereas 60 of them received an additional second-line treatment (45 adalimumab, 14 mycophenolate, and 1 tocilizumab). Children treated with adalimumab (plus or minus methotrexate) as a first-line therapy were more likely to achieve remission than methotrexate alone (\u03c72 = 31.35; P < 0.001); furthermore, children treated with methotrexate as a first-line therapy relapsed earlier (\u03c72 = 4.35; P = 0.043). Children receiving adalimumab were more likely to stop treatment for remission than methotrexate (\u03c72 = 25.9; P < 0.001). Regarding second-line therapy, children who started adalimumab (plus or minus methotrexate) were more likely to achieve remission than mycophenolate (\u03c72 = 14.66; P = 0.005). Children with nonanterior uveitis, conversely to the others, were more likely to achieve remission with adalimumab as a first-line therapy than methotrexate (\u03c72 = 32.3; P < 0.001). Children with nonanterior uveitis, but not children with anterior uveitis, were more likely to stop the first-line treatment when receiving adalimumab than methotrexate (\u03c72 = 18.56; P = 0.001) due to persistent remission.\nCONCLUSION: Adalimumab shows promise as a potential first-line therapy for cCIU, particularly for posterior segment uveitis. Although effective in anterior uveitis, methotrexate leads children to relapse earlier than adalimumab."
+  }
+]

@@ -1,0 +1,12 @@
+=== STAGE G PILLAR G4: LUDERS QUANTUM CONDITIONING & WIGNER-DYSON SPECTRAL FILTER ===
+[A] Zero-Gaussian Wigner-Dyson/Poisson Spacing-Ratio Filter (48x48 Synthetic Heavy-Tailed Operators)
+  Uncoupled Dropout <r_tilde> (Poisson = 0.386294) : 0.381985 (Real MP bulk-edge false-alarm eigenvalues on 48x96 Student-t2 null = 9)
+  Coupled Pathway   <r_tilde> (Wigner-Dyson >0.50) : 0.535716 (min interior gap_I = 0.004905 > 0)
+
+[B] ISO/IEC 4879:2024 Clause 3.2.17-Aligned Luders Conditioning (Strict PSD Certified)
+  PSD & Trace Certification (rho / rho_B27)        : min_eig=0.002235 (Tr=1.000000) | cond_min_eig=0.000000 (Tr=1.000000)
+  Non-Commutativity ||[P_B27, O_MTX_net]||_F       : 0.509117 (!= 0)
+  Pooled Cohort MTX  (Eff / Tox / Net Benefit)     : +0.721417 / -0.192520 / +0.528897 (falsely positive ensemble average)
+  Luders B27-Cond MTX(Eff / Tox / Net Benefit)     : +0.002667 / -0.419758 / -0.417091 (ADORA2A collapse -> pure net toxicity)
+  Luders B27-Cond IV Golimumab Net Yield           : +0.723636 (intact TNF blockade)
+  GATES_PASSED: 6 / 6 | FNV1A64: 0x4df16d15d156d511
