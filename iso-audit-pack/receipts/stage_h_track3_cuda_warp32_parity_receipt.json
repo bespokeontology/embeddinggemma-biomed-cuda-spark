@@ -1,0 +1,19 @@
+{
+  "release_tag": "v2.0.0-native-e8-rans-zero-hlut4",
+  "track": "Track 3 NVIDIA CUDA 13.0 (SM90 / SM120 / SM121a)",
+  "kernel_source": "stage_h/stage_h_cuda_warp32_e8_rans_moe.cu",
+  "smem_bytes": 8192,
+  "warp_mapping": "2x_warp32_per_64lane_v2_wave64_fast_u8_lane_lens",
+  "hlut4_tensors_loaded": 0,
+  "wht128_tensors_loaded": 0,
+  "python_files": 0,
+  "stack_frame_contract": "STACK:0 LOCAL:0",
+  "dsv41_e8_rans4_pass": true,
+  "dsv41_e8_rans3_pass": true,
+  "biomed_d512_e8_rans4_pass": true,
+  "biomed_d768_e8_rans3_pass": true,
+  "disk_dsv41_audit": "PASS(data_base=8192,hlut4=0,wht128=0,w1_ch0_words=2315,w2_ch0_words=2789,terminal_state=kRansL_exact_64of64)",
+  "disk_biomed_audit": "PASS(data_base=253952,hlut4=0,wht128=0,output_words=90384,terminal_state=kRansL_exact_64of64)",
+  "fnv1a64_digest": "0x14e1f4a3a9cbedd8",
+  "all_pass": true
+}

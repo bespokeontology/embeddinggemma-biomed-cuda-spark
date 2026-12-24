@@ -1,0 +1,35 @@
+Fatbin elf code:
+================
+arch = sm_120
+code version = [1,8]
+host = linux
+compile_size = 64bit
+identifier = cuda/dsv41_blackwell_kernels.cu
+Resource usage:
+ Common:
+  GLOBAL:0 CONSTANT[3]:64
+ Function _ZN5dsv4159_GLOBAL__N__85a08697_26_dsv41_blackwell_kernels_cu_f9d10e6e25kernel_logit_s9_guard_f32EPKfiPNS_19LogitGuardDeviceOutE:
+  REG:24 STACK:0 SHARED:6144 LOCAL:0 CONSTANT[0]:920 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN5dsv4159_GLOBAL__N__85a08697_26_dsv41_blackwell_kernels_cu_f9d10e6e20kernel_tsafe_sub_f32EPKfS2_S2_Pfiii:
+  REG:40 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:940 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN5dsv4159_GLOBAL__N__85a08697_26_dsv41_blackwell_kernels_cu_f9d10e6e20kernel_tsafe_dot_f32EPKfS2_Pfiii:
+  REG:34 STACK:0 SHARED:1088 LOCAL:0 CONSTANT[0]:932 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN5dsv4159_GLOBAL__N__85a08697_26_dsv41_blackwell_kernels_cu_f9d10e6e25kernel_rope1m_chunked_f32EPKfPfPKdS5_S5_S5_iiii:
+  REG:20 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:960 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN5dsv4159_GLOBAL__N__85a08697_26_dsv41_blackwell_kernels_cu_f9d10e6e27kernel_reduce_moe_slots_f32EPKfS2_Pfiii:
+  REG:38 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:932 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN5dsv4159_GLOBAL__N__85a08697_26_dsv41_blackwell_kernels_cu_f9d10e6e19kernel_swiglu10_f32EPKfS2_Pfi:
+  REG:16 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:924 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN5dsv4159_GLOBAL__N__85a08697_26_dsv41_blackwell_kernels_cu_f9d10e6e23kernel_hlut4_matmul_f32EPKfPKNS_14Hlut4Tile32x32EPfiii:
+  REG:40 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:932 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN5dsv4159_GLOBAL__N__85a08697_26_dsv41_blackwell_kernels_cu_f9d10e6e17kernel_wht128_f32EPKfPfPKmii:
+  REG:22 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:928 TEXTURE:0 SURFACE:0 SAMPLER:0
+Fatbin ptx code:
+================
+arch = sm_120
+code version = [9,0]
+host = linux
+compile_size = 64bit
+compressed
+identifier = cuda/dsv41_blackwell_kernels.cu
+ptxasOptions = -v  --generate-line-info 

@@ -1,0 +1,14 @@
+{
+  "schema": "bespoke_ontology.e8_rans3_e8_rans4_radial_sweep.v1",
+  "kernel_compatibility": "100% drop-in with existing 32-symbol 4,096 B LDS (gfx906) and 16,384 B L1 (Blackhole P150A) rANS64+E8 kernels",
+  "retired_hlut3_3125": {"bpw": 3.125000, "sqnr_db": 14.644776, "head_kld_nats": 0.023811, "top1_pct": 81.250000, "top5_pct": 85.625000},
+  "retired_hlut4_4125": {"bpw": 4.125000, "sqnr_db": 20.227327, "head_kld_nats": 0.006351, "top1_pct": 84.375000, "top5_pct": 93.125000},
+  "tiers": [
+    {"ticker": "E8-RANS3", "role": "Dense Single-Node Fit (~3.0 bpw E8R3)", "radial_div": 4.850000, "shell_norm_sq": 36.000000, "moe_effective_bpw": 3.032348, "moe_sqnr_db": 23.679407, "head_effective_bpw": 2.889874, "head_kld_nats": 0.002248, "head_top1_pct": 93.750000, "head_top5_pct": 95.000000, "dsv41_782b_gib": 275.945728, "ernie_300b_gib": 105.751720, "rans_exact": 131072, "rans_total": 131072, "xor_unclamped": 131072},
+    {"ticker": "E8-RANS3.5", "role": "Mid-Rate Bridge (~3.5 bpw)", "radial_div": 7.200000, "shell_norm_sq": 80.000000, "moe_effective_bpw": 3.569945, "moe_sqnr_db": 27.243550, "head_effective_bpw": 3.428571, "head_kld_nats": 0.000927, "head_top1_pct": 96.875000, "head_top5_pct": 95.000000, "dsv41_782b_gib": 324.867487, "ernie_300b_gib": 124.500190, "rans_exact": 131072, "rans_total": 131072, "xor_unclamped": 131072},
+    {"ticker": "E8-RANS4", "role": "Flagship Facility Precision (~4.0 bpw)", "radial_div": 10.650000, "shell_norm_sq": 162.000000, "moe_effective_bpw": 4.119994, "moe_sqnr_db": 30.544138, "head_effective_bpw": 3.978032, "head_kld_nats": 0.000451, "head_top1_pct": 100.000000, "head_top5_pct": 97.500000, "dsv41_782b_gib": 374.922312, "ernie_300b_gib": 143.682888, "rans_exact": 131072, "rans_total": 131072, "xor_unclamped": 131072},
+    {"ticker": "E8-RANS4-HiFi", "role": "Statutory Clinical (~4.30 bpw)", "radial_div": 12.800000, "shell_norm_sq": 196.000000, "moe_effective_bpw": 4.381591, "moe_sqnr_db": 32.191271, "head_effective_bpw": 4.239873, "head_kld_nats": 0.000294, "head_top1_pct": 100.000000, "head_top5_pct": 97.500000, "dsv41_782b_gib": 398.727791, "ernie_300b_gib": 152.805952, "rans_exact": 131072, "rans_total": 131072, "xor_unclamped": 131072}
+  ],
+  "fnv1a64_digest": "0x6b2869ae99164fd4",
+  "all_gates_passed": true
+}

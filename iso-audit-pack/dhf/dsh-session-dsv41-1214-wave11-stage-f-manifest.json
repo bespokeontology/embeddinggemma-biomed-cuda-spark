@@ -1,0 +1,18 @@
+{
+  "schema": "bespoke-ontology.wave11-dhf-replay.v1",
+  "release_tag": "v1.4.0-wave11-stage-f-split-sram-qac-lean4",
+  "total_lines": 894,
+  "total_bytes": 19871193,
+  "turns_observed": 2,
+  "turns_completed": 2,
+  "steps": 95,
+  "reasoning_blocks": 95,
+  "reasoning_stream_events": 95,
+  "tool_calls": 166,
+  "peak_context_tokens": 558810,
+  "cumulative_tokens": 26961212,
+  "total_output_tokens": 201606,
+  "compactions": 0,
+  "session_jsonl_sha512": "10aa31307973277786b160b1b75d8fdc4f8c3067d62736341664d05863fb14baf2201d1ff84eaf91ffb4b0e76feedcfc41b4dc836f267b60b2ca8f8a1656718f",
+  "replay_md_sha512": "8277dc468330cc193a243f6bf43b281ae57c44940f014f882379cc55a68eedf67e850bb95c2f008394f713c20295b824b0d98dee91ef6f3a560e3a196d950c36"
+}

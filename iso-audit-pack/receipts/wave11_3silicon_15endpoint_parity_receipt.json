@@ -1,0 +1,120 @@
+{
+  "schema": "bespokeontology.wave11_3silicon_15endpoint_parity.v1",
+  "date_utc": "2026-12-16",
+  "endpoints_passed": 15,
+  "endpoints_total": 15,
+  "gcp_tpu_nodes": 0,
+  "gcp_tpu_queued_resources": 0,
+  "gcp_cloud_run_jobs": 0,
+  "gcp_gce_vms": 0,
+  "local_pcie_aer_total": 0,
+  "dev_shm_hf_tok_count": 0,
+  "endpoints": [
+    {
+      "id": "gh_repo_track1",
+      "url": "https://github.com/bespokeontology/dsv41-flash-1214-wht128-hlut4",
+      "http_version": "2",
+      "http_code": 200,
+      "pass": true
+    },
+    {
+      "id": "gh_repo_track2",
+      "url": "https://github.com/bespokeontology/dsv41-flash-1214-tpu",
+      "http_version": "2",
+      "http_code": 200,
+      "pass": true
+    },
+    {
+      "id": "gh_repo_track3",
+      "url": "https://github.com/bespokeontology/dsv41-flash-1214-cuda-spark",
+      "http_version": "2",
+      "http_code": 200,
+      "pass": true
+    },
+    {
+      "id": "gh_rel_track1",
+      "url": "https://github.com/bespokeontology/dsv41-flash-1214-wht128-hlut4/releases/tag/v1.2.1-wave11-3silicon-sub-isa-applied-ontology",
+      "http_version": "2",
+      "http_code": 200,
+      "pass": true
+    },
+    {
+      "id": "gh_rel_track2",
+      "url": "https://github.com/bespokeontology/dsv41-flash-1214-tpu/releases/tag/v1.2.1-wave11-1214-trillium-applied-ontology",
+      "http_version": "2",
+      "http_code": 200,
+      "pass": true
+    },
+    {
+      "id": "gh_rel_track3",
+      "url": "https://github.com/bespokeontology/dsv41-flash-1214-cuda-spark/releases/tag/v1.2.1-wave11-1214-blackwell-applied-ontology",
+      "http_version": "2",
+      "http_code": 200,
+      "pass": true
+    },
+    {
+      "id": "gh_raw_t1_rep",
+      "url": "https://raw.githubusercontent.com/bespokeontology/dsv41-flash-1214-wht128-hlut4/main/iso-audit-pack/STAGE_DPLUS_SUB_ISA_ISO_ENGINEERING_REPORT.md",
+      "http_version": "2",
+      "http_code": 200,
+      "pass": true
+    },
+    {
+      "id": "gh_raw_t2_nb",
+      "url": "https://raw.githubusercontent.com/bespokeontology/dsv41-flash-1214-tpu/main/notebooks/dsv41_1214_tpu_colab.ipynb",
+      "http_version": "2",
+      "http_code": 200,
+      "pass": true
+    },
+    {
+      "id": "gh_raw_t3_sig",
+      "url": "https://raw.githubusercontent.com/bespokeontology/dsv41-flash-1214-cuda-spark/main/iso-audit-pack/SHA512SUMS.txt.slhdsa",
+      "http_version": "2",
+      "http_code": 200,
+      "pass": true
+    },
+    {
+      "id": "hf_hub_wht128",
+      "url": "https://huggingface.co/kapitoshkina-ai/DeepSeek-V4.1-Flash-1214-WHT128-HLUT4",
+      "http_version": "2",
+      "http_code": 200,
+      "pass": true
+    },
+    {
+      "id": "hf_hub_rarebal",
+      "url": "https://huggingface.co/kapitoshkina-ai/DeepSeek-V4.1-Flash-1214-RAREBAL-HLUT4",
+      "http_version": "2",
+      "http_code": 200,
+      "pass": true
+    },
+    {
+      "id": "hf_hub_applied",
+      "url": "https://huggingface.co/kapitoshkina-ai/DeepSeek-V4.1-Flash-1214-Applied-Ontology-HLUT4",
+      "http_version": "2",
+      "http_code": 200,
+      "pass": true
+    },
+    {
+      "id": "hf_raw_wht128",
+      "url": "https://huggingface.co/kapitoshkina-ai/DeepSeek-V4.1-Flash-1214-WHT128-HLUT4/raw/main/iso-audit-pack/STAGE_DPLUS_SUB_ISA_ISO_ENGINEERING_REPORT.md",
+      "http_version": "2",
+      "http_code": 200,
+      "pass": true
+    },
+    {
+      "id": "hf_raw_rarebal",
+      "url": "https://huggingface.co/kapitoshkina-ai/DeepSeek-V4.1-Flash-1214-RAREBAL-HLUT4/raw/main/iso-audit-pack/SHA512SUMS.txt.slhdsa",
+      "http_version": "2",
+      "http_code": 200,
+      "pass": true
+    },
+    {
+      "id": "hf_raw_applied",
+      "url": "https://huggingface.co/kapitoshkina-ai/DeepSeek-V4.1-Flash-1214-Applied-Ontology-HLUT4/raw/main/iso-audit-pack/receipts/stage_dplus_trade_secret_vault_attestation.json",
+      "http_version": "2",
+      "http_code": 200,
+      "pass": true
+    }
+  ],
+  "status": "PASS"
+}

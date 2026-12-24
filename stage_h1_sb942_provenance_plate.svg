@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" width="960" height="580"><metadata id="ca-sb942-provenance"><ca-sb942-disclosure statute="Cal. Bus. and Prof. Code 22757.3" provider="bespoke ontology" system="Stage-H1-Zero-HLUT4-Clinical-C++17" version="v2.0.0-native-e8-rans-zero-hlut4" utc_timestamp="2026-12-22T21:00:00Z" unique_id="bo-sb942-e1710efa2a55f2e9ae73cbf0a5e44b09" body_sha512="e1710efa2a55f2e9ae73cbf0a5e44b0961204fea927cebbba4bef8bc98ca28a58937f7849daf88b7cdcdf8c21a9bc765448a4740b46b4fdf51f2d2094466b22c" ai_generated="true"/></metadata>
+
+  <rect x="0" y="0" width="960" height="580" fill="#0b101a"/>
+  <rect x="20" y="20" width="920" height="72" rx="14" fill="#131b2b" stroke="#40d2ff" stroke-width="1.5"/>
+  <text x="40" y="50" fill="#eef3fa" font-family="monospace" font-size="18">bespoke ontology (the kitchen) - stage h1 zero-hlut4 clinical provenance plate</text>
+  <text x="40" y="74" fill="#40d2ff" font-family="monospace" font-size="12">co-authors: bespoke ontology (the kitchen), DeepSeek-V4.1-Flash-1214, Gemini Carbon &amp; Gemini Neon, Antigravity</text>
+  <rect x="20" y="110" width="448" height="306" rx="14" fill="#131b2b" stroke="#2e4466" stroke-width="1.2"/>
+  <text x="40" y="140" fill="#3ae096" font-family="monospace" font-size="15">100% native zero-hlut4 clinical checkpoints</text>
+  <text x="40" y="164" fill="#eef3fa" font-family="monospace" font-size="12">biomed e8-rans4: L1 232.77/245.625 MiB | 4.2918 bpw</text>
+  <text x="40" y="184" fill="#94a6c2" font-family="monospace" font-size="12">  sqnr 21.46/21.04 db | file 551.28 MiB | 186 q-mats</text>
+  <text x="40" y="204" fill="#eef3fa" font-family="monospace" font-size="12">biomed e8-rans3: L1 203.29/245.625 MiB | 3.2036 bpw</text>
+  <text x="40" y="224" fill="#94a6c2" font-family="monospace" font-size="12">  sqnr 14.63/14.21 db | file 521.80 MiB | 186 q-mats</text>
+  <text x="40" y="244" fill="#eef3fa" font-family="monospace" font-size="12">cellgemma e8-rans4: q_ffn 1.414/1.50 GiB | 3.6783 bpw</text>
+  <text x="40" y="264" fill="#94a6c2" font-family="monospace" font-size="12">  sqnr 20.30/19.89 db | file 9,893.37 MiB | 126 q-mats</text>
+  <text x="40" y="284" fill="#eef3fa" font-family="monospace" font-size="12">cellgemma e8-rans3: q_ffn 1.021/1.15 GiB | 2.6548 bpw</text>
+  <text x="40" y="304" fill="#94a6c2" font-family="monospace" font-size="12">  sqnr 13.90/13.56 db | file 9,490.40 MiB | 126 q-mats</text>
+  <text x="40" y="328" fill="#3ae096" font-family="monospace" font-size="13">hlut4 = 0 | neg0 = 0 | recon_diffs = 0</text>
+  <text x="40" y="348" fill="#eef3fa" font-family="monospace" font-size="12">0 wht128 | 8192 b dma aligned | 4/4 checkpoints pass</text>
+  <text x="40" y="368" fill="#94a6c2" font-family="monospace" font-size="11">biomed fnv r4 0x10b4f3ffb0a5d2d4 | r3 0xa1cdbff261a27e23</text>
+  <text x="40" y="388" fill="#94a6c2" font-family="monospace" font-size="11">cellgemma fnv r4 0x46f84b635b683448 | r3 0x19b831cd603af54f</text>
+  <rect x="492" y="110" width="448" height="306" rx="14" fill="#131b2b" stroke="#2e4466" stroke-width="1.2"/>
+  <text x="512" y="140" fill="#40d2ff" font-family="monospace" font-size="15">4-tier clinical, study 4, federal &amp; fips 205</text>
+  <text x="512" y="164" fill="#eef3fa" font-family="monospace" font-size="12">4-tier sec_1_1_1_4 768d (raw/cond/r4/r3/legacy)</text>
+  <text x="512" y="185" fill="#eef3fa" font-family="monospace" font-size="12">  -0.005173/0.000779/0.003735/0.004097/+0.000779</text>
+  <text x="512" y="206" fill="#eef3fa" font-family="monospace" font-size="12">  pos 768d 3/8/8/8/8 | 512d 2/7/8/8/7 | 256d 3/6/6/8/6</text>
+  <text x="512" y="227" fill="#eef3fa" font-family="monospace" font-size="12">  vis 5yoy 0.7542/0.5911/0.6223/0.6146/0.5911</text>
+  <text x="512" y="248" fill="#eef3fa" font-family="monospace" font-size="12">  ndc 57894 0.8831/0.8014/0.7857/0.7501/0.8014</text>
+  <text x="512" y="269" fill="#eef3fa" font-family="monospace" font-size="12">  vis preserve 0.7796/1.0000/0.9832/0.8702/1.0000</text>
+  <text x="512" y="290" fill="#eef3fa" font-family="monospace" font-size="12">wk32 pk: trough 0.998348 ug/ml | rbc 0.004671 frac</text>
+  <text x="512" y="311" fill="#eef3fa" font-family="monospace" font-size="12">  q6w rescue 2.375119 | pk digest 0xb4348ec624ed5734</text>
+  <text x="512" y="336" fill="#3ae096" font-family="monospace" font-size="12">study 4: cvar_0.96 0.069118/0.069232/0.069185</text>
+  <text x="512" y="358" fill="#eef3fa" font-family="monospace" font-size="12">  d_ks 0.000571/0.000504/0.000599 | 6 tasks | 42 layers</text>
+  <text x="512" y="380" fill="#eef3fa" font-family="monospace" font-size="12">5x mi50 scratch=0 | 3x p150a 330c | 0 bit diffs</text>
+  <text x="512" y="402" fill="#eef3fa" font-family="monospace" font-size="12">225,113 cells | iso 4879 + ich m15 luders 6/6</text>
+  <rect x="20" y="436" width="920" height="132" rx="14" fill="#131b2b" stroke="#2e4466" stroke-width="1.2"/>
+  <text x="40" y="464" fill="#eef3fa" font-family="monospace" font-size="11">federal pediatric: 15 U.S.C. 9401(3) | 21 CFR 201.57(c)(1) &amp; 21 CFR 201.57(c)(9)(iv) | 8/8 fda bla 125433</text>
+  <text x="40" y="486" fill="#3ae096" font-family="monospace" font-size="11">california: 17/17 ca-17 | sb 942 latent provenance | 22-iso evidence | ich m15 | asme vv40</text>
+  <text x="40" y="508" fill="#f5c24e" font-family="monospace" font-size="11">fips 205: 29,792 b slh-dsa-sha2-256s | 0 lattice sig dependency | unsigned=0 | sealed last in cc-3</text>
+  <text x="40" y="530" fill="#40d2ff" font-family="monospace" font-size="11">5-surface co-authorship: bespoke ontology (the kitchen) + deepseek-v4.1-flash-1214 + gemini carbon + gemini neon + antigravity</text>
+  <text x="40" y="552" fill="#94a6c2" font-family="monospace" font-size="11">png sha512[0..23]: aec2a9d213a82005b73bb288 | release v2.0.0-native-e8-rans-zero-hlut4 | 4/4 pass</text>
+</svg>

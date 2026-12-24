@@ -1,0 +1,14 @@
+{
+  "schema": "bespokeontology.edition_a.iv_pk.v1",
+  "public_label_anchor": "FDA BLA 125433 Section 12.3: RA mean terminal half-life 14 +/- 4 days",
+  "model": "one_compartment_first_order_steady_state_trough",
+  "base_half_life_days": 14.0,
+  "dose_over_vd_mcg_per_ml": 22.5,
+  "regime_1_baseline_mCL_1_00": {"Q8W_56d": 1.5, "Q6W_42d": 3.21429, "ratio_Q6W_over_Q8W": 2.14286},
+  "regime_2_fda_shift_mCL_1_over_0_91": {"Q8W_56d": 1.12231, "Q6W_42d": 2.54909},
+  "regime_3_conservative_mCL_1_25": {"Q8W_56d": 0.725806, "Q6W_42d": 1.8066},
+  "regime_4_breakeven_mCL_4_over_3": {"Q8W_56d": 0.572265, "Q6W_42d": 1.5},
+  "exact_identities": {"Q8W_baseline_1_500": true, "ratio_15_over_7": true},
+  "negative_control_conflated_regimes": {"ratio_1_807_over_1_122": 1.61052, "implied_half_life_days": 30.3777, "rejected": true},
+  "status": "PASS"
+}

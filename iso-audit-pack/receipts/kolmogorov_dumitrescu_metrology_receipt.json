@@ -1,0 +1,89 @@
+{
+  "schema": "bespoke-ontology.kolmogorov-cramer-dumitrescu-metrology.v2",
+  "authority_order": [
+    "1. A. N. Kolmogorov, Osnovnye ponyatiya teorii veroyatnostey, 2nd ed., Moscow: Nauka, 1974",
+    "2. B. Dumitrescu, C. Popeea, B. Jora, Metode de calcul numeric matriceal, Partea I, Bucharest, 1998",
+    "3. H. Cramer, Matematicheskie metody statistiki, ed. A. N. Kolmogorov, Moscow, 1948 / 1975 (pp. 8, 9, 627)"
+  ],
+  "standards": [
+    "ISO/IEC Guide 98-3:2008/Suppl 1:2008",
+    "ISO 5725-2:2025",
+    "ISO/IEC 24029-1:2021",
+    "ISO/IEC 24029-2:2023"
+  ],
+  "kolmogorov_1974_foundation_bounds": {
+    "cylinder_consistency_max_err": 0.0000000000,
+    "glivenko_abs_moment_l1": 0.6651651489,
+    "glivenko_integrable": true,
+    "radon_nikodym_partition_err": 0.0000000000,
+    "radon_nikodym_tower_err": 0.0000000000,
+    "mutated_field_detected": true,
+    "kolmogorov_slln_variance_series": 0.5933112893,
+    "kolmogorov_maximal_upper_bound": 0.2500000000,
+    "maximal_inequality_holds": true,
+    "foundation_holds": true
+  },
+  "dumitrescu_operator_bounds": {
+    "wht128_problem_cond_kappa": 1.0000000000,
+    "singular_value_cond_kappa": 1.0000000000,
+    "wht128_isometry_rel_err": 0.0000000000,
+    "rope_1m_recurrence_max_err": 0.0000000000,
+    "rope_1m_cosine_similarity": 1.0000000000,
+    "spd_cholesky_valid": true,
+    "raw_gramian_cond_est": 349629018647353.3750000000,
+    "damped_hessian_cond_est": 164214.6647721445,
+    "cholesky_growth_factor": 1.0000000000,
+    "cholesky_backward_rel_err": 0.0000000000,
+    "numerical_rank_eps": 12,
+    "rank_tolerance_eps": 0.0010000000,
+    "perturbation_spectral_norm": 0.0024776843,
+    "perturbation_frobenius_norm": 0.0034599133,
+    "max_singular_value_shift": 0.0009241017,
+    "sum_sq_singular_value_shift": 0.0000011615,
+    "eckart_young_rank_k_frob_err": 0.0000182172,
+    "eckart_young_theoretical_tail": 0.0000182172,
+    "mirsky_bound_holds": true,
+    "wielandt_hoffmann_holds": true,
+    "eckart_young_holds": true
+  },
+  "cramer_kolmogorov_distribution_bounds": {
+    "sample_m": 64,
+    "sample_n": 64,
+    "mean_a": 0.6651651489,
+    "mc_se_a": 0.0497383790,
+    "cvar_096_a": 1.7378942678,
+    "d_ks": 0.0156250000,
+    "lambda_ks": 0.0883883476,
+    "kolmogorov_survival_p": 1.0000000000,
+    "omega2_cvm": 0.0039062500,
+    "wasserstein_1": 0.0002159776,
+    "discrete_kld_nats": 0.0017408285,
+    "triad_concordance_holds": true
+  },
+  "real_129280_vocab_logit_metrology": {
+    "verified_real_hardware_forward_pass": true,
+    "vocab_size": 129280,
+    "num_prompts": 8,
+    "corpus_sha256": "3cd7313358a146c8bcc4ad432b509485f818aacb3ba9f54afea835b4926e2ac7",
+    "label_ref": "dsv41_1214_wave11_wht128_hlut4_base",
+    "label_cand": "dsv41_1214_wave11_applied_ontology_wd",
+    "mean_discrete_kld_nats": 0.0001480321,
+    "max_discrete_kld_nats": 0.0006765980,
+    "mean_d_ks": 0.0012361065,
+    "mean_omega2_cvm": 0.0000007126,
+    "mean_wasserstein_1": 0.0004457355,
+    "mean_logit_cos": 0.9999813142,
+    "greedy_top1_agreement": 1.0000000000,
+    "top5_overlap": 0.9750000000,
+    "thresholds_pass": true
+  },
+  "sub_isa_invariant_audit": {
+    "receipt_supplied": true,
+    "verified": true,
+    "canaries_caught": 9,
+    "canaries_total": 9,
+    "startup_fault_injection_9of9": "PASS",
+    "dual_isa_zero_mul_verified": true
+  },
+  "overall_status": "PASS"
+}

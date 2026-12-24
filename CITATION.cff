@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, formal Lean 4 proofs, or verified Stage G zero-Gaussian receipts, please cite it using the metadata below."
+title: "Wave 11 Stage G: Zero-Gaussian Cross-Expert Dumitrescu rANS64, Subspace-Split E8 Gosset Lattice, F_2 Digital-Net QMC & ISO/IEC 4879 Luders Quantum Conditioning"
+version: "v1.5.0-wave11-stage-g-zero-gaussian-e8-rans-koksma"
+date-released: "2026-12-22"
+license: Apache-2.0
+repository-code: "https://github.com/bespokeontology/dsv41-flash-1214-wht128-hlut4"
+url: "https://bespokeontology.com/collections/applied-ontology-open-research"
+authors:
+  - name: "bespoke ontology (the kitchen)"
+  - name: "DeepSeek-V4.1-Flash-1214"
+  - name: "Google DeepMind / Gemini (Gemini Carbon & Gemini Neon) & Antigravity"
+keywords:
+  - stage-g
+  - zero-gaussian
+  - e8-gosset-lattice
+  - rans-entropy-coding
+  - koksma-hlawka
+  - luders-quantum-conditioning
+  - iso-iec-4879-quantum
+  - ich-m15-midd
+  - fda-asme-vv40
+  - lean4-verified
+  - nist-fips-205-slh-dsa
+  - applied-ontology
+  - zero-pii

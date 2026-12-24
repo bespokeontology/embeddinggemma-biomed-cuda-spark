@@ -1,0 +1,1 @@
+{"status":"ok","ready":true,"vision":true,"model":"DeepSeek-V4.1-Flash-1214-RAREBAL-E8-RANS4","model_id":"DeepSeek-V4.1-Flash-1214-RAREBAL-E8-RANS4","active_quant_tier":"E8-RANS4_overlay+Xet_base","e8_rans4_tensors_active":10,"xet_base_moe_shards":15744,"bf16_spine_tensors":1037,"e8_rans4_live_calls":329547,"applied_ontology_mode":false}

@@ -1,0 +1,25 @@
+{
+  "schema": "bespokeontology.edition_a.mtx_pg_washout.v1",
+  "public_anchor": "PMC8450605: median RBC MTX-PG elimination half-life 3.1 weeks, range 0.24-8.6 weeks",
+  "half_life_weeks": 3.1,
+  "schedule_A_direct_full_stop": {
+    "Wk3_1_pct": 50,
+    "Wk4_pct": 40.886,
+    "Wk8_pct": 16.7166,
+    "Wk12_pct": 6.83475,
+    "Wk16_pct": 2.79445,
+    "monotone_decreasing": true
+  },
+  "schedule_B_two_phase_50pct_stepdown": {
+    "bridge_Wk8_pct": 58.3583,
+    "post_exit_Wk8_pct": 8.35831,
+    "post_exit_Wk16_pct": 1.39723
+  },
+  "negative_control_single_phase_fit": {
+    "first_interval_half_life_weeks": 2.85367,
+    "post_exit_segment_half_life_weeks": 3.10309,
+    "log_linear_regression_half_life_weeks": 2.97316,
+    "single_phase_fit_rejected": true
+  },
+  "status": "PASS"
+}

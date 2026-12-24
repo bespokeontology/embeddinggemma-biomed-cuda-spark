@@ -1,0 +1,40 @@
+{
+  "schema": "bespoke-ontology.stage-g-lean4-nanoda.v3",
+  "constitution": "GEMINI.md v2.5",
+  "overall_status": "PASS",
+  "lean_toolchain": "leanprover/lean4:v4.35.0",
+  "comparator_exe_target": "lake build Challenge Solution comparator && lake env .lake/build/bin/comparator --nanoda <nanoda-bin> --solution Solution.lean",
+  "comparator_rc": 0,
+  "shared_definitions_ast_identical": "10/10",
+  "nanoda_enabled": true,
+  "nanoda_commit": "7aa17cf6d5aca6a298db935f5a317076db2d1e25",
+  "nanoda_bin_sha256": "e026eaf25bedb02a1af930e2e4db5fa6615d50e972e0af07f2fbc6861fd4601f",
+  "nanoda_rc": 0,
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+  "unpermitted_axiom_hard_error": true,
+  "theorems_proved": "5/5",
+  "theorem_names": [
+    "BespokeOntology.StageG.challenge1_e8_d8_gf2_parity_recovery",
+    "BespokeOntology.StageG.challenge2_dumitrescu_cross_expert_energy_contraction",
+    "BespokeOntology.StageG.challenge3_kolmogorov_radon_nikodym_and_rans_invertibility",
+    "BespokeOntology.StageG.challenge4_luders_quantum_conditioning",
+    "BespokeOntology.StageG.challenge5_e8_rans4_wide_shell_xor_closure_and_octave_contraction"
+  ],
+  "theorem5_summary": {
+    "part_a": "Every integer-shifted Gosset lattice vector z : Fin 8 -> Int with sum_k (z k)^2 <= 162 satisfies |z k| <= 12 < 15, so z k + 16 lies strictly inside [0,31] with zero clamping; the 8th symbol is recovered bit-exactly from u7/2 and the [8,4,4] F_2 Hamming XOR parity of u0..u6.",
+    "part_b": "Doubling the radial divisor from d3 > 0 (E8-RANS3) to d4 = 2 * d3 (E8-RANS4) yields (max_norm / d4)^2 = (1/4) * (max_norm / d3)^2 and strictly contracts worst-case squared error inside the identical 32-symbol 4,096 B rANS64 alphabet.",
+    "forbidden_escapes": "0 sorry, 0 admit, 0 custom axiom, 0 native_decide, 0 unsafe, 0 partial"
+  },
+  "solution_forbidden_escape_tokens": 0,
+  "challenge_spec_sorry_stubs": 5,
+  "challenge_lines": 185,
+  "solution_lines": 326,
+  "comparator_lines": 159,
+  "challenge_bytes": 9708,
+  "solution_bytes": 13856,
+  "comparator_bytes": 7197,
+  "challenge_sha512": "ba0f0b939b1699a27aefa54238f6d7daee90962e98b11db88b3954e1cda7c4040f6279acfce4d0d3767f96180a8763010059e34a28fa44052c5a5a152d59a661",
+  "solution_sha512": "899d38e2b50346efeaf6e11d187c13f7c607d7adea0d36b045b2bc9d03d3d7fa863e3bdc91faf3ddad995fb43d96d936b71236863ef3011de7609f9eea9f7b55",
+  "comparator_sha512": "f9f93ea63f921078e989259fd1721d2b3f1f88fc487c4a02fb7724819f0b6591eae7c80371380caa99bf6cb481bd389c2721380e6e4368fadfdc9a8fe7de40f7",
+  "elapsed_ms": 16914
+}

@@ -1,0 +1,40 @@
+{
+  "release_tag": "v2.0.0-native-e8-rans-zero-hlut4",
+  "track": "Track 2 Cloud TPU Trillium v6e (Pallas Mosaic 128 MiB VMEM + 3-Click Colab)",
+  "hub_r4": "kapitoshkina-ai/DeepSeek-V4.1-Flash-1214-E8-RANS4",
+  "hub_r3": "kapitoshkina-ai/DeepSeek-V4.1-Flash-1214-E8-RANS3",
+  "jax_available": false,
+  "vmem_budget_mib": 128,
+  "mxu_tile_v6e": [
+    256,
+    256
+  ],
+  "hlut4_tensors_loaded": 0,
+  "wht128_tensors_loaded": 0,
+  "swiglu10_cosine_vs_fp64": 1.0,
+  "status": "PASS",
+  "live_shard_audit": {
+    "shard": "e8_rans4_layer_00.safetensors",
+    "data_base": 8192,
+    "format": "bespoke_ontology_stage_h2_native_e8_rans_v2_wave64",
+    "tier": "E8-RANS4",
+    "hlut4_tensors": 0,
+    "wht128_tensors": 0,
+    "results": {
+      "w1": {
+        "chunk0_words": 2315,
+        "terminal_lanes_exact": 64,
+        "cosine_vs_fp64": 1.0,
+        "nonfinite": 0
+      },
+      "w2": {
+        "chunk0_words": 2789,
+        "terminal_lanes_exact": 64,
+        "cosine_vs_fp64": 1.0,
+        "nonfinite": 0
+      }
+    },
+    "status": "PASS"
+  },
+  "receipt_sha256": "a45ff49a42267e499c2be9ce9222d6f398ed21385d63db2edc0c5fbbb82202b0"
+}

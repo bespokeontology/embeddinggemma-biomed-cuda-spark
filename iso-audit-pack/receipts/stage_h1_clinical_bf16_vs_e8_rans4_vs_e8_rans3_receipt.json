@@ -1,0 +1,687 @@
+{
+  "schema": "bespoke_ontology.stage_h1_clinical_4study_4tier_oq.v1",
+  "release_tag": "v2.0.0-native-e8-rans-zero-hlut4",
+  "federal_pediatric_crosswalk": ["15 U.S.C. 9401(3)", "21 CFR 201.57(c)(1)", "21 CFR 201.57(c)(9)(iv)"],
+  "hlut4_tensors_loaded_native_tiers": 0,
+  "p0_6_eight_section_so512_calibration": true,
+  "conditioned_bf16_p06_sections": 8,
+  "biomed_ple_lossless_bf16_matrices": 49,
+  "native_e8_rans_tensors_loaded": 186,
+  "fda_bla125433_sections_evaluated": 8,
+  "study2_documents_evaluated": 30,
+  "study3_plates_evaluated": 4,
+  "study3b_pk_ode_week32": {
+    "calibrated_dose_mg_tmdd20": 116.701616,
+    "trough_week8_ug_ml": 1.500000,
+    "trough_week32_ug_ml": 0.998348,
+    "trough_week32_q6w_rescue_ug_ml": 2.375119,
+    "rbc_mtx_pg3_5_remaining_week32_frac": 0.004671,
+    "mc50k_cv18_p_ge_1_0_week32": 0.499640,
+    "pk_digest": "0xb4348ec624ed5734"
+  },
+  "biomed_4tier_concordance": [
+    {
+      "tier_id": "raw_bf16",
+      "label": "Tier 1 — Raw Unconditioned BF16",
+      "hlut4_tensors_loaded": 0,
+      "e8_rans_tensors_loaded": 0,
+      "output_weight_rank": 512,
+      "ple_lossless_bf16_matrices": 49,
+      "p06_sections": 0,
+      "p06_calibration_loaded": false,
+      "study1_fda_bla125433": {
+        "positive_768d": 3,
+        "positive_512d": 2,
+        "positive_256d": 3,
+        "sec_1_1_1_4_768d": -0.005173,
+        "sec_1_1_1_4_512d": -0.004630,
+        "sec_1_1_1_4_256d": -0.005455,
+        "sec_8_4_pediatric_768d": 0.000070,
+        "min_margin_768d": -0.005173,
+        "boot10k_768d": {"mean": 0.000210, "ci95_lo": -0.002587, "ci95_hi": 0.003513},
+        "boot10k_512d": {"mean": 0.001116, "ci95_lo": -0.001849, "ci95_hi": 0.004402},
+        "boot10k_256d": {"mean": 0.000232, "ci95_lo": -0.003270, "ci95_hi": 0.004182}
+      },
+      "study2_28doc_corpus": {
+        "fact_checking_margin": -0.019834,
+        "clinical_guideline_margin": -0.028514,
+        "treatment_plan_margin": -0.020087,
+        "symmetric_similarity_margin": -0.023122,
+        "adversarial_counter_prompt_margin": 0.013113,
+        "balanced_k8_all28_mean_margin": 0.001061,
+        "balanced_k8_positive_docs": 17,
+        "cosine_preserve_vs_cond_bf16": 0.646301
+      },
+      "study3_crossmodal_plates": {
+        "pdb_5yoy_golimumab_cos": 0.754216,
+        "pdb_3wd5_adalimumab_cos": 0.772258,
+        "fda_ndc_57894_boxed_warning_cos": 0.883111,
+        "vision_cosine_preserve_vs_cond_bf16": 0.779619
+      },
+      "nan_inf_count": 0,
+      "elapsed_s": 241.81
+    },
+    {
+      "tier_id": "conditioned_bf16",
+      "label": "Tier 2 — Dumitrescu-Conditioned BF16",
+      "hlut4_tensors_loaded": 0,
+      "e8_rans_tensors_loaded": 0,
+      "output_weight_rank": 512,
+      "ple_lossless_bf16_matrices": 49,
+      "p06_sections": 8,
+      "p06_calibration_loaded": true,
+      "study1_fda_bla125433": {
+        "positive_768d": 8,
+        "positive_512d": 7,
+        "positive_256d": 6,
+        "sec_1_1_1_4_768d": 0.000779,
+        "sec_1_1_1_4_512d": -0.002975,
+        "sec_1_1_1_4_256d": -0.005835,
+        "sec_8_4_pediatric_768d": 0.021397,
+        "min_margin_768d": 0.000779,
+        "boot10k_768d": {"mean": 0.019446, "ci95_lo": 0.012715, "ci95_hi": 0.025192},
+        "boot10k_512d": {"mean": 0.015516, "ci95_lo": 0.008798, "ci95_hi": 0.021219},
+        "boot10k_256d": {"mean": 0.009936, "ci95_lo": 0.003607, "ci95_hi": 0.015478}
+      },
+      "study2_28doc_corpus": {
+        "fact_checking_margin": -0.032104,
+        "clinical_guideline_margin": -0.036360,
+        "treatment_plan_margin": -0.035318,
+        "symmetric_similarity_margin": -0.035857,
+        "adversarial_counter_prompt_margin": 0.017899,
+        "balanced_k8_all28_mean_margin": 0.001800,
+        "balanced_k8_positive_docs": 18,
+        "cosine_preserve_vs_cond_bf16": 1.000000
+      },
+      "study3_crossmodal_plates": {
+        "pdb_5yoy_golimumab_cos": 0.591125,
+        "pdb_3wd5_adalimumab_cos": 0.621171,
+        "fda_ndc_57894_boxed_warning_cos": 0.801389,
+        "vision_cosine_preserve_vs_cond_bf16": 1.000000
+      },
+      "nan_inf_count": 0,
+      "elapsed_s": 1.12
+    },
+    {
+      "tier_id": "native_e8_rans4",
+      "label": "Tier 3 — Native Full-Model E8-RANS4 (0 HLUT4)",
+      "hlut4_tensors_loaded": 0,
+      "e8_rans_tensors_loaded": 186,
+      "output_weight_rank": 512,
+      "ple_lossless_bf16_matrices": 49,
+      "p06_sections": 8,
+      "p06_calibration_loaded": true,
+      "study1_fda_bla125433": {
+        "positive_768d": 8,
+        "positive_512d": 8,
+        "positive_256d": 6,
+        "sec_1_1_1_4_768d": 0.003735,
+        "sec_1_1_1_4_512d": 0.000595,
+        "sec_1_1_1_4_256d": -0.000919,
+        "sec_8_4_pediatric_768d": 0.023073,
+        "min_margin_768d": 0.003735,
+        "boot10k_768d": {"mean": 0.020455, "ci95_lo": 0.013114, "ci95_hi": 0.026658},
+        "boot10k_512d": {"mean": 0.017352, "ci95_lo": 0.010334, "ci95_hi": 0.023496},
+        "boot10k_256d": {"mean": 0.013280, "ci95_lo": 0.006033, "ci95_hi": 0.019358}
+      },
+      "study2_28doc_corpus": {
+        "fact_checking_margin": -0.030975,
+        "clinical_guideline_margin": -0.034803,
+        "treatment_plan_margin": -0.025616,
+        "symmetric_similarity_margin": -0.045106,
+        "adversarial_counter_prompt_margin": 0.011487,
+        "balanced_k8_all28_mean_margin": 0.001233,
+        "balanced_k8_positive_docs": 19,
+        "cosine_preserve_vs_cond_bf16": 0.983231
+      },
+      "study3_crossmodal_plates": {
+        "pdb_5yoy_golimumab_cos": 0.622337,
+        "pdb_3wd5_adalimumab_cos": 0.653936,
+        "fda_ndc_57894_boxed_warning_cos": 0.785709,
+        "vision_cosine_preserve_vs_cond_bf16": 0.983154
+      },
+      "nan_inf_count": 0,
+      "elapsed_s": 173.09
+    },
+    {
+      "tier_id": "native_e8_rans3",
+      "label": "Tier 4 — Native Full-Model E8-RANS3 (0 HLUT4)",
+      "hlut4_tensors_loaded": 0,
+      "e8_rans_tensors_loaded": 186,
+      "output_weight_rank": 512,
+      "ple_lossless_bf16_matrices": 49,
+      "p06_sections": 8,
+      "p06_calibration_loaded": true,
+      "study1_fda_bla125433": {
+        "positive_768d": 8,
+        "positive_512d": 8,
+        "positive_256d": 8,
+        "sec_1_1_1_4_768d": 0.004097,
+        "sec_1_1_1_4_512d": 0.002109,
+        "sec_1_1_1_4_256d": 0.001575,
+        "sec_8_4_pediatric_768d": 0.014562,
+        "min_margin_768d": 0.004097,
+        "boot10k_768d": {"mean": 0.015096, "ci95_lo": 0.010811, "ci95_hi": 0.018962},
+        "boot10k_512d": {"mean": 0.012613, "ci95_lo": 0.008763, "ci95_hi": 0.016075},
+        "boot10k_256d": {"mean": 0.009896, "ci95_lo": 0.006390, "ci95_hi": 0.013015}
+      },
+      "study2_28doc_corpus": {
+        "fact_checking_margin": -0.041019,
+        "clinical_guideline_margin": -0.003367,
+        "treatment_plan_margin": -0.005330,
+        "symmetric_similarity_margin": 0.006680,
+        "adversarial_counter_prompt_margin": -0.003175,
+        "balanced_k8_all28_mean_margin": 0.005476,
+        "balanced_k8_positive_docs": 20,
+        "cosine_preserve_vs_cond_bf16": 0.924875
+      },
+      "study3_crossmodal_plates": {
+        "pdb_5yoy_golimumab_cos": 0.614645,
+        "pdb_3wd5_adalimumab_cos": 0.626573,
+        "fda_ndc_57894_boxed_warning_cos": 0.750141,
+        "vision_cosine_preserve_vs_cond_bf16": 0.870190
+      },
+      "nan_inf_count": 0,
+      "elapsed_s": 205.35
+    },
+    {
+      "tier_id": "retired_wht128_hlut4",
+      "label": "Legacy — Retired WHT128-HLUT4",
+      "hlut4_tensors_loaded": 328,
+      "e8_rans_tensors_loaded": 0,
+      "output_weight_rank": 512,
+      "ple_lossless_bf16_matrices": 49,
+      "p06_sections": 8,
+      "p06_calibration_loaded": true,
+      "study1_fda_bla125433": {
+        "positive_768d": 8,
+        "positive_512d": 7,
+        "positive_256d": 6,
+        "sec_1_1_1_4_768d": 0.000779,
+        "sec_1_1_1_4_512d": -0.002975,
+        "sec_1_1_1_4_256d": -0.005835,
+        "sec_8_4_pediatric_768d": 0.021397,
+        "min_margin_768d": 0.000779,
+        "boot10k_768d": {"mean": 0.019446, "ci95_lo": 0.012715, "ci95_hi": 0.025192},
+        "boot10k_512d": {"mean": 0.015516, "ci95_lo": 0.008798, "ci95_hi": 0.021219},
+        "boot10k_256d": {"mean": 0.009936, "ci95_lo": 0.003607, "ci95_hi": 0.015478}
+      },
+      "study2_28doc_corpus": {
+        "fact_checking_margin": -0.032104,
+        "clinical_guideline_margin": -0.036360,
+        "treatment_plan_margin": -0.035318,
+        "symmetric_similarity_margin": -0.035857,
+        "adversarial_counter_prompt_margin": 0.017899,
+        "balanced_k8_all28_mean_margin": 0.001800,
+        "balanced_k8_positive_docs": 18,
+        "cosine_preserve_vs_cond_bf16": 1.000000
+      },
+      "study3_crossmodal_plates": {
+        "pdb_5yoy_golimumab_cos": 0.591125,
+        "pdb_3wd5_adalimumab_cos": 0.621171,
+        "fda_ndc_57894_boxed_warning_cos": 0.801389,
+        "vision_cosine_preserve_vs_cond_bf16": 1.000000
+      },
+      "nan_inf_count": 0,
+      "elapsed_s": 2.39
+    }
+  ],
+  "study4_cellgemma_mi50_and_225113_cells": {
+  "schema": "bespoke_ontology.stage_h1_study4_cellgemma_mi50.v1",
+  "live_mi50_42layer_rollouts": {
+    "raw_bf16": {
+      "tasks_completed": 6,
+      "mean_interseed_pearson_r": 0.9520962209500001,
+      "mean_greedy_vs_mc_pearson_r": 0.9834955667333333,
+      "mean_greedy_vs_mc_spearman_rho": 0.9950019603166668,
+      "mean_interseed_dks": 0.0005710002727999999,
+      "mean_greedy_vs_mc_dks": 0.0007858492782,
+      "mean_tail4_jaccard": 0.9416268433999999,
+      "mean_cvar96": 0.06911780154833334,
+      "mean_greedy_cvar96": 0.06924656905166666,
+      "mean_std_cvar96_sr": 0.0002821322226333333,
+      "mean_decode_tok_s": 39.042377738333336,
+      "mean_prefill_tok_s": 817.7574315166667,
+      "hlut4_tensors_loaded": 0,
+      "per_task": [
+        {
+          "id": "tahoe_methotrexate",
+          "group": "small_molecule_tahoe",
+          "greedy_cvar96": 0.03842323085,
+          "mc_ens_cvar96": 0.03817317155,
+          "mc_mean_seed_cvar96": 0.0384650926,
+          "mc_std_seed_cvar96": 0.0001184314148,
+          "interseed_pearson_r": 0.9482658276,
+          "greedy_vs_mc_pearson_r": 0.9855060029,
+          "interseed_dks": 0.0003972278567,
+          "tail4_jaccard": 0.952970297,
+          "decode_tok_s": 40.61534003
+        },
+        {
+          "id": "tahoe_upadacitinib",
+          "group": "small_molecule_tahoe",
+          "greedy_cvar96": 0.03798468654,
+          "mc_ens_cvar96": 0.03723135446,
+          "mc_mean_seed_cvar96": 0.03782846166,
+          "mc_std_seed_cvar96": 0.0001426828374,
+          "interseed_pearson_r": 0.953296349,
+          "greedy_vs_mc_pearson_r": 0.9885171018,
+          "interseed_dks": 0.0005324543611,
+          "tail4_jaccard": 0.952970297,
+          "decode_tok_s": 40.62520693
+        },
+        {
+          "id": "tahoe_tofacitinib",
+          "group": "small_molecule_tahoe",
+          "greedy_cvar96": 0.03928508064,
+          "mc_ens_cvar96": 0.03868370919,
+          "mc_mean_seed_cvar96": 0.03900610407,
+          "mc_std_seed_cvar96": 0.0001583879859,
+          "interseed_pearson_r": 0.9315446659,
+          "greedy_vs_mc_pearson_r": 0.9822365582,
+          "interseed_dks": 0.0004310344828,
+          "tail4_jaccard": 0.9578163772,
+          "decode_tok_s": 40.65030663
+        },
+        {
+          "id": "k562_TNF_ko",
+          "group": "crispr_k562",
+          "greedy_cvar96": 0.1004146672,
+          "mc_ens_cvar96": 0.09882690638,
+          "mc_mean_seed_cvar96": 0.1001585145,
+          "mc_std_seed_cvar96": 0.0001812686887,
+          "interseed_pearson_r": 0.9566980812,
+          "greedy_vs_mc_pearson_r": 0.981812582,
+          "interseed_dks": 0.0005483057353,
+          "tail4_jaccard": 0.9312169312,
+          "decode_tok_s": 37.07650505
+        },
+        {
+          "id": "k562_JAK1_ko",
+          "group": "crispr_k562",
+          "greedy_cvar96": 0.09939115638,
+          "mc_ens_cvar96": 0.09827928936,
+          "mc_mean_seed_cvar96": 0.09959812309,
+          "mc_std_seed_cvar96": 0.000727841095,
+          "interseed_pearson_r": 0.9547670517,
+          "greedy_vs_mc_pearson_r": 0.9792903696,
+          "interseed_dks": 0.0008772891764,
+          "tail4_jaccard": 0.928665786,
+          "decode_tok_s": 37.37452494
+        },
+        {
+          "id": "k562_STAT3_ko",
+          "group": "crispr_k562",
+          "greedy_cvar96": 0.0999805927,
+          "mc_ens_cvar96": 0.09815754878,
+          "mc_mean_seed_cvar96": 0.09965051337,
+          "mc_std_seed_cvar96": 0.000364181314,
+          "interseed_pearson_r": 0.9680053503,
+          "greedy_vs_mc_pearson_r": 0.9836107859,
+          "interseed_dks": 0.0006396900245,
+          "tail4_jaccard": 0.926121372,
+          "decode_tok_s": 37.91238285
+        }
+      ]
+    },
+    "native_e8_rans4": {
+      "tasks_completed": 6,
+      "mean_interseed_pearson_r": 0.9488168230833334,
+      "mean_greedy_vs_mc_pearson_r": 0.97892960035,
+      "mean_greedy_vs_mc_spearman_rho": 0.9956433792,
+      "mean_interseed_dks": 0.0005036066765333333,
+      "mean_greedy_vs_mc_dks": 0.00072737445485,
+      "mean_tail4_jaccard": 0.9436569528333334,
+      "mean_cvar96": 0.06923211228833333,
+      "mean_greedy_cvar96": 0.068996296655,
+      "mean_std_cvar96_sr": 0.000213904459175,
+      "mean_decode_tok_s": 39.041235095,
+      "mean_prefill_tok_s": 818.2420517666666,
+      "hlut4_tensors_loaded": 0,
+      "per_task": [
+        {
+          "id": "tahoe_methotrexate",
+          "group": "small_molecule_tahoe",
+          "greedy_cvar96": 0.03839501105,
+          "mc_ens_cvar96": 0.03831529494,
+          "mc_mean_seed_cvar96": 0.03845274631,
+          "mc_std_seed_cvar96": 6.005739805e-05,
+          "interseed_pearson_r": 0.9545835528,
+          "greedy_vs_mc_pearson_r": 0.989543932,
+          "interseed_dks": 0.0003296146045,
+          "tail4_jaccard": 0.9651307597,
+          "decode_tok_s": 40.62672106
+        },
+        {
+          "id": "tahoe_upadacitinib",
+          "group": "small_molecule_tahoe",
+          "greedy_cvar96": 0.03801287735,
+          "mc_ens_cvar96": 0.0374253644,
+          "mc_mean_seed_cvar96": 0.03789148259,
+          "mc_std_seed_cvar96": 7.48898365e-05,
+          "interseed_pearson_r": 0.9573723531,
+          "greedy_vs_mc_pearson_r": 0.9860534819,
+          "interseed_dks": 0.000515551048,
+          "tail4_jaccard": 0.952970297,
+          "decode_tok_s": 40.62681913
+        },
+        {
+          "id": "tahoe_tofacitinib",
+          "group": "small_molecule_tahoe",
+          "greedy_cvar96": 0.03906111025,
+          "mc_ens_cvar96": 0.03883143364,
+          "mc_mean_seed_cvar96": 0.03917045272,
+          "mc_std_seed_cvar96": 0.0001383032669,
+          "interseed_pearson_r": 0.9047086355,
+          "greedy_vs_mc_pearson_r": 0.9645901155,
+          "interseed_dks": 0.0004310344828,
+          "tail4_jaccard": 0.9578163772,
+          "decode_tok_s": 40.64759956
+        },
+        {
+          "id": "k562_TNF_ko",
+          "group": "crispr_k562",
+          "greedy_cvar96": 0.09987085651,
+          "mc_ens_cvar96": 0.09848849236,
+          "mc_mean_seed_cvar96": 0.1002076183,
+          "mc_std_seed_cvar96": 0.0001694750647,
+          "interseed_pearson_r": 0.9557022904,
+          "greedy_vs_mc_pearson_r": 0.9777902408,
+          "interseed_dks": 0.0006579668823,
+          "tail4_jaccard": 0.9235836627,
+          "decode_tok_s": 37.0711584
+        },
+        {
+          "id": "k562_JAK1_ko",
+          "group": "crispr_k562",
+          "greedy_cvar96": 0.09877714923,
+          "mc_ens_cvar96": 0.09814612752,
+          "mc_mean_seed_cvar96": 0.09947932301,
+          "mc_std_seed_cvar96": 0.0003051676504,
+          "interseed_pearson_r": 0.9538370588,
+          "greedy_vs_mc_pearson_r": 0.9798634434,
+          "interseed_dks": 0.0005665825931,
+          "tail4_jaccard": 0.928665786,
+          "decode_tok_s": 37.36756537
+        },
+        {
+          "id": "k562_STAT3_ko",
+          "group": "crispr_k562",
+          "greedy_cvar96": 0.09986077554,
+          "mc_ens_cvar96": 0.09888309773,
+          "mc_mean_seed_cvar96": 0.1001910508,
+          "mc_std_seed_cvar96": 0.0005355335385,
+          "interseed_pearson_r": 0.9666970479,
+          "greedy_vs_mc_pearson_r": 0.9757363885,
+          "interseed_dks": 0.0005208904485,
+          "tail4_jaccard": 0.9337748344,
+          "decode_tok_s": 37.90754705
+        }
+      ]
+    },
+    "native_e8_rans3": {
+      "tasks_completed": 6,
+      "mean_interseed_pearson_r": 0.9516396982666667,
+      "mean_greedy_vs_mc_pearson_r": 0.9788754138,
+      "mean_greedy_vs_mc_spearman_rho": 0.9949865118833334,
+      "mean_interseed_dks": 0.0005989528053,
+      "mean_greedy_vs_mc_dks": 0.0008349752846666666,
+      "mean_tail4_jaccard": 0.9288107337333334,
+      "mean_cvar96": 0.069184823415,
+      "mean_greedy_cvar96": 0.06950469623833333,
+      "mean_std_cvar96_sr": 0.000349442709695,
+      "mean_decode_tok_s": 39.02811189166667,
+      "mean_prefill_tok_s": 817.4647430666665,
+      "hlut4_tensors_loaded": 0,
+      "per_task": [
+        {
+          "id": "tahoe_methotrexate",
+          "group": "small_molecule_tahoe",
+          "greedy_cvar96": 0.03853325936,
+          "mc_ens_cvar96": 0.03834931687,
+          "mc_mean_seed_cvar96": 0.0385573076,
+          "mc_std_seed_cvar96": 8.734485517e-05,
+          "interseed_pearson_r": 0.9527885291,
+          "greedy_vs_mc_pearson_r": 0.979113976,
+          "interseed_dks": 0.0004310344828,
+          "tail4_jaccard": 0.9505562423,
+          "decode_tok_s": 40.58912018
+        },
+        {
+          "id": "tahoe_upadacitinib",
+          "group": "small_molecule_tahoe",
+          "greedy_cvar96": 0.03788239965,
+          "mc_ens_cvar96": 0.03716924976,
+          "mc_mean_seed_cvar96": 0.03763326034,
+          "mc_std_seed_cvar96": 0.0002406520067,
+          "interseed_pearson_r": 0.9553159691,
+          "greedy_vs_mc_pearson_r": 0.9858308167,
+          "interseed_dks": 0.0003972278567,
+          "tail4_jaccard": 0.9505562423,
+          "decode_tok_s": 40.61155495
+        },
+        {
+          "id": "tahoe_tofacitinib",
+          "group": "small_molecule_tahoe",
+          "greedy_cvar96": 0.03919945791,
+          "mc_ens_cvar96": 0.03846125999,
+          "mc_mean_seed_cvar96": 0.03893341424,
+          "mc_std_seed_cvar96": 0.0002386558988,
+          "interseed_pearson_r": 0.9339988153,
+          "greedy_vs_mc_pearson_r": 0.9773420001,
+          "interseed_dks": 0.0003803245436,
+          "tail4_jaccard": 0.9602484472,
+          "decode_tok_s": 40.63689927
+        },
+        {
+          "id": "k562_TNF_ko",
+          "group": "crispr_k562",
+          "greedy_cvar96": 0.1004475267,
+          "mc_ens_cvar96": 0.09881591946,
+          "mc_mean_seed_cvar96": 0.1002388469,
+          "mc_std_seed_cvar96": 0.0005582590665,
+          "interseed_pearson_r": 0.9577578141,
+          "greedy_vs_mc_pearson_r": 0.9801359309,
+          "interseed_dks": 0.0006579668823,
+          "tail4_jaccard": 0.9210526316,
+          "decode_tok_s": 37.0734099
+        },
+        {
+          "id": "k562_JAK1_ko",
+          "group": "crispr_k562",
+          "greedy_cvar96": 0.1019056548,
+          "mc_ens_cvar96": 0.09840790028,
+          "mc_mean_seed_cvar96": 0.09996972086,
+          "mc_std_seed_cvar96": 0.0007688846826,
+          "interseed_pearson_r": 0.9494239748,
+          "greedy_vs_mc_pearson_r": 0.9724226405,
+          "interseed_dks": 0.001078334613,
+          "tail4_jaccard": 0.8693982074,
+          "decode_tok_s": 37.35597379
+        },
+        {
+          "id": "k562_STAT3_ko",
+          "group": "crispr_k562",
+          "greedy_cvar96": 0.09905987901,
+          "mc_ens_cvar96": 0.09832056303,
+          "mc_mean_seed_cvar96": 0.09977639055,
+          "mc_std_seed_cvar96": 0.0002028597484,
+          "interseed_pearson_r": 0.9605530872,
+          "greedy_vs_mc_pearson_r": 0.9784071186,
+          "interseed_dks": 0.0006488284534,
+          "tail4_jaccard": 0.9210526316,
+          "decode_tok_s": 37.90171326
+        }
+      ]
+    },
+    "vs_raw_bf16_parity": {
+      "native_e8_rans4_vs_raw_bf16": {
+        "max_abs_cvar96_diff": 0.0005405374300000015,
+        "mean_abs_cvar96_diff": 0.0001580261966666665,
+        "max_abs_greedy_cvar96_diff": 0.0006140071499999983,
+        "per_task_cvar96_diff": [
+          {
+            "id": "tahoe_methotrexate",
+            "bf16_cvar96": 0.0384650926,
+            "cand_cvar96": 0.03845274631,
+            "abs_diff": 1.2346289999999593e-05
+          },
+          {
+            "id": "tahoe_upadacitinib",
+            "bf16_cvar96": 0.03782846166,
+            "cand_cvar96": 0.03789148259,
+            "abs_diff": 6.302092999999759e-05
+          },
+          {
+            "id": "tahoe_tofacitinib",
+            "bf16_cvar96": 0.03900610407,
+            "cand_cvar96": 0.03917045272,
+            "abs_diff": 0.00016434864999999993
+          },
+          {
+            "id": "k562_TNF_ko",
+            "bf16_cvar96": 0.1001585145,
+            "cand_cvar96": 0.1002076183,
+            "abs_diff": 4.910379999999159e-05
+          },
+          {
+            "id": "k562_JAK1_ko",
+            "bf16_cvar96": 0.09959812309,
+            "cand_cvar96": 0.09947932301,
+            "abs_diff": 0.00011880008000000886
+          },
+          {
+            "id": "k562_STAT3_ko",
+            "bf16_cvar96": 0.09965051337,
+            "cand_cvar96": 0.1001910508,
+            "abs_diff": 0.0005405374300000015
+          }
+        ]
+      },
+      "native_e8_rans3_vs_raw_bf16": {
+        "max_abs_cvar96_diff": 0.0003715977699999956,
+        "mean_abs_cvar96_diff": 0.00015631891666666406,
+        "max_abs_greedy_cvar96_diff": 0.002514498419999997,
+        "per_task_cvar96_diff": [
+          {
+            "id": "tahoe_methotrexate",
+            "bf16_cvar96": 0.0384650926,
+            "cand_cvar96": 0.0385573076,
+            "abs_diff": 9.221499999999966e-05
+          },
+          {
+            "id": "tahoe_upadacitinib",
+            "bf16_cvar96": 0.03782846166,
+            "cand_cvar96": 0.03763326034,
+            "abs_diff": 0.00019520131999999774
+          },
+          {
+            "id": "tahoe_tofacitinib",
+            "bf16_cvar96": 0.03900610407,
+            "cand_cvar96": 0.03893341424,
+            "abs_diff": 7.268983000000007e-05
+          },
+          {
+            "id": "k562_TNF_ko",
+            "bf16_cvar96": 0.1001585145,
+            "cand_cvar96": 0.1002388469,
+            "abs_diff": 8.033239999999386e-05
+          },
+          {
+            "id": "k562_JAK1_ko",
+            "bf16_cvar96": 0.09959812309,
+            "cand_cvar96": 0.09996972086,
+            "abs_diff": 0.0003715977699999956
+          },
+          {
+            "id": "k562_STAT3_ko",
+            "bf16_cvar96": 0.09965051337,
+            "cand_cvar96": 0.09977639055,
+            "abs_diff": 0.00012587717999999748
+          }
+        ]
+      }
+    }
+  },
+  "empirical_225113_cell_cohort_and_1152_kinome": {
+    "cohorts": [
+      "GSE160097 (108,414)",
+      "GSE194315 (104,395)",
+      "GSE178833 (12,304)"
+    ],
+    "total_single_cells": 225113,
+    "alphafold_kinome_edges": 1152,
+    "iso_iec_4879_luders_and_ich_m15": {
+      "schema": "stage_g_luders_ich_m15_vv40_v2",
+      "standards_alignment_notes": [
+        "Terminology aligned with ISO/IEC 4879:2024 (ISO/IEC JTC 3 Clause 3.2.17 projective measurement); not a conformity certificate",
+        "ICH M15 (FDA June 3, 2026 MIDD) & FDA ASME V&V 40 VVUQ credibility mapping reference; not a formal regulatory approval",
+        "NIST FIPS 205 (SLH-DSA-SHA2-256s) manifest sealing executed strictly last in Gate CC-3; zero FIPS 203/204 lattice-signature dependency"
+      ],
+      "cryptographic_lattice_separation": {
+        "e8_gosset_lattice_role": "deterministic sphere-packing weight compression ONLY",
+        "signature_standard": "NIST FIPS 205 SLH-DSA-SHA2-256s (29,792 B stateless hash-based, sealed last in Gate CC-3)",
+        "fips_203_204_lattice_signature_dependency": false
+      },
+      "canonical_pillar_g4": {
+        "gates_passed": 6,
+        "gates_total": 6,
+        "rho_pooled_min_eigenvalue": 0.002235,
+        "rho_pooled_trace": 1,
+        "rho_cond_min_eigenvalue": 0,
+        "rho_cond_trace": 1,
+        "psd_certified": true,
+        "r_poisson_mean": 0.381985,
+        "real_mp_bulk_edge_false_alarm_eigenvalues": 9,
+        "r_coupled_mean": 0.535716,
+        "min_coupled_interior_gap_i": 0.004905,
+        "commutator_frobenius_norm": 0.509117,
+        "pooled_mtx_net": 0.528897,
+        "luders_b27_mtx_eff": 0.002667,
+        "luders_b27_mtx_tox": 0.419758,
+        "luders_b27_mtx_net": -0.417091,
+        "luders_b27_iv_golimumab_net": 0.723636,
+        "fnv1a64": "0x4df16d15d156d511"
+      },
+      "empirical_stage10c_panel": {
+        "cluster_expr_clusters_loaded": 36,
+        "cluster_expr_genes_loaded": 104,
+        "mc32_arms_clusters_loaded": 36,
+        "mc32_arms_genes_per_cluster": 96,
+        "mc32_armb_deltas_loaded": 3456,
+        "entpd1_fold_collapse_b27_vs_jia_sf": 8.045817,
+        "entpd1_fold_collapse_as_citeseq_vs_jia_sf": 10.021611,
+        "atic_fold_collapse_b27_vs_jia_sf": 4.308362,
+        "atic_fold_collapse_b27_vs_jia_blood": 5.131701,
+        "tyms_fold_collapse_b27_vs_jia_sf": 3.53728,
+        "adora2a_fold_collapse_b27_vs_jia_sf": 43.274469,
+        "as_citeseq_treg_adora2a": 0,
+        "as_citeseq_treg_grk2": 0.310604,
+        "jia_sf_treg_grk2_adora2a_ratio": 1.065203,
+        "b27_pos_treg_grk2_adora2a_ratio": 39.728824,
+        "b27_pos_treg_tnf": 0.12016,
+        "empirical_cluster_gram_r_tilde": 0.495797,
+        "empirical_cluster_min_interior_gap_i": 7.8e-05,
+        "empirical_top32_gene_r_tilde": 0.505735,
+        "luders_6x6_model_scope": "synthetic_6x6_psd_operator_parameterized_by_empirical_cluster_expr_collapse_ratios",
+        "param_commutator_norm": 0.509117,
+        "param_pooled_mtx_net": 0.52809,
+        "param_luders_b27_mtx_eff": 0.000222,
+        "param_luders_b27_mtx_tox": 0.419758,
+        "param_luders_b27_mtx_net": -0.419535,
+        "param_luders_b27_iv_golimumab_net": 0.723636,
+        "n256_mc_cvar096_rel_err_pct": 11.197117,
+        "n256_stage_g_f2_rn_cvar096_rel_err_pct": 1.120474,
+        "n256_cvar096_err_reduction_x": 9.9932
+      },
+      "all_gates_passed": true
+    }
+  }
+}
+,
+  "conditioned_bf16_gate_pass": true,
+  "native_e8_rans4_gate_pass": true,
+  "native_e8_rans3_gate_pass": true,
+  "vis_alignment_gate_pass": true,
+  "all_gates_passed": true
+}

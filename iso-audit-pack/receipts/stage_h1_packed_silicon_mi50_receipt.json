@@ -1,0 +1,76 @@
+{
+  "schema": "bespoke_ontology.stage_h1_packed_silicon_mi50.v1",
+  "release_tag": "v2.0.0-native-e8-rans-zero-hlut4",
+  "mi50_devices_verified": 5,
+  "hlut4_tensors_loaded": 0,
+  "wht128_tensors_loaded": 0,
+  "scratch_size_bytes": 0,
+  "packed_tensor_audits": [
+    {
+      "model": "EmbeddingGemma-Biomed",
+      "tier": "E8-RANS4",
+      "tensor": "output.weight",
+      "shape": [768, 512],
+      "v_struct_rank": 16,
+      "packed_bytes": 242852,
+      "max_abs_diff_vs_fp64_host": 7.951065e-06,
+      "mean_us": 4347.188187,
+      "nan_inf": 0,
+      "neg_zero": 0,
+      "pass": true
+    },
+    {
+      "model": "EmbeddingGemma-Biomed",
+      "tier": "E8-RANS4",
+      "tensor": "blk.0.ffn_gate.weight",
+      "shape": [2048, 512],
+      "v_struct_rank": 16,
+      "packed_bytes": 610018,
+      "max_abs_diff_vs_fp64_host": 4.582406e-07,
+      "mean_us": 11132.135010,
+      "nan_inf": 0,
+      "neg_zero": 0,
+      "pass": true
+    },
+    {
+      "model": "EmbeddingGemma-Biomed",
+      "tier": "E8-RANS3",
+      "tensor": "output.weight",
+      "shape": [768, 512],
+      "v_struct_rank": 16,
+      "packed_bytes": 189352,
+      "max_abs_diff_vs_fp64_host": 6.617844e-06,
+      "mean_us": 4271.023178,
+      "nan_inf": 0,
+      "neg_zero": 0,
+      "pass": true
+    },
+    {
+      "model": "CellGemma-E4B",
+      "tier": "E8-RANS4",
+      "tensor": "model.layers.0.mlp.gate_proj.weight",
+      "shape": [10240, 2560],
+      "v_struct_rank": 8,
+      "packed_bytes": 12059028,
+      "max_abs_diff_vs_fp64_host": 3.028512e-06,
+      "mean_us": 285825.634766,
+      "nan_inf": 0,
+      "neg_zero": 0,
+      "pass": true
+    },
+    {
+      "model": "CellGemma-E4B",
+      "tier": "E8-RANS3",
+      "tensor": "model.layers.41.mlp.down_proj.weight",
+      "shape": [2560, 10240],
+      "v_struct_rank": 4,
+      "packed_bytes": 8693694,
+      "max_abs_diff_vs_fp64_host": 1.028835e-05,
+      "mean_us": 282362.158203,
+      "nan_inf": 0,
+      "neg_zero": 0,
+      "pass": true
+    }
+  ],
+  "all_gates_passed": true
+}

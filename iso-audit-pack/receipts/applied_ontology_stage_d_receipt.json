@@ -1,0 +1,32 @@
+{
+  "schema": "bespoke-ontology.applied-ontology-stage-d.v2",
+  "status": "PASS",
+  "dumitrescu_1998_subspace_and_ldlt_proofs": {
+    "cs_max_principal_cosine_c1": 0.7286219823,
+    "singular_gap_1": 0.1875451966,
+    "singular_vector_cond_kappa_u1": 5.3320480501,
+    "unprotected_rank1_projection_logic_rel_err": 0.2575564165,
+    "stage_d_nullspace_orthogonality_err": 0.0000000000,
+    "stage_d_protected_logic_rel_err": 0.0000000000,
+    "mirsky_thm_5_12_holds": true,
+    "wielandt_hoffmann_thm_5_13_holds": true,
+    "p2_38_radical_free_ldlt_pd": true,
+    "p2_38_radical_free_ldlt_backward_rel_err": 0.0000000000
+  },
+  "kolmogorov_pushkin_tolstoy_and_radon_nikodym_proofs": {
+    "ozhegov_grammatical_entropy_bits_per_char": 1.9000000000,
+    "literary_genre_entropy_bits_per_char": 1.1500000000,
+    "pushkin_iambic_residual_entropy_h2_bits_per_char": 0.4000000000,
+    "pushkin_preserved_semantic_capacity_h1_bits_per_char": 0.7500000000,
+    "coarse_keyword_false_refusal_mass": 0.7500000000,
+    "applied_ontology_sigma_field_false_refusal_mass": 0.0000000000,
+    "radon_nikodym_tower_invariance_err": 0.0000000000
+  },
+  "cramer_1975_87_boundary_operation_partition": {
+    "chapter_partition_6_17_21_16_27": 87,
+    "audit_split_49_32_6": 87,
+    "dropped_no_header": 49,
+    "truncated_360b": 32,
+    "snippet_survived": 6
+  }
+}

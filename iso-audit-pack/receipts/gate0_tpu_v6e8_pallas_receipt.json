@@ -1,0 +1,19 @@
+{
+  "schema": "bespokeontology.dsv41_1214_tpu_gate0.v1",
+  "date_utc": "2026-12-16",
+  "jax_version": "0.12.1",
+  "device_platform": "tpu",
+  "device_kind": "TPU v6 lite",
+  "device_count": 8,
+  "kernel_backend": "pallas_mosaic_v6e",
+  "real_shard": true,
+  "data_start_bytes": 8192,
+  "m_tokens": 2048,
+  "hidden_size": 5120,
+  "moe_intermediate_size": 2304,
+  "min_cos_vs_fp64": 0.9999914095501138,
+  "latency_ms": 4.243,
+  "per_chip_bf16_tflops": 34.16,
+  "aggregate_bf16_tflops": 273.28,
+  "status": "PASS"
+}

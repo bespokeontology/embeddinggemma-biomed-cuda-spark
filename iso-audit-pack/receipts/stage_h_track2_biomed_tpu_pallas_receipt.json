@@ -1,0 +1,35 @@
+{
+  "release_tag": "v2.0.0-native-e8-rans-zero-hlut4",
+  "track": "Track 2 Cloud TPU Trillium v6e / Free Colab v5e",
+  "hub_r4": "kapitoshkina-ai/EmbeddingGemma-Biomed-E8-RANS4",
+  "hub_r3": "kapitoshkina-ai/EmbeddingGemma-Biomed-E8-RANS3",
+  "jax_available": false,
+  "hlut4_tensors_loaded": 0,
+  "wht128_tensors_loaded": 0,
+  "mrl_128_fail_closed": true,
+  "status": "PASS",
+  "live_checkpoint_audit": {
+    "checkpoint": "embeddinggemma-biomed-e8-rans4.safetensors",
+    "tier": "E8-RANS4",
+    "data_base": 253952,
+    "hlut4_tensors_loaded": 0,
+    "wht128_tensors_loaded": 0,
+    "ple_lossless_bf16_matrices": 49,
+    "p0_6_eight_section_so512": "true",
+    "output_head_shape": [
+      768,
+      512
+    ],
+    "output_head_rank": 16,
+    "output_head_terminal_lanes_exact": 64,
+    "mrl_l2_norms": {
+      "768": 1.0,
+      "512": 1.0,
+      "256": 1.0
+    },
+    "mrl_128_fail_closed": true,
+    "nonfinite": 0,
+    "status": "PASS"
+  },
+  "receipt_sha256": "fc4130472659da457c63629cbc230651839fefd29e039f2f62509c0f53278dcf"
+}

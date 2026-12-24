@@ -1,0 +1,21 @@
+{
+  "schema": "bespokeontology.cloud_teardown_and_hotswap.v1",
+  "date_utc": "2026-12-16",
+  "gcp_tpu_nodes": 0,
+  "gcp_tpu_queued_resources": 0,
+  "gcp_cloud_run_jobs": 0,
+  "gcp_artifact_registry_ephemeral_repos": 0,
+  "gcp_gce_active_vms": 0,
+  "gcp_gce_orphaned_disks": 0,
+  "local_pcie_aer_total": 0,
+  "dev_shm_hf_tok_count": 0,
+  "local_fe_v121_ready": true,
+  "local_fe_v121_applied_ontology_mode": true,
+  "local_fe_v121_op_manifest_sha512": "0efb90882f73f5e004bed5b1c196e553592e52f3941872fadbd7c68a31a2ed8bb40e0b50398276b998755c538f67e883dc54a2bfb82179bd0e5d228a81d3335e",
+  "hotswap_kvblk_v2_restored_blocks": 4641,
+  "hotswap_kvblk_v2_restored_tokens": 594048,
+  "hotswap_kvblk_v2_turn2_close_tokens": 594088,
+  "hotswap_kvblk_v2_reuse_pct": 99.993,
+  "hotswap_compactions": 0,
+  "status": "PASS"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "bespokeontology.tpu_canonical_font_binding.v1",
+  "date_utc": "2026-12-16",
+  "track1_track3_canonical_sha512": "0efb90882f73f5e004bed5b1c196e553592e52f3941872fadbd7c68a31a2ed8bb40e0b50398276b998755c538f67e883dc54a2bfb82179bd0e5d228a81d3335e",
+  "track2_cpp17_lib_source": "cpp17_libdsv41_host_avx512",
+  "track2_python_fallback_source": "canonical_manifest_json_fallback",
+  "op_digest_hi_pinned": "0efb90882f73f5e0",
+  "op_digest_lo_pinned": "0e5d228a81d3335e",
+  "cpp17_vs_python_bit_exact": true,
+  "supersedes_legacy_placeholder_hi64": "a9236a3fce495164",
+  "kvblk_v2_recheck": {
+    "blocks_verified": 16,
+    "blocks_total": 16,
+    "tokens_restored": 2048,
+    "restore_ms": 1741.683,
+    "restore_gb_s": 0.001,
+    "restore_tok_s": 1175.9,
+    "op_digest_hi_pinned": "0efb90882f73f5e0",
+    "op_digest_lo_pinned": "0e5d228a81d3335e",
+    "op_manifest_sha512": "0efb90882f73f5e004bed5b1c196e553592e52f3941872fadbd7c68a31a2ed8bb40e0b50398276b998755c538f67e883dc54a2bfb82179bd0e5d228a81d3335e",
+    "op_digest_source": "cpp17_libdsv41_host_avx512",
+    "status": "PASS"
+  },
+  "status": "PASS"
+}

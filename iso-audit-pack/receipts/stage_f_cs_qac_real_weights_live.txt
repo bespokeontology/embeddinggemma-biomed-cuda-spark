@@ -1,0 +1,23 @@
+=== STAGE F PHASE 2 REAL-WEIGHT DUMITRESCU CS / HAYDEN QAC CONJUGATION ===
+[TARGET A: DeepSeek-V4.1-Flash-1214 L36..L39 SO(5120) + Real 129,280-Vocab Head]
+  Layers applied           : 4 / 4 (5120/5120 full rank)
+  Max orth / logic / leak  : 5.8507e-17 / 3.1387e-17 / 2.2203e-16
+  Max L2 norm err / -0.0   : 2.2204e-16 / 0 (disk_reload=0)
+  WHT128 Q_fused orth / det: 2.7209e-15 (FP32=3.8976e-07) / 1.000000000000
+  Stage D Proj (5119/5120) : KLD=0.000148 nats, cos=0.999981, Top1=1.000000, Top5=0.975000
+  Stage F U_CS (5120/5120) : KLD=0.000298 nats, cos=0.999972, Top1=1.000000, Top5=1.000000
+  Target A Gate            : PASS
+
+[TARGET B: EmbeddingGemma-Biomed Real output.weight [768x512] BF16 + 28-Doc Study 2 (MI50 FP32)]
+  Real output.weight SVD   : rank=512 -> 512/512, sigma_max=118.183852, sigma_min=10.488199, cond=11.268270
+  W0^+ recon / out-iso err : 1.3715e-07 / 2.2204e-16
+  U_CS orth / det / Q_WHT  : 2.4847e-12 / 1.000000000028 / 2.4807e-12
+  Max SV drift (F64 / BF16): 7.4181e-12 / 5.2468e-03, -0.0 leaks=0, PubMed-20 geometry=0.8791
+  FDA BLA 125433 Polarity  : Raw=2/6 | Stage D P_perp=5/6 | Unsup-CS=3/6 | Stage F CS F64=6/6 | Stage F CS BF16=6/6
+    FDA_BLA125433_BOXED_WARNING    raw=  0.006597 stgD=  0.008903 unsCS=  0.007728 csF64=  0.020308 csBF16=  0.020296
+    FDA_BLA125433_SEC_1_1_1_4      raw= -0.005173 stgD= -0.001529 unsCS= -0.001503 csF64=  0.000431 csBF16=  0.000452
+    FDA_BLA125433_SEC_7_1          raw= -0.002956 stgD=  0.002121 unsCS=  0.001313 csF64=  0.026387 csBF16=  0.026364
+    FDA_BLA125433_SEC_5_2          raw= -0.001305 stgD=  0.000956 unsCS= -0.000248 csF64=  0.025573 csBF16=  0.025582
+    FDA_BLA125433_SEC_6_2          raw=  0.008352 stgD=  0.006486 unsCS=  0.007475 csF64=  0.019622 csBF16=  0.019612
+    FDA_BLA125433_SEC_14_3         raw= -0.005038 stgD=  0.001379 unsCS= -0.000177 csF64=  0.003525 csBF16=  0.003522
+  Target B Gate            : PASS  (elapsed 47.57 s)

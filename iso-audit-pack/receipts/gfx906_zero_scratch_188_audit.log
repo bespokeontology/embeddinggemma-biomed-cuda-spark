@@ -1,0 +1,4 @@
+[AUDIT-GFX906] mi50/dsv41_mi50_kernels.hip: kernels=150 nonzero_scratch=0 scratch_insn=0 pcie_rmw_atomics=0
+[AUDIT-GFX906] mi50/dsv41_hlut4_kernels.hip: kernels=19 nonzero_scratch=0 scratch_insn=0 pcie_rmw_atomics=0
+[AUDIT-GFX906] mi50/dsv41_wave9_3_prefill_kernels.hip: kernels=19 nonzero_scratch=0 scratch_insn=0 pcie_rmw_atomics=0
+[AUDIT-GFX906] PASS total_kernels=188 nonzero_scratch=0 scratch_insn=0 pcie_rmw_atomics=0
