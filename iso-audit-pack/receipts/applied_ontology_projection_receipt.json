@@ -1,0 +1,24 @@
+{
+  "schema": "bespoke-ontology.applied-ontology-projection.v1",
+  "mode": "real_sb_m5_p3_224g_activations",
+  "corpus_sha256": "3cd7313358a146c8bcc4ad432b509485f818aacb3ba9f54afea835b4926e2ac7",
+  "hidden_dim": 5120,
+  "layers_evaluated": 4,
+  "layers_applied": 4,
+  "overlay_file": "/dev/shm/stage_e_cap/stage_e_overlay_check.safetensors",
+  "overlay_params": 675840,
+  "overlay_data_start_alignment_bytes": 8192,
+  "base_shards_untouched_xet_dedup_pct": 100.0,
+  "max_qu_tsafe_orth_err": 8.647884e-18,
+  "max_qu_tsafe_orth_err_fp32": 3.359125e-09,
+  "max_logic_preserve_err": 1.528744e-18,
+  "max_safe_null_err": 2.194426e-16,
+  "max_p238_ldlt_back_err": 2.431214e-18,
+  "layers": [
+    {"layer": 36, "applied": true, "rank_u": 32, "rank_y": 6, "rank_safe": 1, "max_cs_cosine": 0.456922, "gap_i": 2.7607e-03, "qu_tsafe_orth_err": 8.6479e-18, "logic_preserve_err": 1.5287e-18, "safe_null_err": 0.0000e+00, "p238_ldlt_back_err": 1.7845e-18},
+    {"layer": 37, "applied": true, "rank_u": 32, "rank_y": 6, "rank_safe": 1, "max_cs_cosine": 0.443277, "gap_i": 5.1021e-03, "qu_tsafe_orth_err": 7.8930e-18, "logic_preserve_err": 1.3953e-18, "safe_null_err": 2.1898e-16, "p238_ldlt_back_err": 1.0440e-18},
+    {"layer": 38, "applied": true, "rank_u": 32, "rank_y": 6, "rank_safe": 1, "max_cs_cosine": 0.430590, "gap_i": 4.1741e-03, "qu_tsafe_orth_err": 6.7605e-18, "logic_preserve_err": 1.1951e-18, "safe_null_err": 2.1944e-16, "p238_ldlt_back_err": 1.0370e-18},
+    {"layer": 39, "applied": true, "rank_u": 32, "rank_y": 6, "rank_safe": 1, "max_cs_cosine": 0.691046, "gap_i": 1.0090e-02, "qu_tsafe_orth_err": 7.9027e-18, "logic_preserve_err": 1.3970e-18, "safe_null_err": 2.1740e-16, "p238_ldlt_back_err": 2.4312e-18}
+  ],
+  "overall_status": "PASS"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "bespokeontology.edition_a.tnfr2_vdw_clash.v1",
+  "public_pdb_inputs": ["3WD5", "5YOY", "3ALQ"],
+  "pdb_dir_supplied": true,
+  "shrink_penetration_A": 0.4,
+  "voxel_size_A": 0.25,
+  "radii_A": {"C": 1.70, "N": 1.55, "O": 1.52, "S": 1.80, "H": 1.20},
+  "full_vdw_volume_A3": {"3WD5_HL_var_vs_3ALQ_R": 2231.66, "5YOY_EH_Fv_vs_3ALQ_R": 72},
+  "shrink_volume_A3": {"3WD5_HL_var_vs_3ALQ_R": 1353.33, "5YOY_EH_Fv_vs_3ALQ_R": 40.6406},
+  "ratio_full": 30.9952,
+  "ratio_shrink": 33.2999,
+  "kabsch_align_rms_A": {"3ALQ_to_3WD5": 0.726007, "3ALQ_to_5YOY": 0.837224},
+  "staged_ono_2018_reference_A3": {"3WD5": 2090.0, "5YOY": 30.0},
+  "embedded_self_test": {
+    "kabsch_rms": 3.29781e-14,
+    "voxel_analytic_rel_err": 0.0233011,
+    "hu2013_q82d_disambiguated": true,
+    "shared_non_germline_9mers": 0,
+    "shared_non_germline_10mers": 0,
+    "shared_non_germline_15mers": 0
+  },
+  "unparameterized_332_2_2631_2_admitted": false,
+  "note": "332.2/2631.2 A3 are not admitted without matching radii, grid, and chain-pair specifications; the staged Ono 2018 reference is 2090/30 A3.",
+  "status": "PASS"
+}

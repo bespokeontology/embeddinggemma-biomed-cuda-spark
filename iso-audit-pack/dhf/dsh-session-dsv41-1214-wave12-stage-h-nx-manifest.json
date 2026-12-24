@@ -1,0 +1,19 @@
+{
+  "schema": "bespoke-ontology.wave11-dhf-replay.v1",
+  "release_tag": "v2.0.1-niederreiter-xing-venkov-cvar",
+  "total_lines": 900,
+  "total_bytes": 14516888,
+  "turns_observed": 2,
+  "turns_completed": 2,
+  "steps": 119,
+  "reasoning_blocks": 116,
+  "reasoning_stream_events": 116,
+  "tool_calls": 124,
+  "peak_context_tokens": 255351,
+  "cumulative_tokens": 17515128,
+  "total_output_tokens": 114714,
+  "compactions": 0,
+  "session_jsonl_sha512": "d0548620a2b2147688717ce974c240d678dda72ec19f016b007dcc9043e84ca69307b37de34183eeb170788a5589c2e7569ba897b4e5bdcc37c57a16bdbd82ca",
+  "replay_md_sha512": "3bf4740611ef966f7635b0c944a824a49546d5a153209b523eff3142c3844585e9ae3661e195e42cd4eda1e34803d141308e29487ba67d502e6a0e57313fee4b",
+  "subagent_streams": 3
+}

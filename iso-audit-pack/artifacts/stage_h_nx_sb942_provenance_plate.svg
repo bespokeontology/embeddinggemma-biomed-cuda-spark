@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" width="960" height="580"><metadata id="ca-sb942-provenance"><ca-sb942-disclosure statute="Cal. Bus. and Prof. Code 22757.3" provider="bespoke ontology" system="Stage-HNX-Niederreiter-Xing-Venkov-CVaR-C++17" version="v2.0.1-niederreiter-xing-venkov-cvar" utc_timestamp="2026-12-24T01:00:00Z" unique_id="bo-sb942-347ad4750064db171cfc7f600dab9b52" body_sha512="347ad4750064db171cfc7f600dab9b529d3ef15ab175674de69467f09dea8d1e97a0fa314c9c2777e0a0fe5a1598cdf3ca0b9b8f968e5b2e1921b5ba8f28e54d" ai_generated="true"/></metadata>
+
+  <rect x="0" y="0" width="960" height="580" fill="#0b101a"/>
+  <rect x="20" y="20" width="920" height="72" rx="14" fill="#131b2b" stroke="#40d2ff" stroke-width="1.5"/>
+  <text x="40" y="50" fill="#eef3fa" font-family="monospace" font-size="18">bespoke ontology (the kitchen) - stage h-nx kdk metrology provenance plate</text>
+  <text x="40" y="74" fill="#40d2ff" font-family="monospace" font-size="12">co-authors: bespoke ontology (the kitchen), DeepSeek-V4.1-Flash-1214, Gemini Carbon &amp; Gemini Neon, Antigravity</text>
+  <rect x="20" y="110" width="448" height="306" rx="14" fill="#131b2b" stroke="#2e4466" stroke-width="1.2"/>
+  <text x="40" y="140" fill="#3ae096" font-family="monospace" font-size="15">nx net: 1,429/1,429 full-rank f_2 | t=1 | 4,095 gray-xor</text>
+  <text x="40" y="164" fill="#eef3fa" font-family="monospace" font-size="12">s=64 | m=12 | n=4,096 | e_max/f_2 : y^2 + y = x^3 + x</text>
+  <text x="40" y="184" fill="#eef3fa" font-family="monospace" font-size="12">#e(f_2)=5 | 1,365/1,365 5d splits | 64/64 1d marginals</text>
+  <text x="40" y="204" fill="#eef3fa" font-family="monospace" font-size="12">venkov e_8: 240 vectors | spherical 7-design</text>
+  <text x="40" y="224" fill="#3ae096" font-family="monospace" font-size="12">max abs error fp64 = 2.220446e-16 (under 1e-14)</text>
+  <text x="40" y="244" fill="#eef3fa" font-family="monospace" font-size="12">cvar_0.995 exact = 20.19505342 | nx = 20.16981034</text>
+  <text x="40" y="264" fill="#eef3fa" font-family="monospace" font-size="12">abs err = 0.02524308 | mc rmse = 0.24970468</text>
+  <text x="40" y="284" fill="#3ae096" font-family="monospace" font-size="12">koksma-hlawka variance ratio = 95.81x</text>
+  <text x="40" y="304" fill="#94a6c2" font-family="monospace" font-size="11">receipt: stage_h_nx_venkov_cvar_v2_0_1 (878 b)</text>
+  <text x="40" y="324" fill="#94a6c2" font-family="monospace" font-size="10">receipt sha256:</text>
+  <text x="40" y="340" fill="#94a6c2" font-family="monospace" font-size="10">f78e216e2d5412aa1a019b3f8c1c5785cb67dd8e7f0cece69a83c182baa9e2a1</text>
+  <text x="40" y="360" fill="#94a6c2" font-family="monospace" font-size="11">receipt sha512[0..31]: 384ac0c4f0222fdda6335bb2e8380318</text>
+  <text x="40" y="380" fill="#eef3fa" font-family="monospace" font-size="11">all_pass = true | asan == o3 = true | nanoda = pass</text>
+  <text x="40" y="400" fill="#40d2ff" font-family="monospace" font-size="11">release v2.0.1-niederreiter-xing-venkov-cvar</text>
+  <rect x="492" y="110" width="448" height="306" rx="14" fill="#131b2b" stroke="#2e4466" stroke-width="1.2"/>
+  <text x="512" y="140" fill="#40d2ff" font-family="monospace" font-size="15">dumitrescu op-1..op-5 + blind referee</text>
+  <text x="512" y="164" fill="#eef3fa" font-family="monospace" font-size="12">op mutants killed: 64/64 | cp95 lcb = 0.954270</text>
+  <text x="512" y="184" fill="#eef3fa" font-family="monospace" font-size="12">op-3 tie witnesses = 16 | op-4 cond witnesses = 20</text>
+  <text x="512" y="204" fill="#3ae096" font-family="monospace" font-size="12">blind referee: 0 leak bits | all_pass = true</text>
+  <text x="512" y="224" fill="#eef3fa" font-family="monospace" font-size="12">lean 4 theorems verified = 5/5 | nanoda dual kernel pass</text>
+  <text x="512" y="244" fill="#eef3fa" font-family="monospace" font-size="12">asan == o3 byte-identical = true | ca-20</text>
+  <text x="512" y="264" fill="#eef3fa" font-family="monospace" font-size="12">venkov e_8 vectors = 240 | design t = 7</text>
+  <text x="512" y="284" fill="#eef3fa" font-family="monospace" font-size="12">nx dim s = 64 | precision m = 12 | points n = 4,096</text>
+  <text x="512" y="304" fill="#eef3fa" font-family="monospace" font-size="12">nx quality t = 1 | gray-xor = 4,095 | rank 1,429/1,429</text>
+  <text x="512" y="324" fill="#3ae096" font-family="monospace" font-size="12">stage h-nx kdk metrology | ca-20 statutory control</text>
+  <text x="512" y="344" fill="#eef3fa" font-family="monospace" font-size="12">fleet base: 43/43 shards | 15,744 experts | 0 hlut4</text>
+  <text x="512" y="364" fill="#eef3fa" font-family="monospace" font-size="12">sb 942 latent provenance | tamper_free = true</text>
+  <text x="512" y="384" fill="#eef3fa" font-family="monospace" font-size="12">5-surface co-authorship | zero pii | zero python files</text>
+  <text x="512" y="404" fill="#eef3fa" font-family="monospace" font-size="12">release v2.0.1-niederreiter-xing-venkov-cvar | all_pass = true</text>
+  <rect x="20" y="436" width="920" height="132" rx="14" fill="#131b2b" stroke="#2e4466" stroke-width="1.2"/>
+  <text x="40" y="462" fill="#eef3fa" font-family="monospace" font-size="11">california: sb 942 latent provenance | ca-20 kdk | 22-iso evidence | ich m15 | asme vv40</text>
+  <text x="40" y="484" fill="#eef3fa" font-family="monospace" font-size="11">federal pediatric: 15 u.s.c. 9401(3) | 21 cfr 201.57(c)(1) &amp; 21 cfr 201.57(c)(9)(iv)</text>
+  <text x="40" y="506" fill="#f5c24e" font-family="monospace" font-size="11">fips 205: 29,792 b slh-dsa-sha2-256s | 0 lattice sig dependency | unsigned=0</text>
+  <text x="40" y="528" fill="#40d2ff" font-family="monospace" font-size="11">5-surface co-authorship: bespoke ontology (the kitchen) + deepseek-v4.1-flash-1214 + gemini carbon + gemini neon + antigravity</text>
+  <text x="40" y="550" fill="#94a6c2" font-family="monospace" font-size="11">png sha512[0..23]: 4fa44b924ca23929e9faea93 | release v2.0.1-niederreiter-xing-venkov-cvar | ca-20</text>
+</svg>

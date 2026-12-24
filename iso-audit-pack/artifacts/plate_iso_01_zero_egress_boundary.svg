@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540"><metadata id="ca-sb942-provenance"><ca-sb942-disclosure statute="Cal. Bus. and Prof. Code 22757.3" provider="bespoke ontology" system="bespoke-ontology-dsv41-wave11-plate" version="v1.5.1-wave11-e8-rans4-facility-overhaul" utc_timestamp="2026-12-22T16:20:00Z" unique_id="bo-sb942-b86e4de72d645a7dd60bbe19d1b4f97f" body_sha512="b86e4de72d645a7dd60bbe19d1b4f97f3831a4dfab7b7768c42af68514051459fd6b707448a392c41af8b59402e0aa4158647a56a6730599f5e54e14e083ea88" ai_generated="true"/></metadata>
+
+  <rect x="0" y="0" width="960" height="540" fill="#f7f6f1"/>
+  <rect x="0" y="0" width="960" height="76" fill="#173a2c"/>
+  <rect x="0" y="76" width="960" height="4" fill="#9e7c38"/>
+  <text x="32" y="34" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#ffffff">Plate 1: Air-Gapped IEC 62304 4-SOUP, Zero-Egress &amp; FIPS 205 Trust Boundary</text>
+  <text x="32" y="58" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#d3e6dd">ISO/IEC 27001:2022 A.8.12 / A.8.24 / A.8.28  |  ISO/IEC 42001:2023 A.4.4 / A.7.5  |  18/18 Production ELF64 Binaries Audited</text>
+  <text x="928" y="34" text-anchor="end" font-family="Courier, monospace" font-size="11" fill="#ecdcb6">QMS-ISO-KD-SVG-01</text>
+  <rect x="28" y="100" width="612" height="322" rx="6" fill="#eef4f0" stroke="#173a2c" stroke-width="2.2"/>
+  <rect x="28" y="100" width="612" height="32" rx="4" fill="#214e3c"/>
+  <text x="42" y="120" font-family="Courier, monospace" font-size="10.2" font-weight="700" fill="#ffffff">systemd cgroup air-gap: IPAddressDeny=any | IPAddressAllow=127.0.0.1/8 | ProtectHome=yes</text>
+  <rect x="48" y="148" width="572" height="118" rx="5" fill="#173a2c"/>
+  <text x="64" y="174" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff">Pure-C++17 Zero-Egress Inference Daemons (0 .py, 0 Node, 0 libcurl/libssl)</text>
+  <text x="64" y="197" font-family="Courier, monospace" font-size="10.2" fill="#d7ebe1">:8042 dsv41_fe (5x MI50 + DDR4)  |  p150_dsv41_worker (3x Blackhole P150A)</text>
+  <text x="64" y="216" font-family="Courier, monospace" font-size="10.2" fill="#d7ebe1">verify_wave11_1m_e2e  |  15 Offline ISO / CA-17 / Metrology / Sanitizer CLIs</text>
+  <text x="64" y="236" font-family="Courier, monospace" font-size="8.7" fill="#ecdcb6">187/187 ScratchSize==0 | 0 gfx906 PCIe atomics | HiFi2+FP32acc 0.9999735 | .kvblk memcmp==0 B</text>
+  <text x="64" y="254" font-family="Courier, monospace" font-size="9.2" fill="#b8d8c8">ELF64 &lt;elf.h&gt; verdict: forbidden_libs == 0 | unmapped_soup == 0 | forbidden_syms == 0</text>
+  <rect x="48" y="280" width="135" height="60" rx="4" fill="#ffffff" stroke="#2c5d49" stroke-width="1.2"/>
+  <text x="115" y="299" text-anchor="middle" font-family="Courier, monospace" font-size="11" font-weight="700" fill="#173a2c">SOUP-01</text>
+  <text x="115" y="315" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#222">glibc / base OS</text>
+  <text x="115" y="329" text-anchor="middle" font-family="Courier, monospace" font-size="8.3" fill="#4b5c55">libc, libm, pcre2, zlib</text>
+  <rect x="194" y="280" width="135" height="60" rx="4" fill="#ffffff" stroke="#2c5d49" stroke-width="1.2"/>
+  <text x="261" y="299" text-anchor="middle" font-family="Courier, monospace" font-size="11" font-weight="700" fill="#173a2c">SOUP-02</text>
+  <text x="261" y="315" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#222">GCC C++17 ABI</text>
+  <text x="261" y="329" text-anchor="middle" font-family="Courier, monospace" font-size="8.3" fill="#4b5c55">libstdc++, gcc_s, gomp</text>
+  <rect x="340" y="280" width="135" height="60" rx="4" fill="#ffffff" stroke="#2c5d49" stroke-width="1.2"/>
+  <text x="407" y="299" text-anchor="middle" font-family="Courier, monospace" font-size="11" font-weight="700" fill="#173a2c">SOUP-03</text>
+  <text x="407" y="315" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#222">Linux Device ABI</text>
+  <text x="407" y="329" text-anchor="middle" font-family="Courier, monospace" font-size="8.3" fill="#4b5c55">kfd, dri, tenstorrent.ko</text>
+  <rect x="486" y="280" width="134" height="60" rx="4" fill="#ffffff" stroke="#2c5d49" stroke-width="1.2"/>
+  <text x="553" y="299" text-anchor="middle" font-family="Courier, monospace" font-size="11" font-weight="700" fill="#173a2c">SOUP-04</text>
+  <text x="553" y="315" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#222">Vendor Runtime</text>
+  <text x="553" y="329" text-anchor="middle" font-family="Courier, monospace" font-size="8.3" fill="#4b5c55">ROCm HIP, TT-Metalium</text>
+  <rect x="48" y="354" width="572" height="52" rx="4" fill="#ffffff" stroke="#9e7c38" stroke-width="1.5"/>
+  <text x="66" y="376" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#173a2c">Immutable O_RDONLY .safetensors + Stateless Hash-Only NIST FIPS 205 (SLH-DSA)</text>
+  <text x="64" y="395" font-family="Courier, monospace" font-size="8.4" fill="#3f4c47">ReadOnlyPaths=/mnt/weights_ro | SHA-512 (2^256 post-Grover) | SHA512SUMS.txt.slhdsa (0 lattices, 0 curves)</text>
+  <path d="M 115 266 L 115 280 M 261 266 L 261 280 M 407 266 L 407 280 M 553 266 L 553 280" stroke="#173a2c" stroke-width="1.8"/>
+  <path d="M 334 340 L 334 354" stroke="#9e7c38" stroke-width="1.8"/>
+  <rect x="664" y="100" width="268" height="154" rx="6" fill="#fdf2f2" stroke="#8c2424" stroke-width="1.8"/>
+  <text x="682" y="128" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#8c2424">SEVERED AT LINK TIME</text>
+  <path d="M 682 138 L 914 138" stroke="#d8a4a4" stroke-width="1"/>
+  <text x="682" y="161" font-family="Courier, monospace" font-size="11" fill="#691a1a">[x] 0 libcurl / libssl / libcrypto</text>
+  <text x="682" y="182" font-family="Courier, monospace" font-size="11" fill="#691a1a">[x] 0 getaddrinfo / res_query DNS</text>
+  <text x="682" y="203" font-family="Courier, monospace" font-size="11" fill="#691a1a">[x] 0 libpython / libnode / libuv</text>
+  <text x="682" y="224" font-family="Courier, monospace" font-size="11" fill="#691a1a">[x] 0 popen / system / sshpass</text>
+  <text x="682" y="243" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#7a2a2a">Negative contraband + unknown SOUP tests PASS</text>
+  <rect x="664" y="272" width="268" height="150" rx="6" fill="#eef3fa" stroke="#1f4673" stroke-width="1.8"/>
+  <text x="682" y="300" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1f4673">OpenSSH 10.0+ Hybrid PQC</text>
+  <path d="M 682 310 L 914 310" stroke="#a8bfd9" stroke-width="1"/>
+  <text x="682" y="332" font-family="Courier, monospace" font-size="9.8" fill="#153354">sntrup761x25519-sha512@openssh.com</text>
+  <text x="682" y="350" font-family="Courier, monospace" font-size="9.8" fill="#153354">mlkem768x25519-sha256</text>
+  <text x="682" y="371" font-family="Courier, monospace" font-size="9.5" fill="#2a4a6e">chacha20-poly1305 / aes256-gcm</text>
+  <text x="682" y="389" font-family="Courier, monospace" font-size="9.5" fill="#2a4a6e">hmac-sha2-512-etm | ssh-ed25519</text>
+  <text x="682" y="408" font-family="Helvetica, Arial, sans-serif" font-size="9.2" fill="#2f4966">Hedges ML-KEM module lattices with NTRU Prime</text>
+  <path d="M 640 178 L 664 178" stroke="#8c2424" stroke-width="2" stroke-dasharray="4,3"/>
+  <rect x="28" y="440" width="904" height="56" rx="6" fill="#142731"/>
+  <text x="48" y="463" font-family="Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">Verified 3-Tier Local Bare-Metal SB-M5-P3-224G (8/8 Gen4 16.0 GT/s; 7/8 x16, 41:00.0 x4)</text>
+  <text x="48" y="483" font-family="Courier, monospace" font-size="10.8" fill="#c8dde6">5x AMD MI50 HBM2 (128 GiB)  |  3x Blackhole P150A GDDR6/L1 (96 GiB, 322.74 MiB L1)  |  26c EPYC 7542 DDR4</text>
+  <path d="M 28 510 L 932 510" stroke="#bcb7aa" stroke-width="1"/>
+  <text x="28" y="528" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#454e4a">imprint of bespoke ontology  |  the kitchen  |  Apache-2.0  |  Pure-Vector SVG (0 raster embeds)</text>
+  <text x="932" y="528" text-anchor="end" font-family="Courier, monospace" font-size="9.8" fill="#454e4a">CycloneDX 1.5  |  2026-12-15</text>
+</svg>

@@ -1,0 +1,8 @@
+=== BESPOKEONTOLOGY STAGE F: GFX906 5-DWORD 16 KiB + LEAN 8 KiB BB288 HIP VERIFIER (v2) ===
+[H1] Cleaner Zero-Spill Launch Bound : __launch_bounds__(256, 3) -> 84-VGPR ceiling >= 70 VGPRs (70/48/46 ELF .note, 0 B LDS)
+[H2] Dual BB288 LDS Blocks           : Full=16384 B (4 WGs/CU = 1,200 WGs) | Lean=8192 B (8 WGs/CU = 2,400 WGs on 5x MI50)
+[H3] 32-Bank gfx906 LDS & Crossbar   : 16K stalls=0/89, 8K stalls=0/50, bperm_496pair_bijection=PASS vs 6-dword neg-ctrl=25
+[H4] Transposed 5-Dword Wt-1 & Wt-2  : Wt-1=288/288, Wt-2=41328/41328 (41,616/41,616 exhaustive, 100.000% exact, 5 XOR + 5 popc/candidate)
+[H5] Native ROCm/HIP Parity & Occup. : mode=HIP_DEVICE_GATE, devices=5, occ(cleaner/16K/8K)=3/4/8, cleaner_wt2=41040, diffs(16K/8K)=0/0
+[H6] Stage F Phase 4 HIP v2 Gate     : PASS
+[H7] Deterministic FNV-1a64 Digest   : 0x4c8ce7328586ba82

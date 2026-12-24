@@ -1,0 +1,70 @@
+{
+  "receipt_id": "stage_h2_mi50_ddr4_e8_parity_v2_0_0",
+  "stage": "Wave 12 / Stage H Phase H2",
+  "release_tag": "v2.0.0-native-e8-rans-zero-hlut4",
+  "model_id": "DeepSeek-V4.1-Flash-1214-E8-RANS4",
+  "hardware": "5x AMD Instinct MI50 (128 GiB HBM2, gfx906, 1,725 MHz) + 26-core AMD EPYC 7542 znver2 AVX2 DDR4 (2 MiB AnonHugePages)",
+  "quant_mode": "100% Native Zero-HLUT4 E8-RANS4 v2_wave64_fast (on-the-fly Wave64 LDS rANS64+E8 GEMV + zero-copy hipHostRegister Gen4 SDMA cold prefill + branchless AVX2 coset decode)",
+  "hlut4_tensors_loaded": 0,
+  "wht128_tensors_loaded": 0,
+  "gfx906_isa_audit": {
+    "total_hip_files": 10,
+    "total_kernels": 220,
+    "e8_rans4_moe_kernels": 13,
+    "nonzero_scratch": 0,
+    "scratch_insns": 0,
+    "pcie_rmw_atomics": 0,
+    "pass": true
+  },
+  "tier_split_384_backbone_plus_384_mtp": {
+    "tp3_3x32g_mi50": 101,
+    "dev3_16g_mi50": 19,
+    "dev4_16g_mi50": 9,
+    "dev4_mtp_experts": 384,
+    "p150a_3x32g_gddr6_e8_int4_rank24": 100,
+    "ddr4_26core_avx2": 155,
+    "total_routed_experts_covered": 15744
+  },
+  "mi50_tp3_sum_m8_4exp": {
+    "cos_vs_fp64": 0.99999995,
+    "max_abs_err": 0.0001437,
+    "repeat_diffs": 0,
+    "nans": 0,
+    "neg0_leaks": 0,
+    "lat_us": 1398.7,
+    "tp3_m1_2exp_us": 499.3,
+    "tp3_m1_4exp_us": 671.6,
+    "pass": true
+  },
+  "mi50_gpu3_unsharded_m8_4exp": {
+    "cos_vs_fp64": 0.99999995,
+    "repeat_diffs": 0,
+    "nans": 0,
+    "neg0_leaks": 0,
+    "lat_us": 3732.1,
+    "pass": true
+  },
+  "mi50_zero_copy_gen4_sdma_cold_prefill": {
+    "ddr4_arenas_pinned_layers": 40,
+    "ddr4_arenas_pinned_gib": 100.0,
+    "dev3_h2d_gbps": 14.71,
+    "dev4_h2d_gbps": 7.26,
+    "dev3_dev4_cold_split_cap": "72:36",
+    "dev3_cos_vs_ref_f32": 0.999999865,
+    "dev4_cos_vs_ref_bf16": 0.999998496,
+    "dev3_ms_per_expert": 1.81,
+    "dev4_wayland_reserve_free_mib": 1694,
+    "nans": 0,
+    "neg0_leaks": 0,
+    "pass": true
+  },
+  "ddr4_avx2_vs_mi50_gpu3_parity": {
+    "cos_vs_mi50_gpu3": 0.99999996,
+    "max_abs_err": 0.00000484,
+    "branchless_coset_lut16": true,
+    "nans": 0,
+    "neg0_leaks": 0,
+    "pass": true
+  },
+  "all_pass": true
+}

@@ -1,0 +1,10 @@
+=== STAGE F LIVE 5x AMD INSTINCT MI50 (gfx906) ON-CHIP SRAM qLDPC BENCHMARK ===
+[M1] Active MI50 GPUs / CUs / Concurrent WGs : 5 GPUs / 300 CUs / 1200 concurrent BB144 LDS OSD-2 WGs
+[M2] BB144 GPU vs Host Exhaustive Wt-2 Parity: 0 / 10296 diffs, logical exact = 10296 / 10296 (100.000%)
+[M3] 5x MI50 BB144 LDS OSD-2 (28-col, 378p)  : 1679.713 Mtail-shots/s (182.888 us / 307,200 tail shots, 8,192 B LDS, 0 B HBM2)
+[M4] 5x MI50 BB144 LDS OSD-2 (Full 3,003p)   : 603.624 Mtail-shots/s (508.926 us / 307,200 tail shots)
+[M4b] Real p=1.5625% Post-P2 Tail OSD-2      : tails=3186/65536 | 28-col: 592.152 Mtail/s (518.786 us, P_L=0.012) | 3,003p: 410.197 Mtail/s (748.908 us, P_L=0.012)
+[M5] 5x MI50 Wave64 VGPR+bpermute (0-LDS)    : 11583.055 Mshots/s (4,096 shots/wavefront, ds_bpermute_b32)
+[M6] IBM [[288, 12, 18]] BB288 16K & 8K LDS  : CSS=PASS (rank_X=138, rank_Z=138, k=12), 16,384 B (4 WGs/CU = 1200 solvers) -> 1807.713 Mtail-shots/s (169.939 us / 307,200 shots) | Lean 8,192 B (8 WGs/CU = 2400 solvers) -> 1718.941 Mtail-shots/s (178.715 us)
+[M7] FNV-1a64 Wt-2 GPU Parity Digest         : 0xaa4008cfd4728ff3
+[M8] MI50 Split-SRAM Hardware Gate           : PASS

@@ -1,0 +1,143 @@
+{
+  "schema": "stage_h1_p06_cs_so512_calibration_v1",
+  "generated_utc": "2026-12-23T01:44:23Z",
+  "date_note": "Dec 22 2026 P0-6 8-section Polar-Procrustes minimal-perturbation SO(512) calibration (supersedes stale Dec 21 6-section Stage F overlay)",
+  "source": {
+    "biomed_dir": "/data/embeddinggemma-biomed-20261217",
+    "gguf_path": "/data/embeddinggemma-biomed-20261217/upstream/embeddinggemma-biomed-BF16.gguf",
+    "output_weight_tensor": "output.weight",
+    "output_weight_shape": [768, 512],
+    "encoder_backend": "EPYC_7542_CPU_FP32",
+    "cpu_only": true,
+    "max_seq_len": 8192
+  },
+  "corpus": {
+    "docs_total": 30,
+    "fda_bla125433_sections_loaded": 8,
+    "fda_bla125433_sections_expected": 8,
+    "labcorp_bulletins": 2,
+    "pubmed_primary_trial_docs": 20,
+    "pubmed_abstracts_json_docs": 17,
+    "pubmed_xml_docs": 3,
+    "kbal_pairs": 8,
+    "knull_pairs": 8,
+    "calibration_prompts": 4,
+    "texts_embedded_total": 66,
+    "fda_corpus_note": "Frozen public edition_a_public/corpus/fda_bla125433_complete_excerpts.txt sliced at all 8 headings plus Package Label / MedGuide stop boundaries (frozen upstream PDF extract begins sections 6.2/14.3/14.4 mid-word)",
+    "text_lengths_min_max": [24, 971]
+  },
+  "calibration": {
+    "method": "Polar-Procrustes minimal-perturbation CS SO(512)",
+    "r_hi": 2,
+    "r_lo": 9,
+    "r_mid": 501,
+    "r_total": 512,
+    "q768_nuisance_rank": 9,
+    "q512_nuisance_rank": 9,
+    "q_stat_rank": 2,
+    "manifest_values": [8, 2, 9, 501],
+    "manifest_tensor": "stage_h1.p06.calibration_manifest"
+  },
+  "u_cs_so512": {
+    "dtype": "F32",
+    "shape": [512, 512],
+    "orth_err_frob": 2.40125090629e-12,
+    "det": 1.00000000003,
+    "frob_norm": 22.627416998,
+    "in_so512": true
+  },
+  "w_cs": {
+    "rank_w0": 512,
+    "rank_w_cs_f64": 512,
+    "rank_w_cs_bf16": 512,
+    "rank_threshold_rel": 1e-10,
+    "w0_sv_max": 118.183852285,
+    "w0_sv_min": 10.4881987435,
+    "w_cs_bf16_sv_min": 10.4889813777,
+    "w_cs_bf16_sv_max": 118.179156199,
+    "w_cs_bf16_sv_ratio_min_over_max": 0.088754918507,
+    "w_cs_bf16_neg_zero_source": 0,
+    "w_cs_bf16_neg_zero_encoded": 0,
+    "u_cs_neg_zero_source": 0,
+    "u_cs_neg_zero_encoded": 0
+  },
+  "fda_bla125433": {
+    "sections_loaded": 8,
+    "sections_expected": 8,
+    "fda_raw": 3,
+    "fda_stage_d": 6,
+    "fda_stage_f_bf16": 8,
+    "min_fda_margin_stage_f_bf16": 0.000779262034701,
+    "sec_1114_raw": -0.00517312706246,
+    "sec_1114_stage_d": -0.00274844140027,
+    "sec_1114_stage_f_bf16": 0.000779262034701,
+    "per_section_margins": {
+      "FDA_BLA125433_BOXED_WARNING": {"raw": 0.00659731470763, "stage_d": 0.00868545475521, "stage_f_bf16": 0.021880205647},
+      "FDA_BLA125433_SEC_1_1_1_4": {"raw": -0.00517312706246, "stage_d": -0.00274844140027, "stage_f_bf16": 0.000779262034701},
+      "FDA_BLA125433_SEC_7_1": {"raw": -0.00161695724055, "stage_d": 0.00179430126953, "stage_f_bf16": 0.027649080934},
+      "FDA_BLA125433_SEC_12_3": {"raw": -0.00189119778174, "stage_d": -0.000272745910259, "stage_f_bf16": 0.0266043566986},
+      "FDA_BLA125433_SEC_5_2": {"raw": -0.00130498441101, "stage_d": 0.00148518428366, "stage_f_bf16": 0.0278339603111},
+      "FDA_BLA125433_SEC_6_2": {"raw": 0.00835246731442, "stage_d": 0.00656585278672, "stage_f_bf16": 0.0210554786184},
+      "FDA_BLA125433_SEC_14_3": {"raw": -0.00335497677781, "stage_d": 0.000879388717375, "stage_f_bf16": 0.00836408496313},
+      "FDA_BLA125433_SEC_14_4": {"raw": 7.02180400759e-05, "stage_d": 0.00224296652367, "stage_f_bf16": 0.0213972269392}
+    },
+    "g1_reference": {"fda_stage_f_bf16": 8, "fda_raw": 3, "fda_stage_d": 6, "sec_1114_stage_g_e8_rans4_bf16": 0.00048, "source": "iso-audit-pack/receipts/stage_g1_e8_rans4_vs_rans3_calibration_receipt.json (E8-RANS4 tier)"}
+  },
+  "pubmed_20": {
+    "docs": 20,
+    "pairs_evaluated": 190,
+    "cos_preserve_vs_raw": 0.876098225716,
+    "cos_preserve_vs_stage_f_bf16": 1,
+    "stage_f_self_reference_note": "Stage F BF16 overlay compared against itself (identity, 1.0); cos_preserve_vs_raw is the 8-section Stage F geometry-preservation figure to compare with the stale Dec 21 6-section 0.879111 baseline and g1 E8-RANS4 0.876658",
+    "mean_pairwise_cos_raw": 0.81458047577,
+    "mean_pairwise_cos_stage_f_bf16": 0.690678701486,
+    "max_abs_pairwise_cos_delta": 0.247299941067,
+    "g1_reference": {"stage_f_baseline_vs_raw": 0.879111, "stage_g_e8_rans4_vs_raw": 0.876658, "stage_g_e8_rans4_vs_stage_f_bf16": 0.997652}
+  },
+  "overlay": {
+    "path": "/data/dsv41-wave11-1214-hlut4/stage_h/stage_h1_biomed_p06_cs_so512_overlay.safetensors",
+    "file_bytes": 1843216,
+    "alignment_bytes": 8192,
+    "header_bytes": 8192,
+    "payload_base_offset": 8192,
+    "payload_base_aligned_8192": true,
+    "payload_bytes": 1835024,
+    "tensor_alignment_bytes": 64,
+    "format_metadata": "p06_8section_so512",
+    "tensors": [
+      {"name": "output.weight.stage_f_cs_bf16", "dtype": "BF16", "shape": [768, 512], "data_offsets": [0, 786432], "nbytes": 786432, "sha256": "f3cb5a1c73e797df797568c3c758cb298fccee556ef2ccc4011606a7480c1312", "fnv1a64": "0x28e34be9843a8c37"},
+      {"name": "stage_f.output.u_cs_so512", "dtype": "F32", "shape": [512, 512], "data_offsets": [786432, 1835008], "nbytes": 1048576, "sha256": "82c53e92aa315e086b98f91d49a9a16d097712f5b0bed5bd9bf6dec24e45bbd9", "fnv1a64": "0x4987fdecff34699b"},
+      {"name": "stage_h1.p06.calibration_manifest", "dtype": "F32", "shape": [4], "data_offsets": [1835008, 1835024], "nbytes": 16, "sha256": "502bb566c2eee4876bcda3d837958589a753be03438667c0fc557d1ef2ba1a09", "fnv1a64": "0x887edecbc8aeed62", "values": [8, 2, 9, 501]}
+    ],
+    "disk_reload_byte_diffs": 0,
+    "disk_neg_zero_bf16": 0,
+    "disk_neg_zero_f32": 0,
+    "disk_manifest_values": [8, 2, 9, 501]
+  },
+  "digests": {
+    "w_cs_bf16_bytes": 786432,
+    "w_cs_bf16_sha256": "f3cb5a1c73e797df797568c3c758cb298fccee556ef2ccc4011606a7480c1312",
+    "w_cs_bf16_fnv1a64": "0x28e34be9843a8c37",
+    "w_cs_bf16_fnv1a64_dec": 2946282047548329015,
+    "u_cs_so512_f32_sha256": "82c53e92aa315e086b98f91d49a9a16d097712f5b0bed5bd9bf6dec24e45bbd9",
+    "u_cs_so512_f32_fnv1a64": "0x4987fdecff34699b",
+    "calibration_manifest_f32_sha256": "502bb566c2eee4876bcda3d837958589a753be03438667c0fc557d1ef2ba1a09",
+    "calibration_manifest_f32_fnv1a64": "0x887edecbc8aeed62",
+    "overlay_file_sha256": "2255f2d1342a2de132f0e71d6936bebb04dc90a849c5536abe22e0ae2ec85a37",
+    "overlay_file_fnv1a64": "0x63b4bb4f178b3045",
+    "overlay_file_fnv1a64_dec": 7184573253934592069
+  },
+  "gates": {
+    "g_corpus_8fda_2labcorp_20pubmed_30docs": true,
+    "g_p06_manifest_8_2_9_501": true,
+    "g_u_cs_in_so512": true,
+    "g_w_cs_rank_512": true,
+    "g_fda_8of8_and_margins_positive": true,
+    "g_pubmed_190_pairs_preserved": true,
+    "g_zero_neg_zero_leaks": true,
+    "g_disk_reload_bit_exact": true,
+    "g_8192b_alignment_and_payload_size": true
+  },
+  "all_gates_passed": true,
+  "elapsed_s": 1407.584718
+}

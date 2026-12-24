@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440"><metadata id="ca-sb942-provenance"><ca-sb942-disclosure statute="Cal. Bus. and Prof. Code 22757.3" provider="bespoke ontology" system="Stage-G1-E8-RANS4-Facility-First-C++17" version="v1.5.1-wave11-e8-rans4-facility-overhaul" utc_timestamp="2026-12-22T06:58:00Z" unique_id="bo-sb942-6e623e94fbf8c9975650e5e91bd58030" body_sha512="6e623e94fbf8c9975650e5e91bd58030a65f32f1e2aed1aaaac904166ae65c1e8477528b1f6f3bb7046d2e56ca8785440f949795bee06a35a4dfb4be65d01b22" ai_generated="true"/></metadata>
+
+  <rect x="0" y="0" width="960" height="440" fill="#0b101a"/>
+  <rect x="20" y="20" width="920" height="72" rx="14" fill="#131b2b" stroke="#40d2ff" stroke-width="1.5"/>
+  <text x="40" y="50" fill="#eef3fa" font-family="monospace" font-size="18">bespoke ontology (the kitchen) - stage g.1 computational metrology provenance plate</text>
+  <text x="40" y="74" fill="#40d2ff" font-family="monospace" font-size="13">co-authors: bespoke ontology (the kitchen), DeepSeek-V4.1-Flash-1214, Gemini Carbon &amp; Gemini Neon</text>
+  <rect x="20" y="110" width="448" height="306" rx="14" fill="#131b2b" stroke="#2e4466" stroke-width="1.2"/>
+  <text x="40" y="142" fill="#3ae096" font-family="monospace" font-size="15">computational metrology infrastructure</text>
+  <text x="40" y="168" fill="#eef3fa" font-family="monospace" font-size="13">e8-rans4 real-shard: 4.1187 bpw | kld 0.013394</text>
+  <text x="40" y="192" fill="#eef3fa" font-family="monospace" font-size="13">e8-rans3 real-shard: 3.0293 bpw | kld 0.049507</text>
+  <text x="40" y="216" fill="#f5c24e" font-family="monospace" font-size="13">hlut4 real-shard: kld 0.021223 nats (legacy)</text>
+  <text x="40" y="240" fill="#f25f5c" font-family="monospace" font-size="13">hlut4 ref-sweep: kld 0.006351 nats (synthetic)</text>
+  <text x="40" y="264" fill="#3ae096" font-family="monospace" font-size="13">e8-rans4 sweep: 4.1200 bpw | sqnr 30.54 db</text>
+  <text x="40" y="288" fill="#eef3fa" font-family="monospace" font-size="13">e8-rans4 head: top1 75.0% | top5 90.0%</text>
+  <text x="40" y="312" fill="#eef3fa" font-family="monospace" font-size="13">ernie 300b: 108.40 -> 144.41 gib | biomed 8/8 fda</text>
+  <text x="40" y="336" fill="#3ae096" font-family="monospace" font-size="13">mi50 5x: e8-rans4 102.28 us | 1025.2 gb/s</text>
+  <text x="40" y="360" fill="#f5c24e" font-family="monospace" font-size="13">p150a t1c e8-rans4: 0/591360 diffs | 3471.7 mw/s</text>
+  <text x="40" y="384" fill="#94a6c2" font-family="monospace" font-size="12">cal 0x5b6a269477b98707 | sweep 0x6b2869ae99164fd4</text>
+  <rect x="492" y="110" width="448" height="306" rx="14" fill="#131b2b" stroke="#2e4466" stroke-width="1.2"/>
+  <text x="512" y="142" fill="#40d2ff" font-family="monospace" font-size="15">lean 4 + nanoda 5/5 theorems &amp; live :8042</text>
+  <text x="512" y="168" fill="#3ae096" font-family="monospace" font-size="13">theorems 5/5 | ast 10/10 | nanoda rc=0</text>
+  <text x="512" y="192" fill="#eef3fa" font-family="monospace" font-size="13">theorem 5: e8-rans4 wide-shell xor closure</text>
+  <text x="512" y="216" fill="#eef3fa" font-family="monospace" font-size="13">live :8042 model: rarebal-e8-rans4</text>
+  <text x="512" y="240" fill="#3ae096" font-family="monospace" font-size="13">tensors 10 | shards 15744 | bf16 1037 | live 32774</text>
+  <text x="512" y="264" fill="#3ae096" font-family="monospace" font-size="13">active_quant_tier: e8-rans4_overlay+xet_base</text>
+  <text x="512" y="288" fill="#eef3fa" font-family="monospace" font-size="13">p150a 330c: 3646.2 mw/s | qmc 787.3 mroll/s</text>
+  <text x="512" y="312" fill="#f5c24e" font-family="monospace" font-size="13">p150a t1c e8-rans4: 0/591360 diffs | 3471.7 mw/s</text>
+  <text x="512" y="336" fill="#f5c24e" font-family="monospace" font-size="13">14/14 facility-first: 5 hf + 8 gh + open foundry</text>
+  <text x="512" y="360" fill="#94a6c2" font-family="monospace" font-size="12">open foundry $0.00 | sb942 metadata verified</text>
+  <text x="512" y="384" fill="#94a6c2" font-family="monospace" font-size="12">png sha512[0..23]: 11e3b8c6424ef83a9fbbef28</text>
+</svg>

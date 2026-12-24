@@ -1,0 +1,26 @@
+{
+  "schema": "bespoke-ontology.stage-f-lean4-nanoda.v2",
+  "constitution": "GEMINI.md v2.5",
+  "overall_status": "PASS",
+  "lean_toolchain": "leanprover/lean4:v4.35.0",
+  "nanoda_enabled": true,
+  "nanoda_commit": "7aa17cf6d5aca6a298db935f5a317076db2d1e25",
+  "theorems_proved": "4/4",
+  "theorem_names": [
+    "challenge1_wht_orthogonality_and_energy_invariance",
+    "challenge2_dumitrescu_gap_vs_rank1_abliteration",
+    "challenge3_hayden_nilpotent_hpl_and_16_27_contraction",
+    "challenge4_kolmogorov_radon_nikodym_pooling_dilution"
+  ],
+  "turn1_catches_closed": [
+    "Theorem 2: added rank-1 nullspace annihilation l2EnergySq ((rank1Abliteration u).mulVec u) = 0",
+    "Theorem 3: added (e_final : Nat) and (hMaj : 3 * e_final <= e2) proving genuine 27 * e_final <= 16 * s"
+  ],
+  "forbidden_escape_tokens": 0,
+  "challenge_bytes": 9777,
+  "solution_bytes": 15361,
+  "challenge_sha512": "143aaa2dd2bc50551959c33d77c878986d7aff09000ea298761a89bffcab3b59b06fa1737a9a5969c6b332d8ae67e0f1ef9e9ef9ffe0758149cff7af9cd5c57f",
+  "solution_sha512": "2be81a3fca85c52151c6aeefae84adb0c05e6453547233bab91614eea43ec6ac9320ce74d2a85ab6ac98d79220bb54f609e36c712ba5341c7025b33175a3cf53",
+  "comparator_rc": 0,
+  "elapsed_ms": 69367
+}

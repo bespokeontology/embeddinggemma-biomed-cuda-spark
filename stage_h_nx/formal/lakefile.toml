@@ -1,0 +1,24 @@
+name = "bespoke-ontology-stage-h-nx-proofs"
+version = "0.1.0"
+defaultTargets = ["Challenge", "Solution", "comparator"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.35.0"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_exe]]
+name = "comparator"
+root = "Comparator"
+supportInterpreter = true

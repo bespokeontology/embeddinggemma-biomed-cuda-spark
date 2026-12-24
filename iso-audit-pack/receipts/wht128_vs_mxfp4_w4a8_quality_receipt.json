@@ -1,0 +1,36 @@
+{
+  "receipt_type": "wht128_hlut4_w4a16_vs_upstream_mxfp4_w4a8_quality",
+  "model": "DeepSeek-V4.1-Flash-1214",
+  "reference_weights": "unmodified_upstream_F8_E4M3_E8M0_ffn_shared_experts_43_stages_zero_idempotence_bias",
+  "stages_evaluated": 43,
+  "tokens_per_stage": 8,
+  "vocab_size": 129280,
+  "wht128_hlut4_wins_out_of_43": 43,
+  "wht128_hlut4_w4a16_fp32acc": {
+    "mean_swiglu10_sqnr_db": 15.90393938,
+    "min_swiglu10_sqnr_db": 13.74877347,
+    "mean_swiglu10_cos": 0.98689877,
+    "min_swiglu10_cos": 0.97888351,
+    "vocab_129280_mean_kld_nats": 0.00126214,
+    "vocab_129280_max_kld_nats": 0.00146249,
+    "vocab_129280_top1_agreement": 1.00000000,
+    "vocab_129280_logit_cos": 0.99987129
+  },
+  "upstream_default_mxfp4_w4a8": {
+    "mean_swiglu10_sqnr_db": 13.02372559,
+    "min_swiglu10_sqnr_db": 12.16849667,
+    "mean_swiglu10_cos": 0.98130667,
+    "min_swiglu10_cos": 0.97512053,
+    "vocab_129280_mean_kld_nats": 0.00263874,
+    "vocab_129280_max_kld_nats": 0.00355653,
+    "vocab_129280_top1_agreement": 0.87500000,
+    "vocab_129280_logit_cos": 0.99972078
+  },
+  "wht128_hlut4_advantage": {
+    "sqnr_gain_db": 2.88021379,
+    "kld_reduction_factor_x": 2.09069382,
+    "context_regime_advantage": "1,048,576 uncompacted tokens with cross-turn <think> preserved vs. default 128K / stripped-<think> hosted regime",
+    "repeatability_advantage": "bit-exact rep_cos=1.000000000 via deterministic gfx906 ballot scan & FP64 Dumitrescu RAREBAL-LDLQ"
+  },
+  "status": "PASS"
+}

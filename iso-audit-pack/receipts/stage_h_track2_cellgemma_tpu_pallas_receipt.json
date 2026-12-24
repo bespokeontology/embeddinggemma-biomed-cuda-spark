@@ -1,0 +1,37 @@
+{
+  "release_tag": "v2.0.0-native-e8-rans-zero-hlut4",
+  "track": "Track 2 Cloud TPU Trillium v6e / Free Colab v5e (All-HBM < 10.5 GiB)",
+  "hub_r4": "kapitoshkina-ai/CellGemma-E4B-E8-RANS4",
+  "hub_r3": "kapitoshkina-ai/CellGemma-E4B-E8-RANS3",
+  "jax_available": false,
+  "layers": 42,
+  "stage2_decoders": 13,
+  "hlut4_tensors_loaded": 0,
+  "wht128_tensors_loaded": 0,
+  "kolmogorov_selftest": {
+    "d_ks": 0.00195312,
+    "w1": 1e-06,
+    "cvar96_a": 2.51032653,
+    "cvar96_b": 2.5103266
+  },
+  "status": "PASS",
+  "live_checkpoint_audit": {
+    "checkpoint": "cellgemma-e4b-e8-rans4.safetensors",
+    "tier": "E8-RANS4",
+    "file_gib": 9.661,
+    "fits_free_colab_v5e1_16gib": true,
+    "data_base": 229376,
+    "hlut4_tensors_loaded": 0,
+    "wht128_tensors_loaded": 0,
+    "lossless_self_attn_bf16_tensors": 198,
+    "e8_rans_mlp_matrices": 126,
+    "layer0_gate_proj_shape": [
+      10240,
+      2560
+    ],
+    "layer0_gate_proj_group_size": 64,
+    "boundary_lanes_exact": "4/4",
+    "status": "PASS"
+  },
+  "receipt_sha256": "55fa52a11cc8ee8258c72e855591514591d7c8f5f58b03c7e254cf0b72839889"
+}

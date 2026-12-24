@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540"><metadata id="ca-sb942-provenance"><ca-sb942-disclosure statute="Cal. Bus. and Prof. Code 22757.3" provider="bespoke ontology" system="bespoke-ontology-dsv41-wave11-plate" version="v1.5.1-wave11-e8-rans4-facility-overhaul" utc_timestamp="2026-12-22T16:20:00Z" unique_id="bo-sb942-00601aab040a16fe97866446617cae0a" body_sha512="00601aab040a16fe97866446617cae0ab356e8997a4ff85f27cb2d1cbed5f43230094703ddb0fb8044d1689bdab0f322ab401574e7453a737b439e772f022d63" ai_generated="true"/></metadata>
+
+  <rect x="0" y="0" width="960" height="540" fill="#f7f6f1"/>
+  <rect x="0" y="0" width="960" height="76" fill="#173a2c"/>
+  <rect x="0" y="76" width="960" height="4" fill="#9e7c38"/>
+  <text x="32" y="34" font-family="Helvetica, Arial, sans-serif" font-size="16.8" font-weight="700" fill="#ffffff">Plate 2: Dumitrescu (1998) SVD Spectrum &amp; Cramer-Kolmogorov (1948) MC32 Step-CDFs</text>
+  <text x="32" y="58" font-family="Helvetica, Arial, sans-serif" font-size="11.2" fill="#d3e6dd">Kolmogorov 1974 (Ch. III-VI, rn_tower=5.55e-17)  |  Dumitrescu 1998 (kappa vs backward err)  |  ISO 5725-2:2025</text>
+  <text x="928" y="34" text-anchor="end" font-family="Courier, monospace" font-size="10.5" fill="#ecdcb6">QMS-ISO-KD-SVG-02</text>
+  <rect x="28" y="98" width="442" height="268" rx="6" fill="#ffffff" stroke="#173a2c" stroke-width="1.5"/>
+  <text x="44" y="122" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#173a2c">A. Dumitrescu SVD Spectrum &amp; Numerical Rank rang(A, eps)</text>
+  <text x="44" y="138" font-family="Courier, monospace" font-size="8.4" fill="#4a5953">Mirsky: |d sigma_k| &lt;= ||E||_2  |  CHOL gamma == 1  |  raw kappa^2 -&gt; damped</text>
+  <path d="M 78 158 L 78 322 L 444 322" stroke="#1e2925" stroke-width="1.6" fill="none"/>
+  <path d="M 78 198 L 444 198 M 78 240 L 444 240 M 78 282 L 444 282" stroke="#e5e7e2" stroke-width="0.9"/>
+  <path d="M 78 286 L 444 286" stroke="#8c2424" stroke-width="1.4" stroke-dasharray="5,4"/>
+  <text x="88" y="279" font-family="Courier, monospace" font-size="9.0" fill="#8c2424">eps = 1e-3 rank cutoff</text>
+  <path d="M 340 158 L 340 322" stroke="#1f4673" stroke-width="1.4" stroke-dasharray="4,3"/>
+  <text x="346" y="174" font-family="Courier, monospace" font-size="9.2" fill="#1f4673">r_tilde = 12</text>
+  <path d="M 90.00 170.00 L 112.80 182.00 L 135.60 193.22 L 158.40 204.20 L 181.20 213.75 L 204.00 223.48 L 226.80 232.12 L 249.60 240.58 L 272.40 248.73 L 295.20 256.33 L 318.00 262.97 L 340.80 269.46 L 363.60 300.26 L 386.40 305.24 L 409.20 308.97 L 432.00 311.76" stroke="#175940" stroke-width="2.4" fill="none"/>
+  <circle cx="90.00" cy="170.00" r="3.5" fill="#175940"/>
+  <circle cx="112.80" cy="182.00" r="3.5" fill="#175940"/>
+  <circle cx="135.60" cy="193.22" r="3.5" fill="#175940"/>
+  <circle cx="158.40" cy="204.20" r="3.5" fill="#175940"/>
+  <circle cx="181.20" cy="213.75" r="3.5" fill="#175940"/>
+  <circle cx="204.00" cy="223.48" r="3.5" fill="#175940"/>
+  <circle cx="226.80" cy="232.12" r="3.5" fill="#175940"/>
+  <circle cx="249.60" cy="240.58" r="3.5" fill="#175940"/>
+  <circle cx="272.40" cy="248.73" r="3.5" fill="#175940"/>
+  <circle cx="295.20" cy="256.33" r="3.5" fill="#175940"/>
+  <circle cx="318.00" cy="262.97" r="3.5" fill="#175940"/>
+  <circle cx="340.80" cy="269.46" r="3.5" fill="#175940"/>
+  <circle cx="363.60" cy="300.26" r="3.5" fill="#8c2424"/>
+  <circle cx="386.40" cy="305.24" r="3.5" fill="#8c2424"/>
+  <circle cx="409.20" cy="308.97" r="3.5" fill="#8c2424"/>
+  <circle cx="432.00" cy="311.76" r="3.5" fill="#8c2424"/>
+  <text x="260" y="342" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#2a3530">Singular index k = 1..12 (Signal)  |  k = 13..16 (Eckart-Young tail &lt;= eps)</text>
+  <text x="44" y="356" font-family="Courier, monospace" font-size="8.9" fill="#3f4d47">Verified: ||d sigma||_inf=0.000924 &lt;= ||E||_2=0.002478 | WHT128 err=0.00e+00</text>
+  <rect x="490" y="98" width="442" height="268" rx="6" fill="#ffffff" stroke="#173a2c" stroke-width="1.5"/>
+  <text x="506" y="122" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#173a2c">B. Cramer-Kolmogorov MC32 Empirical Step-CDFs F_M*(x)</text>
+  <text x="506" y="138" font-family="Courier, monospace" font-size="8.6" fill="#4a5953">D_KS=0.015625 | omega^2=0.003906 | W_1=0.000216 | survival p=1.0000</text>
+  <path d="M 542 158 L 542 322 L 906 322" stroke="#1e2925" stroke-width="1.6" fill="none"/>
+  <path d="M 542 240 L 906 240 M 542 158 L 906 158" stroke="#e5e7e2" stroke-width="0.9"/>
+  <rect x="542" y="158" width="364" height="10" fill="#fde8e8" opacity="0.8"/>
+  <path d="M 542 168 L 906 168" stroke="#8c2424" stroke-width="1.2" stroke-dasharray="5,3"/>
+  <text x="550" y="182" font-family="Courier, monospace" font-size="9.0" fill="#8c2424">0.96 quantile -&gt; upper-tail CVaR_0.96 band</text>
+  <text x="534" y="162" text-anchor="end" font-family="Courier, monospace" font-size="9" fill="#333">1.00</text>
+  <text x="534" y="243" text-anchor="end" font-family="Courier, monospace" font-size="9" fill="#333">0.50</text>
+  <text x="534" y="325" text-anchor="end" font-family="Courier, monospace" font-size="9" fill="#333">0.00</text>
+  <path d="M 542.00 322.00 L 556.48 322.00 L 556.48 311.75 L 572.04 311.75 L 572.04 301.50 L 588.66 301.50 L 588.66 291.25 L 606.35 291.25 L 606.35 281.00 L 625.11 281.00 L 625.11 270.75 L 644.94 270.75 L 644.94 260.50 L 665.83 260.50 L 665.83 250.25 L 687.80 250.25 L 687.80 240.00 L 710.83 240.00 L 710.83 229.75 L 734.94 229.75 L 734.94 219.50 L 760.11 219.50 L 760.11 209.25 L 786.35 209.25 L 786.35 199.00 L 813.66 199.00 L 813.66 188.75 L 842.04 188.75 L 842.04 178.50 L 871.48 178.50 L 871.48 168.25 L 902.00 168.25 L 902.00 158.00" stroke="#175940" stroke-width="2.2" fill="none"/>
+  <path d="M 542.00 322.00 L 557.83 322.00 L 557.83 311.75 L 571.49 311.75 L 571.49 301.50 L 586.64 301.50 L 586.64 291.25 L 604.42 291.25 L 604.42 281.00 L 624.75 281.00 L 624.75 270.75 L 646.43 270.75 L 646.43 260.50 L 668.03 260.50 L 668.03 250.25 L 688.99 250.25 L 688.99 240.00 L 710.11 240.00 L 710.11 229.75 L 732.85 229.75 L 732.85 219.50 L 758.28 219.50 L 758.28 209.25 L 786.18 209.25 L 786.18 199.00 L 815.29 199.00 L 815.29 188.75 L 844.20 188.75 L 844.20 178.50 L 872.51 178.50 L 872.51 168.25 L 901.10 168.25 L 901.10 158.00" stroke="#1f5c99" stroke-width="1.6" stroke-dasharray="5,2" fill="none"/>
+  <rect x="698" y="266" width="196" height="44" rx="4" fill="#f7f6f1" stroke="#c7c3b7" stroke-width="1"/>
+  <path d="M 708 281 L 732 281" stroke="#175940" stroke-width="2.4"/>
+  <text x="738" y="285" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#173a2c">F_m*(x): MI50 gfx906 / AVX2</text>
+  <path d="M 708 299 L 732 299" stroke="#1f5c99" stroke-width="1.8" stroke-dasharray="5,2"/>
+  <text x="738" y="303" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#1f4673">G_n*(x): P150A HiFi2+FP32acc</text>
+  <text x="724" y="342" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#2a3530">Logit / Single-Cell Expression Coordinate x (Native Units)</text>
+  <text x="506" y="356" font-family="Courier, monospace" font-size="8.9" fill="#3f4d47">CellGemma MC32 triad: mean_r = 0.9814..0.9834 (19,720 human genes)</text>
+  <rect x="28" y="382" width="904" height="116" rx="6" fill="#ffffff" stroke="#173a2c" stroke-width="1.5"/>
+  <text x="44" y="404" font-family="Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#173a2c">C. Sovereign WHT128-HLUT4 vs Default MXFP4+FP8 Precision Audit (nats, lower is tighter)</text>
+  <text x="44" y="427.00" font-family="Helvetica, Arial, sans-serif" font-size="9.8" font-weight="600" fill="#1f2a26">Wave 11 Lossless Spine/ViT/KV</text>
+  <rect x="262" y="416.00" width="340" height="13" rx="2" fill="#eceae3"/>
+  <rect x="262" y="416.00" width="4.25" height="13" rx="2" fill="#114732"/>
+  <text x="612" y="426.50" font-family="Courier, monospace" font-size="9.2" fill="#2a3530">0.0000 nats (100% BF16/FP32 target spine + 1M KV)</text>
+  <text x="44" y="446.00" font-family="Helvetica, Arial, sans-serif" font-size="9.8" font-weight="600" fill="#1f2a26">Wave 11 All-15,744 HLUT4 (4.125b)</text>
+  <rect x="262" y="435.00" width="340" height="13" rx="2" fill="#eceae3"/>
+  <rect x="262" y="435.00" width="14.80" height="13" rx="2" fill="#175940"/>
+  <text x="612" y="445.50" font-family="Courier, monospace" font-size="9.2" fill="#2a3530">0.001741 nats MC32 | 15.73 dB 43-stage SQNR</text>
+  <text x="44" y="465.00" font-family="Helvetica, Arial, sans-serif" font-size="9.8" font-weight="600" fill="#1f2a26">ERNIE 5.5 WHT128-HLUT4 (157.65G)</text>
+  <rect x="262" y="454.00" width="340" height="13" rx="2" fill="#eceae3"/>
+  <rect x="262" y="454.00" width="104.56" height="13" rx="2" fill="#217052"/>
+  <text x="612" y="464.50" font-family="Courier, monospace" font-size="9.2" fill="#2a3530">0.012301 nats (companion BF16-master reference)</text>
+  <text x="44" y="484.00" font-family="Helvetica, Arial, sans-serif" font-size="9.8" font-weight="600" fill="#1f2a26">Upstream Default MXFP4+FP8</text>
+  <rect x="262" y="473.00" width="340" height="13" rx="2" fill="#eceae3"/>
+  <rect x="262" y="473.00" width="272.00" height="13" rx="2" fill="#8c2424"/>
+  <text x="612" y="483.50" font-family="Courier, monospace" font-size="9.2" fill="#2a3530">W4A8 + 8-bit FP8 spine & KV quantization floor</text>
+  <path d="M 28 510 L 932 510" stroke="#bcb7aa" stroke-width="1"/>
+  <text x="28" y="528" font-family="Helvetica, Arial, sans-serif" font-size="9.2" fill="#454e4a">Kolmogorov (Moscow: Nauka, 1974), Dumitrescu et al. (Bucharest, 1998) &amp; Cramer (1948/1975)  |  bespoke ontology  |  Apache-2.0</text>
+  <text x="932" y="528" text-anchor="end" font-family="Courier, monospace" font-size="9.8" fill="#454e4a">0 raster embeds  |  2026-12-15</text>
+</svg>

@@ -1,0 +1,19 @@
+{
+  "schema": "bespoke-ontology.wave11-dhf-replay.v1",
+  "release_tag": "v2.0.0-native-e8-rans-zero-hlut4",
+  "total_lines": 372,
+  "total_bytes": 11475306,
+  "turns_observed": 1,
+  "turns_completed": 1,
+  "steps": 47,
+  "reasoning_blocks": 47,
+  "reasoning_stream_events": 47,
+  "tool_calls": 53,
+  "peak_context_tokens": 159512,
+  "cumulative_tokens": 4894623,
+  "total_output_tokens": 92139,
+  "compactions": 0,
+  "session_jsonl_sha512": "49e0f9eea2773b263ce95aba67c5cb23d154b5b02a0a04209eeec8f598851e9df6b3ddfb811ef67218322c45938e9c540bd470ec19faffc5faacc823ec8ee7dd",
+  "replay_md_sha512": "a68801e93206d7f87b022098ca6ed1969734e87e8306582f0cfba0aef2eeedff024fbb22a9bceb32d085c5bddd53519099293b9f5c08f7389fa7dae01e6079c4",
+  "subagent_streams": 3
+}

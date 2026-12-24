@@ -1,0 +1,30 @@
+stage_f/stage_f_mi50_bb288_16k_lds_osd2.hip:343:1: remark: Function Name: _ZN21bo_stage_f_gfx906_16k44k_gfx906_wave64_bpermute_bb288_2pass_cleanerEPmS0_S0_j [-Rpass-analysis=kernel-resource-usage]
+) {
+^
+stage_f/stage_f_mi50_bb288_16k_lds_osd2.hip:343:1: remark:     SGPRs: 64 [-Rpass-analysis=kernel-resource-usage]
+stage_f/stage_f_mi50_bb288_16k_lds_osd2.hip:343:1: remark:     VGPRs: 70 [-Rpass-analysis=kernel-resource-usage]
+stage_f/stage_f_mi50_bb288_16k_lds_osd2.hip:343:1: remark:     ScratchSize [bytes/lane]: 0 [-Rpass-analysis=kernel-resource-usage]
+stage_f/stage_f_mi50_bb288_16k_lds_osd2.hip:343:1: remark:     Occupancy [waves/SIMD]: 3 [-Rpass-analysis=kernel-resource-usage]
+stage_f/stage_f_mi50_bb288_16k_lds_osd2.hip:343:1: remark:     SGPRs Spill: 0 [-Rpass-analysis=kernel-resource-usage]
+stage_f/stage_f_mi50_bb288_16k_lds_osd2.hip:343:1: remark:     VGPRs Spill: 0 [-Rpass-analysis=kernel-resource-usage]
+stage_f/stage_f_mi50_bb288_16k_lds_osd2.hip:343:1: remark:     LDS Size [bytes/block]: 0 [-Rpass-analysis=kernel-resource-usage]
+stage_f/stage_f_mi50_bb288_16k_lds_osd2.hip:471:1: remark: Function Name: _ZN21bo_stage_f_gfx906_16k34k_gfx906_bb288_16k_lds_osd2_solverEPKNS_22Gfx906Bb288ConstTablesEPKjPKhPjj [-Rpass-analysis=kernel-resource-usage]
+) {
+^
+stage_f/stage_f_mi50_bb288_16k_lds_osd2.hip:471:1: remark:     SGPRs: 40 [-Rpass-analysis=kernel-resource-usage]
+stage_f/stage_f_mi50_bb288_16k_lds_osd2.hip:471:1: remark:     VGPRs: 48 [-Rpass-analysis=kernel-resource-usage]
+stage_f/stage_f_mi50_bb288_16k_lds_osd2.hip:471:1: remark:     ScratchSize [bytes/lane]: 0 [-Rpass-analysis=kernel-resource-usage]
+stage_f/stage_f_mi50_bb288_16k_lds_osd2.hip:471:1: remark:     Occupancy [waves/SIMD]: 4 [-Rpass-analysis=kernel-resource-usage]
+stage_f/stage_f_mi50_bb288_16k_lds_osd2.hip:471:1: remark:     SGPRs Spill: 0 [-Rpass-analysis=kernel-resource-usage]
+stage_f/stage_f_mi50_bb288_16k_lds_osd2.hip:471:1: remark:     VGPRs Spill: 0 [-Rpass-analysis=kernel-resource-usage]
+stage_f/stage_f_mi50_bb288_16k_lds_osd2.hip:471:1: remark:     LDS Size [bytes/block]: 16384 [-Rpass-analysis=kernel-resource-usage]
+stage_f/stage_f_mi50_bb288_16k_lds_osd2.hip:628:1: remark: Function Name: _ZN21bo_stage_f_gfx906_16k38k_gfx906_bb288_8k_lean_lds_osd2_solverEPKNS_22Gfx906Bb288ConstTablesEPKjPKhPjj [-Rpass-analysis=kernel-resource-usage]
+) {
+^
+stage_f/stage_f_mi50_bb288_16k_lds_osd2.hip:628:1: remark:     SGPRs: 52 [-Rpass-analysis=kernel-resource-usage]
+stage_f/stage_f_mi50_bb288_16k_lds_osd2.hip:628:1: remark:     VGPRs: 46 [-Rpass-analysis=kernel-resource-usage]
+stage_f/stage_f_mi50_bb288_16k_lds_osd2.hip:628:1: remark:     ScratchSize [bytes/lane]: 0 [-Rpass-analysis=kernel-resource-usage]
+stage_f/stage_f_mi50_bb288_16k_lds_osd2.hip:628:1: remark:     Occupancy [waves/SIMD]: 4 [-Rpass-analysis=kernel-resource-usage]
+stage_f/stage_f_mi50_bb288_16k_lds_osd2.hip:628:1: remark:     SGPRs Spill: 0 [-Rpass-analysis=kernel-resource-usage]
+stage_f/stage_f_mi50_bb288_16k_lds_osd2.hip:628:1: remark:     VGPRs Spill: 0 [-Rpass-analysis=kernel-resource-usage]
+stage_f/stage_f_mi50_bb288_16k_lds_osd2.hip:628:1: remark:     LDS Size [bytes/block]: 8192 [-Rpass-analysis=kernel-resource-usage]
